@@ -71,10 +71,10 @@
             "state": {
               "type": "recipe-box-recipe-view",
               "state": {
-                "file": "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md"
+                "file": "Recipes/Good Sources of Online Recipes and Tools.md"
               },
               "icon": "lucide-file",
-              "title": "Fasolakia (Greek Green Beans in Tomato Sauce)"
+              "title": "Good Sources of Online Recipes and Tools"
             }
           }
         ],
@@ -164,7 +164,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md"
+                "file": "Recipes/Good Sources of Online Recipes and Tools.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -245,8 +245,8 @@
   },
   "active": "faa678b0e0658afe",
   "lastOpenFiles": [
-    "Recipes/Good Sources of Online Recipes and Tools.md",
     "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md",
+    "Recipes/Good Sources of Online Recipes and Tools.md",
     "zAttachments/fasolakia-serving.avif",
     "zAttachments/Unconfirmed 129353.crdownload",
     "Recipes/Classic Beef Stew.md",
