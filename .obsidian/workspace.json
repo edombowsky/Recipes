@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -209,7 +209,8 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -243,10 +244,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "faa678b0e0658afe",
+  "active": "adbeb2a1f544a0ec",
   "lastOpenFiles": [
-    "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md",
     "Recipes/Good Sources of Online Recipes and Tools.md",
+    "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md",
     "zAttachments/fasolakia-serving.avif",
     "zAttachments/Unconfirmed 129353.crdownload",
     "Recipes/Classic Beef Stew.md",
