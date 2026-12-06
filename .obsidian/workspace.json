@@ -66,19 +66,31 @@
             }
           },
           {
-            "id": "faa678b0e0658afe",
+            "id": "4aa466b995c923e3",
             "type": "leaf",
             "state": {
               "type": "recipe-box-recipe-view",
               "state": {
-                "file": "Recipes/Good Sources of Online Recipes and Tools.md"
+                "file": "Recipes/Homemade Chip Shop Curry Sauce.md"
               },
               "icon": "lucide-file",
-              "title": "Good Sources of Online Recipes and Tools"
+              "title": "Homemade Chip Shop Curry Sauce"
+            }
+          },
+          {
+            "id": "2b9d5526006a499c",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-recipe-view",
+              "state": {
+                "file": "Recipes/The BEST Black Bean Burgers.md"
+              },
+              "icon": "lucide-file",
+              "title": "The BEST Black Bean Burgers"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -164,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Recipes/Good Sources of Online Recipes and Tools.md"
+                "file": "Recipes/Homemade Chip Shop Curry Sauce.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -244,13 +256,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "44e4b8c57475acc4",
+  "active": "71d312ff613054e5",
   "lastOpenFiles": [
+    "Recipes/The BEST Black Bean Burgers.md",
+    "zAttachments/Black-Bean-Burgers.jpg",
+    "zAttachments/Unconfirmed 520517.crdownload",
+    "Recipes/Homemade Chip Shop Curry Sauce.md",
     "Recipes/Good Sources of Online Recipes and Tools.md",
+    "zAttachments/Homemade-chip-shop-curry-sauce.webp",
+    "zAttachments/Unconfirmed 58342.crdownload",
+    "zAttachments/Homemade Chip Shop Curry Sauce Nutrition.webp",
+    "Recipes/Classic Beef Stew.md",
     "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md",
     "zAttachments/fasolakia-serving.avif",
     "zAttachments/Unconfirmed 129353.crdownload",
-    "Recipes/Classic Beef Stew.md",
     "Untitled.md",
     "Recipes/Classic British Chip Shop Curry Sauce.md",
     "zAttachments/chip-shop-curry-sauce.webp",
@@ -275,22 +294,14 @@
     "90 Organize/Content Maps/Vegan Recipes.md",
     "90 Organize/Content Maps/Recipes by Meal Type.md",
     "90 Organize/Content Maps/Recipes by Cuisine.md",
-    "90 Organize/Content Maps/Recipes by Course.md",
-    "90 Organize/Content Maps/Recipes Tried.md",
-    "90 Organize/Content Maps/Recipe Tips.md",
     "90 Organize/Bases/Recipe Index.base",
     "90 Organize/Templates",
     "90 Organize/Lookups",
     "90 Organize/Content Maps",
     "90 Organize/Classes",
     "90 Organize/Bases",
-    "90 Organize",
-    "30 Sources/Clippings",
     "zAttachments/How-To-Make-Butter-Milk.webp",
     "zAttachments/Pâté-Chinois.avif",
-    "zAttachments/budget_roast_turkey.jpg",
-    "zAttachments/ulster-fry.jpg",
-    "zAttachments/Weeknight Steak Fajitas.jpg",
-    "zAttachments/Grown Up Sloppy Joes.jpeg"
+    "zAttachments/budget_roast_turkey.jpg"
   ]
 }
