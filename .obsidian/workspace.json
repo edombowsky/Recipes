@@ -11,28 +11,6 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "recipe-box-dashboard-view",
-              "state": {},
-              "icon": "chef-hat",
-              "title": "Dashboard"
-            }
-          },
-          {
-            "id": "5e8fe37a792b09a8",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/Classic British Chip Shop Curry Sauce.md"
-              },
-              "icon": "lucide-file",
-              "title": "Classic British Chip Shop Curry Sauce"
-            }
-          },
-          {
-            "id": "7d04fca983715ac1",
-            "type": "leaf",
-            "state": {
               "type": "recipe-box-gallery-view",
               "state": {
                 "galleryState": {
@@ -44,53 +22,16 @@
                   "minRating": 0,
                   "neverCooked": false,
                   "excludeAllergens": false,
-                  "search": "guac",
+                  "search": "",
                   "fieldFilters": []
                 },
-                "filterPanelOpen": false
+                "filterPanelOpen": true
               },
               "icon": "layout-grid",
               "title": "Recipe gallery"
             }
-          },
-          {
-            "id": "adbeb2a1f544a0ec",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/Classic Beef Stew.md"
-              },
-              "icon": "lucide-file",
-              "title": "Classic Beef Stew"
-            }
-          },
-          {
-            "id": "4aa466b995c923e3",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/Homemade Chip Shop Curry Sauce.md"
-              },
-              "icon": "lucide-file",
-              "title": "Homemade Chip Shop Curry Sauce"
-            }
-          },
-          {
-            "id": "2b9d5526006a499c",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/The BEST Black Bean Burgers.md"
-              },
-              "icon": "lucide-file",
-              "title": "The BEST Black Bean Burgers"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -151,12 +92,11 @@
             "state": {
               "type": "notebook-navigator",
               "state": {},
-              "icon": "notebook-navigator",
-              "title": "Notebook Navigator"
+              "icon": "lucide-ghost",
+              "title": "notebook-navigator"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -175,9 +115,7 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {
-                "file": "Recipes/Homemade Chip Shop Curry Sauce.md"
-              },
+              "state": {},
               "icon": "lucide-info",
               "title": "File properties"
             }
@@ -256,52 +194,53 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "44e4b8c57475acc4",
+  "active": "71d312ff613054e5",
   "lastOpenFiles": [
-    "Recipes/The BEST Black Bean Burgers.md",
+    "Recipes/Snickerdoodle Mug Cake.md",
+    "Recipes/Simple Guacamole.md",
+    "Recipes/Easy Green Bean Salad.md",
+    "Recipes/Minestrone Soup.md",
+    "Recipes/Vegetarian Sausage Rolls.md",
+    "Recipes/Vegetarian Shepherd’s Pie.md",
+    "Recipes/Vegetarian Butternut Squash and Black Bean Enchiladas.md",
+    "Recipes/Roast Vegetarian Loaf.md",
+    "Recipes/Loaded Vegetarian Chili.md",
+    "Recipes/Vegan Sun Dried Tomato and Basil Butter.md",
+    "Recipes/Vegan Spanakopita.md",
+    "Recipes/Vegan Sausage.md",
+    "Recipes/Vegan Red Pepper Pasta with Charred Corn & Basil.md",
+    "Recipes/Vegan Parmesan Cheese.md",
+    "Recipes/Vegan Mushroom Gravy.md",
+    "Recipes/Vegan English Muffins.md",
+    "Recipes/Vegan Crab Cakes.md",
+    "Recipes/Vegan Chickpea and Black Bean Burger.md",
+    "Recipes/Easy Vegan Cream Cheese.md",
+    "Recipes/Vegan Burger.md",
+    "90 Organize/Templates/Template - Recipe.md",
+    "90 Organize/Classes/Recipe.md",
+    "Lookup - Diet Types.md",
+    "Recipes/2-Hour Crusty No Knead Rolls.md",
+    "Recipes/2-Minute Chocolate Frosting.md",
+    "Recipes/2 Ingredient No Yeast Artisan Bread.md",
+    "zAttachments/ricotta-scrambed-eggs.avif",
+    "zAttachments/Unconfirmed 134797.crdownload",
+    "zAttachments/Shakshuka-feta.avif",
+    "zAttachments/Unconfirmed 884454.crdownload",
     "zAttachments/Black-Bean-Burgers.jpg",
     "zAttachments/Unconfirmed 520517.crdownload",
-    "Recipes/Homemade Chip Shop Curry Sauce.md",
-    "Recipes/Good Sources of Online Recipes and Tools.md",
     "zAttachments/Homemade-chip-shop-curry-sauce.webp",
     "zAttachments/Unconfirmed 58342.crdownload",
     "zAttachments/Homemade Chip Shop Curry Sauce Nutrition.webp",
-    "Recipes/Classic Beef Stew.md",
-    "Recipes/Fasolakia (Greek Green Beans in Tomato Sauce).md",
     "zAttachments/fasolakia-serving.avif",
     "zAttachments/Unconfirmed 129353.crdownload",
-    "Untitled.md",
-    "Recipes/Classic British Chip Shop Curry Sauce.md",
     "zAttachments/chip-shop-curry-sauce.webp",
     "zAttachments/Unconfirmed 740556.crdownload",
     "zAttachments/Classic-Beef-Stew.webp",
-    "Recipes/Simple Guacamole.md",
-    "Recipes/Chicken & Dumpling Soup.md",
     "zAttachments/Chicken & Dumpling Soup.jpeg",
-    "Recipes/Guacamole.md",
-    "Recipes/Best Tomato Tart with Puff Pastry.md",
-    "Recipes/2 Ingredient No Yeast Artisan Bread.md",
-    "Recipes/16 Types Of Salt And How To Use Them.md",
-    "Recipes/Vegan Crab Cakes.md",
-    "90 Organize/Templates/Template - Recipe.md",
-    "90 Organize/Lookups/Lookup - Recipe Type.md",
-    "90 Organize/Lookups/Lookup - Recipe Rating.md",
-    "90 Organize/Lookups/Lookup - Recipe Meal Type.md",
-    "90 Organize/Lookups/Lookup - Recipe Cuisine.md",
-    "90 Organize/Lookups/Lookup - Recipe Course.md",
-    "90 Organize/Lookups/Lookup - Recipe Category.md",
-    "90 Organize/Content Maps/Vegetarian Recipes.md",
-    "90 Organize/Content Maps/Vegan Recipes.md",
-    "90 Organize/Content Maps/Recipes by Meal Type.md",
-    "90 Organize/Content Maps/Recipes by Cuisine.md",
     "90 Organize/Bases/Recipe Index.base",
     "90 Organize/Templates",
     "90 Organize/Lookups",
     "90 Organize/Content Maps",
-    "90 Organize/Classes",
-    "90 Organize/Bases",
-    "zAttachments/How-To-Make-Butter-Milk.webp",
-    "zAttachments/Pâté-Chinois.avif",
-    "zAttachments/budget_roast_turkey.jpg"
+    "zAttachments/How-To-Make-Butter-Milk.webp"
   ]
 }

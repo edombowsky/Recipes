@@ -2,7 +2,7 @@
   "recipeFolders": [
     "Recipes"
   ],
-  "openGalleryOnFolderClick": false,
+  "openGalleryOnFolderClick": true,
   "openGalleryOnFolderClickSubfolders": false,
   "mealPlanPath": "Meal Plan.md",
   "groceryListPath": "Grocery List.md",
@@ -132,7 +132,7 @@
       "isDefault": true
     }
   ],
-  "showHighGIWarnings": false,
+  "showHighGIWarnings": true,
   "giDictionary": "# High-glycemic foods (GI >= 70)\n# One regex pattern per line. Lines starting with # are comments.\n\n# Refined grains and rices\nwhite rice\njasmine rice\nshort.grain rice\ninstant rice\nrice flour\n\n# White bread products\nwhite bread\nbagel\nbaguette\nciabatta\nenglish muffin\nwhite roll\nwhite bun\nwhite pita\n\n# Crackers\nrice cake\nrice cracker\nwater cracker\ncracker\npretzel\n\n# Cereals\ncornflakes\ncorn flakes\nrice krispies\npuffed rice\ninstant oat\n\n# Sugars\n\\bsugar\\b\nbrown sugar\npowdered sugar\nconfectioner.s sugar\ncorn syrup\nhigh.fructose corn syrup\n\\bhfcs\\b\n\\bglucose\\b\n\\bdextrose\\b\n\\bmaltose\\b\ngolden syrup\nrice syrup\n\n# Other high-GI foods\ndonut\ndoughnut\n\\bsoda\\b\nwatermelon\n\\bdates\\b\nfrench fries\nmashed potato\nbaked potato",
   "ingredientUnitSynonyms": "",
   "ingredientFillerWord": "of",
@@ -206,10 +206,20 @@
       "splitArray": false,
       "enabled": true,
       "builtin": true
+    },
+    {
+      "type": "badge",
+      "property": "cuisine",
+      "label": "Cuisine",
+      "color": "default",
+      "valueType": "auto",
+      "splitArray": false,
+      "enabled": true,
+      "builtin": false
     }
   ],
   "showRecipeSource": true,
-  "showTagsInHeader": true,
+  "showTagsInHeader": false,
   "prefixTagsWithHash": true,
   "showFullTagPath": false,
   "exportFolder": "Recipe Exports",
@@ -225,13 +235,20 @@
     "minRating": 0,
     "neverCooked": false,
     "excludeAllergens": false,
-    "search": "guac",
+    "search": "",
     "fieldFilters": []
   },
   "galleryRememberFilters": false,
   "enableDashboard": true,
   "dashboardActivityRangeWeeks": 8,
   "shareServerUrl": "https://share.arcanerecipes.com",
+  "pantryEnabled": false,
+  "pantryServerUrl": "",
+  "pantryUsername": "",
+  "pantryAppPassword": "",
+  "pantryHouseId": 0,
+  "pantryListId": 0,
+  "pantryAutoSyncMinutes": 0,
   "shareDataProperty": "recipe-share",
   "userGuid": "11d5d031-8f59-4702-9b0d-a2ea2933a95c",
   "userShortId": "eigaua",
