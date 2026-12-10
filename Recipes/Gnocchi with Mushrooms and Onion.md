@@ -27,7 +27,8 @@ cssclasses:
 created: 2025.05.07 22:46:33.000 -0700
 updated: 2025.05.16 16:43:20.543 -0700
 banner: "[[gnocchi-with-mushrooms-and-onion.jpg]]"
-diet: []
+diet:
+  - vegetarian
 ---
 
 ## Ingredients

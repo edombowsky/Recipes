@@ -23,7 +23,8 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 22:37:40.441-07:00
 banner: "[[potato-puree.webp]]"
-diet: []
+diet:
+  - vegetarian
 ---
 
 Potato Purée, or Pomme Purée as the French call it, is the classiest way to eat potatoes. In this recipe I’ll show you how to get the creamiest, silkiest potato puree of your life. The only regret you will have is that you did not make more.
@@ -43,5 +44,7 @@ Potato Purée, or Pomme Purée as the French call it, is the classiest way to ea
 4. Add heavy cream and mix.
 5. Press mashed potatoes through a fine mesh strainer for a silky purée. I typically use a small ladle to push them through.
 6. Adjust with more cream and salt if needed, ensuring potatoes remain slightly loose.
+
+## Notes
 
 ![](https://www.youtube.com/watch?v=n1IqYdHxygE)

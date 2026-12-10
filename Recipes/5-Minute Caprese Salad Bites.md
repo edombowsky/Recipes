@@ -30,7 +30,8 @@ cook_history:
     note: Took to Erin's as an appetizer; well received
 last_made: 2026-07-11
 cooked_count: 1
-diet: []
+diet:
+  - vegetarian
 ---
 
 Need an appetizer that looks impressive but won’t keep you in the kitchen for hours? These Caprese salad bites come together in minutes with juicy tomatoes, fresh mozzarella, and basil—drizzled in high-quality olive oil. You’ll be a kitchen hero in no time.

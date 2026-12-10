@@ -34,7 +34,8 @@ recipe-share:
   token: LrKsgWBKr6xaGBiQfSJiZqMpITBEG5FP
   created: 2026-11-13T04:13:56.062Z
   expires: 2027-02-11T04:13:55.197Z
-diet: []
+diet:
+  - vegetarian
 ---
 
 This rustic tomato tart with puff pastry is a simple, tasty appetizer for a casual dinner party or a light lunch served with a salad and a glass of wine.

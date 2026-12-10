@@ -36,7 +36,8 @@ cook_hIstory:
     note: ""
 last_made: 2026-12-05
 cooked_count: 2
-diet: []
+diet:
+  - vegetarian
 ---
 An easy homemade version of proper British chip shop curry sauce! Perfect served on fat, British-style chips.
 

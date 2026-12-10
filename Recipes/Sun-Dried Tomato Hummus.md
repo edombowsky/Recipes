@@ -23,7 +23,8 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.13 12:30:32.691-07:00
 banner: "[[Sun-dried-tomato-hummus.jpg]]"
-diet: []
+diet:
+  - vegetarian
 ---
 
 This sun-dried tomato hummus takes just minutes to make, with only a few ingredients, and it tastes so much better than shop-bought hummus!

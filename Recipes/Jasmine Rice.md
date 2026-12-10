@@ -28,7 +28,8 @@ cssclasses:
 created: 2025.05.15 22:19:00.000-07:00
 updated: 2026.08.01 20:12:48.334-07:00
 banner: "[[Jasmine-Rice.webp]]"
-diet: []
+diet:
+  - vegetarian
 ---
 
 **You’ve been cooking Jasmine Rice wrong your whole life!** Most recipes get it wrong because it’s not widely known that jasmine rice is softer than most, so you need LESS water than normal white rice so it’s fluffy rather than gummy.  Use just 1 1/4 cups water for every 1 cup of jasmine rice (the standard for typical white rice is 1 1/2 cups water to 1 cup rice).
