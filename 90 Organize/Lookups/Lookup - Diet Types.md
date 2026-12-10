@@ -1,0 +1,3 @@
+vegan
+vegetarian
+gluten-free

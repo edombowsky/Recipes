@@ -60,7 +60,7 @@ fields:
     type: Multi
     options:
       sourceType: ValuesListNotePath
-      valuesListNotePath: Lookup - Diet Types.md
+      valuesListNotePath: 90 Organize/Lookups/Lookup - Diet Types.md
     path: ""
 icon: fork-knife-crossed
 extends:

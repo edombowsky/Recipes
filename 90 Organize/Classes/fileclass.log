@@ -2,3 +2,4 @@
 # One line per event: timestamp, level, event id, message, JSON details.
 # Fileclass never edits a fileClass definition on its own; these are yours to act on.
 2026-12-10 16:29:46	INFO	schema.fields-inserted	Recipe: inserted 1304 field(s) across 608 note(s)	{"fileClass":"Recipe","fields":1304,"notes":608}
+2026-12-10 16:34:49	ERROR	schema.file-moved	Recipe › diet: "Lookup - Diet Types.md" moved to "90 Organize/Lookups/Lookup - Diet Types.md" — the field offers no values	{"fileClass":"Recipe","field":"diet","key":"valuesListNotePath","from":"Lookup - Diet Types.md","to":"90 Organize/Lookups/Lookup - Diet Types.md"}
