@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.20 09:48:38.000-08:00
 updated: 2026.04.09 00:37:50.285-07:00
 banner: "[[20-Minute-Pizza-Dough.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

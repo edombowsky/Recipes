@@ -24,6 +24,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-28 10:04:26.869-07:00
 banner: "[[cajun-gumbo-with-rice.webp]]"
+diet: []
 ---
 
 ## Ingredients

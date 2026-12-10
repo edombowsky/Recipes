@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[shrimp-orzo.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

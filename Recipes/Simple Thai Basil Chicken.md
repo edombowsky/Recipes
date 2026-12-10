@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Simple-Thai-Basil-Chicken.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

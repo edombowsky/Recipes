@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[pickled-red-onions.jpeg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

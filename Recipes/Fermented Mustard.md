@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[Fermented-Mustard.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

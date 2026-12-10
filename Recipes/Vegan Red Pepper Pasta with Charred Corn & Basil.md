@@ -24,6 +24,9 @@ obsidianUIMode: preview
 cssclasses:
   - obsidian-banner
 banner: "[[vegan-red-pepper-pasta.jpg]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 18:13:20.000 -0700
 updated: 2025.03.09 18:26:05.325 -0700
 banner: "[[ras-al-hanout.jpg]]"
+diet: []
 ---
 
 Ras el Hanout, a North African Spice (Tunisian, Moroccan, and Algerian) mix, is a pungent, earthy spice blend with a balance of sweet and bitter elements, as well as floral notes. Its name translates from Arabic as “head of the shop" because all the best spices go into it!

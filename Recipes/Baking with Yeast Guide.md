@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.08 23:44:15.000 -0700
 updated: 2025.07.15 15:06:33.548 -0700
 banner: "[[spoon_with_active_dry_yeast_for_baking_bread.jpg]]"
+diet: []
 ---
 Reference this Baking with Yeast Guide whenever you work with baker’s yeast. I include practical answers to all of your common yeast questions.
 

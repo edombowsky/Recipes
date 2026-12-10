@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.08.18 21:58:01.824 -0700
 updated: 2024.08.18 22:01:47.411 -0700
 banner: "[[lemon-vinaigrette.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

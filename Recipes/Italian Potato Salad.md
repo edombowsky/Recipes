@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 13:08:07.000 -0700
 updated: 2025.03.09 17:00:06.450 -0700
 banner: "[[italian-potato-salad.jpg]]"
+diet: []
 ---
 
 Italian potato salad swaps rich mayonnaise for bright, fresh, and briny flavor and classic Mediterranean staples. Its great served a few minutes after preparing, but the flavours are even better if you’d let the salad sit for a few hours to marinate.

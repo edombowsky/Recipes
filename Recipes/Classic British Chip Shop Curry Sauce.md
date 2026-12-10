@@ -2,9 +2,9 @@
 class: Recipe
 type:
   - recipe
-rating:
+rating: 1
 favourite:
-tried:
+tried: true
 vegan:
 vegetarian:
 meal_type: Side
@@ -23,6 +23,13 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.07.11 17:50:56.798 -0700
 banner: "[[chip-shop-curry-sauce.webp]]"
+cook_hIstory:
+  - id: mxi4riug-cdk6
+    date: 2026-11-26
+    note: Did not like it
+last_made: 2026-11-26
+cooked_count: 1
+diet: []
 ---
 
 Classic British Chip Shop Curry Sauce should be thick enough to cling to hot chips, not so thick that it sits like paste. This version has the familiar warm curry powder flavour, a small hit of vinegar, and the gentle sweetness you get from apple and onion.
@@ -86,3 +93,7 @@ For the smoothest finish, use an immersion blender directly in the pan. A standa
 
 > [!qna] How long does chip shop curry sauce keep?
 > Keep it in an airtight container in the fridge for up to 4 days. Reheat it in a small pan with a splash of water or stock because it thickens as it cools.
+
+## Cook History
+<!-- This section managed by the Recipe Box plugin. Manual edits will be overwritten. -->
+- **2026-11-26:** Did not like it <!--rb-id:mxi4riug-cdk6-->

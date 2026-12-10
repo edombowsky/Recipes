@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.10 11:06:34.000 -0700
 updated: 2024.10.10 11:11:35.682 -0700
 banner: "[[feta-vinaigrette.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

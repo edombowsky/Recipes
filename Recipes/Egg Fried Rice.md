@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Egg-Fried-Rice.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

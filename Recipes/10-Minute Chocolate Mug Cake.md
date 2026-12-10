@@ -33,6 +33,9 @@ recipe-share:
   token: O8zXvdJ1dThZc5ik2xdPxBscTWl2-U8x
   created: 2026-11-06T05:33:13.718Z
   expires: 2027-02-04T05:33:13.087Z
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

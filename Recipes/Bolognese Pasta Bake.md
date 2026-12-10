@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[bolognese-pasta-bake.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

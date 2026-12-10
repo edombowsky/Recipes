@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[chicken-fajita.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

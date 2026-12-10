@@ -23,6 +23,9 @@ meal_type:
   - Side
   - Lunch
 banner: "[[White-Bean-Salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

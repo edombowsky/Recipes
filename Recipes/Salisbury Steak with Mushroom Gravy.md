@@ -22,6 +22,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[salisbury-steak-recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

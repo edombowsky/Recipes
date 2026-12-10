@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[easy-dijon-chicken.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

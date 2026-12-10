@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Side
 banner: "[[Black-Bean-and-Corn-Salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

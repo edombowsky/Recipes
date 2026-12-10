@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Gochujang-Green-Beans.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

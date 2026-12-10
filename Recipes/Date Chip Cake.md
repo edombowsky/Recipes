@@ -24,6 +24,7 @@ cssclasses:
 created: 2024.12.31 14:54:03.000-08:00
 updated: 2026.08.01 20:05:34.235-07:00
 banner: "[[chocolate-date-cake.jpeg]]"
+diet: []
 ---
 
 ## Ingredients

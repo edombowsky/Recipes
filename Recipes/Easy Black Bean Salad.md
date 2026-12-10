@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Lunch
 banner: "[[Black-Bean-Salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

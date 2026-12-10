@@ -28,6 +28,7 @@ cssclasses:
 created: 2025.02.15 12:15:34.000 -0800
 updated: 2025.02.15 12:36:00.916 -0800
 banner: "[[thai-chicken-satay.jpg]]"
+diet: []
 ---
 Chicken Satay is a classic easy appetizer to serve with peanut dipping sauce. I love making it a main dish by serving this up with coconut rice and tossing the sauce with some veggies! Grill these chicken skewers and serve them up with my slightly sweet and slightly spicy peanut dipping sauce.
 

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[beef-bourguignon-recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

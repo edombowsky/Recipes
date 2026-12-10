@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.26 18:35:25.000 -0700
 updated: 2025.03.17 15:28:53.832 -0700
 banner: "[[pesto.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

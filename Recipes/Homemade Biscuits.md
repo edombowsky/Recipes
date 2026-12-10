@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.05.16 15:56:44.000-07:00
 updated: 2026.01.11 17:45:40.950-08:00
 banner: "[[biscuit.jpg]]"
+diet: []
 ---
 
 These **homemade biscuits** are soft and buttery with dozens of flaky layers. This biscuit recipe requires just 7 ingredients, and they’re ready in about 35 minutes.

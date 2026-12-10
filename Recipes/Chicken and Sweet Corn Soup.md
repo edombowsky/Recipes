@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.12 15:28:31.745-08:00
 banner: "[[Chicken-and-Sweet-Corn-Soup.jpg]]"
+diet: []
 ---
 
 This homemade chicken and sweet corn soup is impossible to resist! It takes me right back to my favourite Chinese restaurant growing up. 

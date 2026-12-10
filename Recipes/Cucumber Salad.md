@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[cucumber-salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

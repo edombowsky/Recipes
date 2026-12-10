@@ -25,6 +25,9 @@ meal_type:
   - Dinner
   - Side
 banner: "[[Quick-Curry-Sauce.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

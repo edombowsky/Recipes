@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Swedish-Meatballs.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

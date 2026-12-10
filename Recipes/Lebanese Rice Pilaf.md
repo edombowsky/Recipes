@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 09:10:55.000 -0800
 updated: 2025.03.08 22:35:13.458 -0800
 banner: "[[lebanese-rice-pilaf.jpg]]"
+diet: []
 ---
 This easy Lebanese Rice (Arabic rice) pilaf is a staple in Middle Eastern cooking. Toasted vermicelli rice noodles, rice, and chicken stock make this such an aromatic side dish! Serve with kabobs, shawarma, and so much more!
 

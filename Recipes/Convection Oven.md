@@ -21,6 +21,7 @@ cssclasses:
 created: 2025.01.14 07:41:55.000 -0800
 updated: 2025.01.14 15:49:53.185 -0800
 banner: "[[convection-oven.avif]]"
+diet: []
 ---
 - [Convection Fan (When It Helps and When It Hurts)](https://www.youtube.com/watch?v=yChMJQYmPRM)
 - [What is a Convection Oven & How to Use It — KitchenAid](https://www.kitchenaid.com/pinch-of-help/major-appliances/what-is-convection-oven-baking-cooking.html)

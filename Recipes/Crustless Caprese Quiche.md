@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Crustless-Caprese-Quiche.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

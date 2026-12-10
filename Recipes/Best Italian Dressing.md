@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.04.24 20:36:12.000 -0700
 updated: 2025.04.24 20:44:27.539 -0700
 banner: "[[best-italian-dressing.jpg]]"
+diet: []
 ---
 The perfect balance of flavours, get ready to whip up the BEST, most flavourful homemade Italian dressing recipe in less than 5 minutes!  Perfect on green salads, pasta salads or as a marinade!
 

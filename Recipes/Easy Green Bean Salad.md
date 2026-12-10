@@ -24,6 +24,8 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 20:21:57.903-07:00
 banner: "[[easy-green-bean-salad.jpg]]"
+diet:
+  - vegetarian
 ---
 
 What makes this fresh green bean salad so good is that the beans soak up the vinaigrette while they are still warm for great flavour.

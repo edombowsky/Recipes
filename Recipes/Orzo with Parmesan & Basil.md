@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Orzo-with-Parmesan-and-Basil.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

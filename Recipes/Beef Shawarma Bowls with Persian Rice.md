@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.14 23:12:50.000 -0800
 updated: 2025.03.08 22:33:06.423 -0800
 banner: "[[beef-shawarma-bowls-with-persian-rice-pilaf.jpg]]"
+diet: []
 ---
 Marinated Beef Shawarma bowls with the most fragrant Persian rice Pilaf. I loaded this shawarma bowl up with fresh cucumbers, sliced onions, kalamata olives, and a dollop of baba ganoush. It’s seriously so delicious!
 

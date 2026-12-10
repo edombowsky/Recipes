@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.08.11 17:04:16.567 -0700
 banner: "[[Honey Sriracha Brussels Sprouts.jpg]]"
+diet: []
 ---
 
 Sweet and spicy with a crispy outside and a soft inside, these honey sriracha Brussels sprouts are SO good! Such a great way to kick up these often neglected little veggies to crave-worthy status. These take just minutes to prepare before oven roasting for a half hour.

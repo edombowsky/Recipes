@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[garlic-mustard-salmon.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

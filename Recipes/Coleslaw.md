@@ -24,6 +24,7 @@ cssclasses:
 created: 2024.12.10 08:56:13.000-08:00
 updated: 2026.08.01 20:17:24.167-07:00
 banner: "[[coleslaw-recipe.jpg]]"
+diet: []
 ---
 
 ## Ingredients

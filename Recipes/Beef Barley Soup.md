@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[beef-barley-soup-recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

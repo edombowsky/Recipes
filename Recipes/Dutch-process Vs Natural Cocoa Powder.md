@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.08 23:05:00.000 -0700
 updated: 2025.05.08 23:17:55.155 -0700
 banner: "[[spoonful-of-cocoa.webp]]"
+diet: []
 ---
 Today, I’m demystifying the difference between Dutch-process and natural cocoa powder. Like the [[Baking Powder vs Baking Soda|baking powder vs. baking soda]] head-scratcher, the difference between these two types of unsweetened cocoa powders is beyond confusing. When I first began, most explanations I saw on the internet left me even more puzzled than when I started reading. So, let me break things down for you in regular terms.
 

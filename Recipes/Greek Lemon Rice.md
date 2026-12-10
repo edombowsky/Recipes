@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.09 10:26:29.000-07:00
 updated: 2025.12.15 22:46:57.016-08:00
 banner: "[[greek-lemon-rice.jpg]]"
+diet: []
 ---
 Best Greek lemon rice recipe! Loads of flavour from onions, garlic, lemon juice and fresh herbs. Be sure to check out the notes for tips and ideas for what to serve it with.
 

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[guacamole.jpeg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

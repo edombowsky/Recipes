@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[cauliflower-curry-without-onion-or-garlic.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

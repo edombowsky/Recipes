@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.10.05 15:41:47.000 -0700
 updated: 2025.03.17 15:57:14.668 -0700
 banner: "[[pickled-cherry-tomatoes-red-onions-and-cucumbers.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

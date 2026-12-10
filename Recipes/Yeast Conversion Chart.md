@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.08 22:27:12.000 -0700
 updated: 2025.05.08 22:32:02.319 -0700
 banner: "[[yeasts.jpg]]"
+diet: []
 ---
 **Using the chart below, determine your yeast requirements based on the total amount of flour in your recipe.**
 

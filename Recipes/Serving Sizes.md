@@ -20,6 +20,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.04.23 23:19:36.703-07:00
 banner: "[[how-much-is-a-serving-size-of-jasmine-rice.png]]"
+diet: []
 ---
 
 ## Rice

@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.08.22 20:18:41.682 -0700
 updated: 2024.08.22 20:29:10.100 -0700
 banner: "[[baked-ziti.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

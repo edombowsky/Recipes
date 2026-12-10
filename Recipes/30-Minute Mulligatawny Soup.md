@@ -25,6 +25,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[mulligatawny-soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 # Ingredients

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.03 17:23:56.081-07:00
 banner: "[[Easy Tomato Soup with Canned Tomatoes.webp]]"
+diet: []
 ---
 
 ## Ingredients

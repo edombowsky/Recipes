@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.09.13 16:51:47.186 -0700
 banner: "[[grilled-pink-and-spiny-scallops.jpg]]"
+diet: []
 ---
 After making [[How To Grill Pink And Spiny Scallops]] you can eat them plain or top them with your favourite sauce.  At the BC Seafood Festival, Chef Josh Gonneau served them with this delicious Maple Shallot Mignonette.
 

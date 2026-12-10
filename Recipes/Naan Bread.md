@@ -23,6 +23,9 @@ meal_type:
   - Side
   - Bread
 banner: "[[naan-bread.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

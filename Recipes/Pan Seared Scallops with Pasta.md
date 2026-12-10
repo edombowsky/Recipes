@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Pan-Seared-Scallops-with-Pasta.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

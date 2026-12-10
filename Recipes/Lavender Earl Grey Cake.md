@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.08.11 14:56:35.691 -0700
 banner: "[[Lavender-Earl-Grey-Cake-And-Frosting.jpg]]"
+diet: []
 ---
 
 This moist and easy lavender earl grey cake might just be the most flavourful and fun cake you've ever tried! Steeping the lavender and tea in milk creates a fragrant and herbal flavour that is delicate and decadent all at once. With just 20 minutes prep and 30 to bake, you'll have this cake ready in under 1 hour!

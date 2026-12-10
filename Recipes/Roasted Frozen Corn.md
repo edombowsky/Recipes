@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.04.15 15:33:23.000-07:00
 updated: 2026.08.01 19:52:36.121-07:00
 banner: "[[roasted-frozen-corn.jpg]]"
+diet: []
 ---
 
 ## Ingredients

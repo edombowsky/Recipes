@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.09.26 21:08:44.305 -0700
 banner: "[[apple-crisp-one.jpg]]"
+diet: []
 ---
 
 This single serving **apple crisp** delivers all the flavors of a classic dessert in just 30 minutes. Made with one apple, it features tender, cinnamon-spiced apples beneath a crisp, buttery topping. It’s a simple and satisfying way to enjoy a warm homemade treat.

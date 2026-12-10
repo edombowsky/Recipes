@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.01.23 18:16:04.000-08:00
 updated: 2026.04.09 00:28:27.662-07:00
 banner: "[[chilli-cheese-popcorn.jpeg]]"
+diet: []
 ---
 
 Because cheesy popcorn is totally irresistible. Nutritional yeast is the secret ingredient that brings you super “cheesy” popcorn without, well, the cheese.

@@ -19,6 +19,9 @@ cssclasses:
 meal_type:
 course:
 banner: "[[cooked-farfalle-on-wooden-spoon-above-a-pot.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## So, What Does Al Dente Mean?

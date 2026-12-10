@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.08.11 17:07:58.055 -0700
 banner: "[[scallop-thai-curry.jpg]]"
+diet: []
 ---
 
 This scallop curry is creamy, fragrant, sweet, savoury and a little bit spicy. With less than 10 ingredients and 30 minutes, this dinner is easy to make any night of the week. Coconut milk and spicy Thai red curry paste pair up to take your taste buds to Thailand. Ready? Let's go! (This is gluten-free and dairy free.)

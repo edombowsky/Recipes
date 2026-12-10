@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 09:30:04.000 -0800
 updated: 2024.11.20 09:39:18.596 -0800
 banner: "[[polish-chrusciki.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

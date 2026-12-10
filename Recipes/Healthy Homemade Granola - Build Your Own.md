@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Breakfast
 banner: "[[Homemade-Granola-Clumpy.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ![[Build-Your-Own-Healthy-Homemade-Granola-the-Ultimate-Guide.webp]]

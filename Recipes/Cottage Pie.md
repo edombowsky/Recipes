@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[cottage_pie.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

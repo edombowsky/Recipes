@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 19:31:48.000 -0700
 updated: 2025.03.09 19:46:37.548 -0700
 banner: "[[greek-chicken-souvlaki.jpg]]"
+diet: []
 ---
 This homemade chicken souvlaki recipe takes you to the streets of Athens! Complete with the best souvlaki marinade; instructions for indoor or outdoor grilling; and what to serve with your souvlaki.
 

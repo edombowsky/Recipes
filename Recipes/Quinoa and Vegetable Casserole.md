@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.27 08:09:36.000 -0700
 updated: 2024.09.27 08:14:02.658 -0700
 banner: "[[quinoa-and-vegetable-casserole.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

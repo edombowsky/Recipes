@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.09.23 07:17:44.461 -0700
 updated: 2024.11.03 17:38:10.214 -0800
 banner: "[[vegan-herb-butter.webp]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

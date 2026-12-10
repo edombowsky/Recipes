@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.09.23 06:42:21.831 -0700
 updated: 2025.03.17 15:04:08.851 -0700
 banner: "[[Italian-Vinaigrette.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

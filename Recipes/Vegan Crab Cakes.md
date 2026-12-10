@@ -27,6 +27,8 @@ cssclasses:
 created: 2025-03-09 09:36:45.000-07:00
 updated: 2026-11-06 12:29:58.719-07:00
 banner: "[[vegan-mediterranean-artichoke-crab-cakes.jpg]]"
+diet:
+  - vegan
 ---
 
 These vegan crab cakes, made with canned artichokes and chickpeas, are more Greek than Maryland! Aromatic fresh dill, bright roasted red peppers, and a touch of smoked paprika give these meat-free delights a distinctly Mediterranean flare.

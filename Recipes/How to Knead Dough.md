@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.08 23:55:56.000 -0700
 updated: 2025.05.09 00:10:32.020 -0700
 banner: "[[Artisan-Bread-Dough.jpg]]"
+diet: []
 ---
 
 Today, I’m teaching you the basics you need to know about how to knead dough. Learn why kneading is an important and necessary step in most yeasted bread recipes, how to do it properly, and how to know when your dough has been kneaded long enough and is ready to rise. In this post & video, I demonstrate 2 techniques I use, which you can use with any yeast dough that requires kneading, whether you’re baking sandwich bread, cinnamon rolls, or homemade pizza.

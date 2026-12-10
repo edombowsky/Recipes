@@ -24,6 +24,9 @@ meal_type:
   - Breakfast
   - Brunch
 banner: "[[MicrowavePoachedEggs.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[garlic-sauce-with-shrimp.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ meal_type:
   - Dinner
   - Lunch
 banner: "[[korma-lamb-and-vegetable-curry.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

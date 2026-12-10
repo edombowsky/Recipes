@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.09.23 06:59:14.857 -0700
 updated: 2025.03.17 14:59:15.848 -0700
 banner: "[[Balsamic-Vinaigrette.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

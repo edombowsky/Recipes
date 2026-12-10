@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.07 23:15:10.000 -0800
 updated: 2025.03.07 23:24:51.149 -0800
 banner: "[[greek-bean-soup-fasolada.jpeg]]"
+diet: []
 ---
 
 Fasolada is sometimes called the ‘national food’ of Greeks because it is so popular. There are also loads of variations you can add to make it just as you love it. It is a simple recipe that focuses on the beans and a few extra ingredients for extra flavour.

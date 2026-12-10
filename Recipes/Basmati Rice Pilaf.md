@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.22 18:29:56.342 -0700
 updated: 2024.09.22 18:33:22.463 -0700
 banner: "[[Basmati-Rice-Pilaf.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -24,6 +24,9 @@ meal_type:
   - Side
   - Bread
 banner: "[[Delicious-Bread-For-Breakfast.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

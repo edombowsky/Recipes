@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.08.31 12:46:12.155-07:00
 updated: 2026.08.01 20:05:54.431-07:00
 banner: "[[green-lentil-curry.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

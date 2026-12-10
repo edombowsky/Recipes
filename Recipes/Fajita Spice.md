@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[fajita-spice-blend.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

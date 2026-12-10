@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.29 15:23:56.000 -0700
 updated: 2025.03.29 15:39:02.381 -0700
 banner: "[[seafood-laksa.webp]]"
+diet: []
 ---
 This Thai-inspired seafood laksa is a great way to get a fabulous spicy noodle dish on the table quickly, using only one pan and ready in less than 30 minutes.  If you like spicy Thai food like I do, then you will LOVE this!
 

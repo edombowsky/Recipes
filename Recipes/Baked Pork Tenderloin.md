@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.04 21:27:07.522-07:00
 updated: 2026.08.01 20:24:06.056-07:00
 banner: "[[baked-pork-tenderloin.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[blisteredTomatoAndCanneliniSpirals.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

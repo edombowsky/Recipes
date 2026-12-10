@@ -22,6 +22,9 @@ meal_type:
   - Side
   - Seasoning
 banner: "[[Chilli-Oil.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

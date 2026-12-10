@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[beef-rendang.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

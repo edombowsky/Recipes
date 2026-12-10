@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[asian-tofu-rice-salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

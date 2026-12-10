@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.04.09 00:36:25.116-07:00
 banner: "[[3-Ingredient Easiest Bread.png]]"
+diet: []
 ---
 
 This easy 3-ingredient bread recipe proves you don’t need a long ingredient list to make real homemade bread. With yeast doing the work, this loaf comes out soft, simple, and perfect for beginners or anyone who wants fresh bread without overcomplicating it.

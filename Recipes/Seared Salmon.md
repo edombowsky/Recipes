@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.22 17:24:02.511 -0700
 updated: 2024.09.22 17:29:57.360 -0700
 banner: "[[seared-salmon.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -26,6 +26,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[vegan-sausage.webp]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

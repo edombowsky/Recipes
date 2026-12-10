@@ -25,6 +25,9 @@ meal_type:
   - Dinner
   - Side
 banner: "[[Turkey-Stuffing-Recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.09.09 21:22:33.975 -0700
 updated: 2025.03.17 15:22:46.876 -0700
 banner: "[[Homemade-Cashew-Butter.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

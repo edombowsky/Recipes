@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.06.04 17:10:47.000-07:00
 updated: 2026.08.01 19:51:33.967-07:00
 banner: "[[Prosciutto-Wrapped Halibut.webp]]"
+diet: []
 ---
 
 ## Ingredients

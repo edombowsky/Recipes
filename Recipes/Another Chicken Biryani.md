@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 20:30:14.656-07:00
 banner: "[[chicken-biryani.webp]]"
+diet: []
 ---
 
 Few chicken and rice dishes rival the magic of Biryani: tender chicken, fragrant rice, and bold spices in perfect harmony. In this beginner’s guide, you'll learn how to pick the right rice, master fried onions, mix your own masala, and marinate for maximum flavour. Then, we’ll layer it all together — and finish with a special cold-smoking step that adds a final, unforgettable touch.

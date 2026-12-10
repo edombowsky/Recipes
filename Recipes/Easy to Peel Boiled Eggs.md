@@ -19,6 +19,9 @@ cssclasses:
   - obsidian-banner
 meal_type:
 banner: "[[easy-to-peel-boiled-eggs.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

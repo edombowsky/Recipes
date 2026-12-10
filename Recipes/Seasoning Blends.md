@@ -20,6 +20,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[seasonings.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 Having a few homemade and ready-to-use seasoning blends in your pantry is a must! They come in handy for a quick mix and can add a lot of flavour to your dish. You might be wondering why make these seasoning blends like fajita seasoning, ranch seasoning, Italian herb seasoning etc., at home, rather than buy it at the store?

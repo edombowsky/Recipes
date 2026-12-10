@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.12.15 22:46:32.025-08:00
 banner: "[[Greek-Lemon-Rice-in-a-Pot.jpg]]"
+diet: []
 ---
 Greek lemon rice is a zesty, flavourful side dish that pairs perfectly with a range of grilled meats and veggies for a Mediterranean-inspired meal!
 

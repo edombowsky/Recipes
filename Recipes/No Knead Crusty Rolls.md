@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 09:57:07.000 -0800
 updated: 2024.11.20 10:13:56.933 -0800
 banner: "[[no-knead-crusty-rolls.jpg]]"
+diet: []
+vegetarian:
 ---
 I recommend an oven thermometer to make sure your oven is hot enough (For the original overnight method, simply switch to COOL water and let the dough rest overnight on the counter top for 8 to 24 hours). ALWAYS AERATE (not sift) YOUR FLOUR BEFORE MEASURING.
 

@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[butter-less_butter_chicken.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

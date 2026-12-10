@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.10.07 20:53:12.000-07:00
 updated: 2026.04.23 17:41:19.342-07:00
 banner: "[[easy-baked-onion-rings.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

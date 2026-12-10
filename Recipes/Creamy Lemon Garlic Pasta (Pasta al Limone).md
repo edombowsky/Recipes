@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 09:18:13.000 -0800
 updated: 2025.02.15 09:22:59.989 -0800
 banner: "[[creamy-lemon-garlic-pasta-pasta-al-limone.jpg]]"
+diet: []
 ---
 Creamy Lemon Garlic Pasta is so quick and easy to make! Start by infusing butter and olive oil with garlic and lots of lemon zest. Toss cooked spaghetti with cream and lemon juice until you've got the most luscious Pasta Al Limone! Top with lemon zest and grated parmesan cheese!
 

@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.03 15:01:16.000 -0800
 updated: 2025.03.17 16:02:24.372 -0700
 banner: "[[tom-yum-soup.webp]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

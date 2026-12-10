@@ -27,6 +27,9 @@ cssclasses:
 created: 2024.06.01 14:04:59.897-07:00
 updated: 2026.08.01 20:04:48.012-07:00
 banner: "[[Bean-Salad-Recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

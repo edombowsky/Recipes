@@ -33,6 +33,7 @@ cook_hIstory:
     note: Fantastic
 last_made: 2026-12-05
 cooked_count: 1
+diet: []
 ---
 
 ## Ingredients
@@ -41,7 +42,7 @@ cooked_count: 1
 - [ ] 1/2 green bell pepper
 - [ ] 1/2 small onion
 - [ ] 2 cloves garlic, peeled
-- [ ] 1 large egg, *, beaten
+- 1 large egg, beaten
 - [ ] 2/3 cup whole wheat breadcrumbs
 - [ ] 1 Tablespoon chili powder
 - [ ] 1 teaspoon ground cumin

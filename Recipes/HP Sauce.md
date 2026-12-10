@@ -24,6 +24,7 @@ cssclasses:
 created: 2024.12.19 18:48:56.000 -0800
 updated: 2025.03.17 15:55:30.500 -0700
 banner: "[[homemade-hp-sauce.jpg]]"
+diet: []
 ---
 
 ## Ingredients

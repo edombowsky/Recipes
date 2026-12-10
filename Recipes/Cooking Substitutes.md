@@ -22,5 +22,6 @@ created: 2024.12.10 08:52:42.000 -0800
 updated: 2025.01.15 09:42:05.386 -0800
 banner: "[[substitute-banner.webp]]"
 banner-y: 0.481
+diet: []
 ---
 ![[cooking-substitutes.jpg]]

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Lunch
 banner: "[[falafel.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

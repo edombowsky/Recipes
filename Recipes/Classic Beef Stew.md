@@ -27,6 +27,7 @@ calories: 539
 protein: 54
 fat: 18
 carbs: 32
+diet: []
 ---
 
 This classic beef stew recipe combines tender chunks of beef, carrots, and potatoes in a rich, deeply flavorful sauce. It’s the ultimate cold-weather comfort food.

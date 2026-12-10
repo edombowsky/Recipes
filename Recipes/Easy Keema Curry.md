@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.29 14:58:26.000 -0700
 updated: 2025.03.29 15:24:11.483 -0700
 banner: "[[easy-keema-curry.jpg]]"
+diet: []
 ---
 Who does not love a good curry, and this keema curry is ready in **under 30 minutes!** Using minced beef for a relatively inexpensive curry that has a hearty, meaty, flavour. It has subtle sweet pops from the peas that complement the aromatic spices beautifully, and a heat level you can adapt to suit everyone's tastes.  
 

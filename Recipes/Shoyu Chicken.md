@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[shoyu-chicken.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

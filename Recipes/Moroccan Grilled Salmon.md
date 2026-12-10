@@ -23,6 +23,9 @@ meal_type:
   - Dinner
 banner: "[[moroccan-salmon.png]]"
 modified: Monday, July 7th 2025, 8:42:42 pm
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

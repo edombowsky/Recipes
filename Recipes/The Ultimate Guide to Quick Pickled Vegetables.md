@@ -23,6 +23,9 @@ meal_type:
   - Side
   - Snack
 banner: "[[quick-pickled-vegetables.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

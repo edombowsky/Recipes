@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.12.15 18:14:36.299-08:00
 banner:
+diet: []
 ---
 This is a tasty turkey brine recipe for any poultry. It will make your bird very juicy, and gravy to die for! This is enough brine for a 10 to 18 pound turkey.
 

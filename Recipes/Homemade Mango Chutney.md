@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.29 14:25:44.000 -0700
 updated: 2025.03.29 14:41:17.246 -0700
 banner: "[[mango-chutney.webp]]"
+diet: []
 ---
 
 This homemade sweet, sticky mango chutney recipe has a slight spiciness, It makes the perfect accompaniment for any curry!  

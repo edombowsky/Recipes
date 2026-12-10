@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.08 22:28:51.000 -0800
 updated: 2025.03.09 13:52:51.766 -0700
 banner: "[[baked-falafel.jpg]]"
+diet: []
 ---
 
 This crispy-on-the-outside, fluffy-on-the-inside vegan delights are my family’s Egyptian falafel recipe with one minor adjustment. I finish them in the oven for a light and easy twist on the traditional fried falafel. Don't forget to soak the chickpeas overnight–and avoid any temptation to use canned! An overnight soak is all you need to tenderize the chickpeas and make the crispiest baked falafel with very little effort.

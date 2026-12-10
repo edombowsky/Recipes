@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[lemon-orzo-chicken-soup.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.22 18:23:12.866 -0700
 updated: 2024.09.22 18:27:18.109 -0700
 banner: "[[Mayo-Less-Coleslaw.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

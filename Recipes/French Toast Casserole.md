@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.11 16:40:34.510-08:00
 banner: "[[french-toast-casserole.jpg]]"
+diet: []
 ---
 
 This overnight French toast casserole recipe is the perfect breakfast for a crowd! It's simple and delicious, with a crisp topping and custardy middle.

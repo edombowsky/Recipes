@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.23 12:03:03.566 -0700
 updated: 2024.09.23 12:15:59.614 -0700
 banner: "[[one-pot-bean-and-quinoa.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

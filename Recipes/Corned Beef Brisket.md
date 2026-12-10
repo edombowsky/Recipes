@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.14 17:05:02.227 -0700
 updated: 2024.09.14 17:23:26.688 -0700
 banner: "[[corned-beef-brisket.avif]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

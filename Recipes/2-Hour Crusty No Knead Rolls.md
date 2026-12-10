@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 10:12:35.000-08:00
 updated: 2026.04.09 00:34:09.081-07:00
 banner: "[[2-hour-crusty-no-knead-rolls.jpg]]"
+diet: []
+vegetarian:
 ---
 
 These rolls depend on a very hot oven (450° F) for the initial blast of heat. My oven takes 35 minutes to reach 450. The best way to be sure is to use an oven thermometer. Always [[No Knead Crusty Rolls#Aerating Flour|aerate]] (not sift) your flour before measuring!

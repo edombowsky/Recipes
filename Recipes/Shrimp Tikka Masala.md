@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[shrimp-tikka-masala.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

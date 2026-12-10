@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.26 17:26:25.000 -0700
 updated: 2025.03.17 15:28:19.074 -0700
 banner: "[[gravy.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

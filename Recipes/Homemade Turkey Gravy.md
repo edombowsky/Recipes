@@ -23,6 +23,7 @@ cssclasses:
 created: 2024.12.29 13:30:15.000-08:00
 updated: 2026.08.01 19:37:12.856-07:00
 banner: "[[thanksgiving-gravy.jpg]]"
+diet: []
 ---
 
 ## Ingredients

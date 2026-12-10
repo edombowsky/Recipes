@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[chicken-and-corn-soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

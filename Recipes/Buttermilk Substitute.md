@@ -23,6 +23,7 @@ created: 2025.05.08 23:20:45.000 -0700
 updated: 2025.05.16 22:32:28.701 -0700
 banner: "[[carton-of-buttermilk.jpg]]"
 banner_y: 68
+diet: []
 ---
 Learn how to make an easy homemade buttermilk substitute for baking recipes, as well as what buttermilk does for baked goods, why it’s required in some baking recipes, and more about the unique properties of this curious ingredient. My team and I tested several substitutes including regular milk, DIY soured milk, sour cream, kefir, and powdered buttermilk.
 

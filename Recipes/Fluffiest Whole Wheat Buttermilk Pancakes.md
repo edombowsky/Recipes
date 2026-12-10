@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.15 11:56:05.000 -0800
 updated: 2025.02.15 12:09:05.312 -0800
 banner: "[[whole-wheat-buttermilk-pancakes.jpg]]"
+diet: []
 ---
 
 ## Ingredients

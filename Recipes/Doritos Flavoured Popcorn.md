@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.01.23 18:16:04.000-08:00
 updated: 2026.04.09 00:31:38.324-07:00
 banner: "[[chilli-cheese-popcorn.jpeg]]"
+diet: []
 ---
 
 ## Ingredients

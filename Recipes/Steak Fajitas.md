@@ -22,6 +22,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[steak-fajitas.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.08.06 21:20:46.897 -0700
 updated: 2024.08.06 21:32:45.409 -0700
 banner: "[[Easy-Heirloom-Tomato-Pie-Casserole-With-a-Savory-Potato-Crust.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

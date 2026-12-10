@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.27 07:31:58.000 -0700
 updated: 2025.03.17 15:50:04.836 -0700
 banner: "[[spiced-up-butternut_squash_soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.02.28 23:52:40.534-08:00
 banner: "[[charcuterie.avif]]"
+diet: []
 ---
 
 ## 2 Guys & A Cooler

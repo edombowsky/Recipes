@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[weeknight-tomato-soup.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

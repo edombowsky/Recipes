@@ -23,6 +23,9 @@ meal_type:
   - Dinner
   - Lunch
 banner: "[[indian-butter-shrimp.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

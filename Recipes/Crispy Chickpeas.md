@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.26 22:53:19.000 -0700
 updated: 2024.09.27 07:47:44.075 -0700
 banner: "[[roasted-chickpeas.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

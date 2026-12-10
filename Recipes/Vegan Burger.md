@@ -5,7 +5,9 @@ type:
 rating:
 favourite:
 tried:
+vegetarian:
 vegan: true
+diet: vegan
 meal_type:
   - Lunch
   - Dinner

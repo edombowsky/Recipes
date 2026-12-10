@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.16 21:54:55.424-07:00
 updated: 2026.08.01 20:31:14.048-07:00
 banner: "[[Baked-Corn-and-Potato-Salad.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

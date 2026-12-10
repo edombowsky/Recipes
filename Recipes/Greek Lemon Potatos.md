@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.06.01 21:00:14.038 -0700
 updated: 2024.06.01 22:43:25.944 -0700
 banner: "[[Greek-Lemon-Potatoes.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

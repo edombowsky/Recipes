@@ -25,6 +25,9 @@ cssclasses:
 created: 2024.08.12 21:35:58.897-07:00
 updated: 2026.08.01 19:55:12.385-07:00
 banner: "[[Zucchini-Pasta.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

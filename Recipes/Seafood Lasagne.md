@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[seafood-lasagna.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

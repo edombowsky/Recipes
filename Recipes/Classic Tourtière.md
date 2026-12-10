@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[classic-tourtiere.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

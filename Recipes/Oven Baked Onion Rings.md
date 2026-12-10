@@ -24,6 +24,9 @@ created: 2024.10.07 20:47:02.000-07:00
 updated: 2026.03.17 15:21:13.192-07:00
 banner: "[[oven-baked-onion-rings.webp]]"
 banner-y: 0.884
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 22:31:37.614-07:00
 banner: "[[japanese-curry.jpeg]]"
+diet: []
 ---
 
 I had no idea a Japanese curry existed until I started researching curries. It is so nostalgic, yet foreign at the same time. Reminds me of a stew my grandma would make but then it is reinforced with Asian flavours like curry powder and dashi. If you like curry, you must try this one out.

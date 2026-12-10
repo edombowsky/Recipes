@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 19:01:52.000 -0800
 updated: 2025.08.23 10:58:46.059 -0700
 banner: "[[buttercream-frosting.jpg]]"
+diet: []
 ---
 Store-bought frosting can be super convenient, however, I think it ruins what could otherwise be a delicious dessert. This recipe is easy and makes whatever you are putting it on taste better.
 

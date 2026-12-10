@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.06 15:44:01.000 -0800
 updated: 2025.02.06 15:50:33.556 -0800
 banner: "[[easy-blue-cheese-sauce.jpg]]"
+diet: []
 ---
 
 ## Ingredients

@@ -19,6 +19,9 @@ class: Recipe
 cssclasses:
   - obsidian-banner
 meal_type:
+diet: []
+vegetarian:
+vegan:
 ---
 
 In the labyrinth that is modern cooking, salt is the thread that has led us through for centuries. It's a truly indispensable ingredient — not only is it absolutely necessary for human health and survival (provided it's consumed in adequate doses), but food wouldn't be the same without it. And if you think you already [know everything about salt](https://www.tastingtable.com/1179418/everything-you-need-to-know-about-salt/), think again. We are about to reveal over a dozen of its secret identities, each with a unique backstory and flavour profile.

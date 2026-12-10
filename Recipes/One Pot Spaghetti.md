@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[One-Pot-Spaghetti.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

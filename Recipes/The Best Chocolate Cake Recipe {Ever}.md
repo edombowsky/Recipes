@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.01 17:16:46.000-08:00
 updated: 2026.08.01 20:08:03.234-07:00
 banner: "[[silce-of-chocolate-cake.jpg]]"
+diet: []
 ---
 
 The Best Chocolate Cake Recipe – A one bowl chocolate cake recipe that is quick, easy, and delicious! Updated with gluten-free, dairy-free, and egg-free options!

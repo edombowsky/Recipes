@@ -19,6 +19,9 @@ cssclasses:
   - obsidian-banner
 meal_type:
 banner: "[[butter-cream-frosting.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

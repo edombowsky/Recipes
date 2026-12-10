@@ -23,6 +23,7 @@ meal_type:
 banner: "[[simple-guacamole.jpg]]"
 vegan: ""
 vegetarian: ""
+diet: []
 ---
 
 ## Ingredients

@@ -26,6 +26,7 @@ updated: 2025.08.11 17:06:03.056 -0700
 banner: "[[Lavender-Frosting-Buttercream.jpg]]"
 banner_x: 50
 banner_y: 34
+diet: []
 ---
 
 Creamy vanilla lavender buttercream frosting is beautifully fragrant with a delicate floral flavour. This adds extra delicious flavour to vanilla, lavender and lemon cakes, cookies and cupcakes too. With only 5 minutes of active time, this is done in a snap! (V, GF and DF option)

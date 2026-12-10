@@ -23,5 +23,6 @@ cssclasses:
 created: 2025.05.07 21:54:08.000 -0700
 updated: 2025.09.17 19:35:54.242 -0700
 banner: "[[vanilla-pods.jpg]]"
+diet: []
 ---
 ![[Vanilla Pure vs. Vanilla Extract Understanding the Difference in Measurement]]

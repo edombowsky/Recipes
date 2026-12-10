@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Garlic-Butter-Scallops.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

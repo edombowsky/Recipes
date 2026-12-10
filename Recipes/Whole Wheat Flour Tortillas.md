@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.26 18:29:05.000 -0700
 updated: 2025.02.15 23:27:13.041 -0800
 banner: "[[whole-wheat-tortillas.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

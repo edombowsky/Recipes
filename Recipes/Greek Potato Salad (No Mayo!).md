@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 12:44:46.000 -0700
 updated: 2025.03.09 13:53:54.844 -0700
 banner: "[[greek-potato-salad.jpg]]"
+diet: []
 ---
 
 Potato salad doesn’t need mayonnaise to be delicious, and this Greek Potato Salad recipe is living proof! With the right potatoes and an easy yet bold Greek-style vinaigrette, you’ll make a healthy, no mayo potato salad with a wonderfully herbaceous flavor in just 30 minutes.

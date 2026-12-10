@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.12.15 22:28:08.579-08:00
 banner: "[[best-sausage-stuffing.jpg]]"
+diet: []
 ---
 This is the best sausage stuffing! It has lots of flavour and is nice and moist. Use it to stuff your Thanksgiving turkey or bake it in a greased casserole dish in the oven. I quadruple this recipe and make the extra in my electric roaster, that's how much everyone loves it. This recipe is very adaptable, you can change it around any way you like, and it will still be delicious! This recipe makes enough to stuff a 12-pound turkey.
 

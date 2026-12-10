@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.01 17:34:29.000 -0800
 updated: 2025.03.01 17:53:02.133 -0800
 banner: "[[best-chocolate-cake-recipe-9x13.jpg]]"
+diet: []
 ---
 
 My Best Chocolate Cake that everyone absolutely loves, made even easier and sized for a 9×13 sheet cake! It's so easy, delicious and perfect to make anytime!

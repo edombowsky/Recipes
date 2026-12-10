@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.02.12 23:38:29.000 -0800
 updated: 2025.02.19 20:29:15.145 -0800
 banner: "[[tomato-basil-soup.jpg]]"
+diet: []
 ---
 Enjoy a creamy, luxurious tomato basil soup without the guilt! There is no cream, sugar, or any unnecessary additives in my Tomato Basil Soup! Plus, the secret ingredient makes this soup so so good!
 

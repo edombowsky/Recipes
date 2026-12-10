@@ -24,6 +24,9 @@ meal_type:
   - Side
   - Snack
 banner: "[[roasted-sugar-snap-peas.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -21,6 +21,9 @@ class: Recipe
 meal_type:
   - Dinner
 banner: "[[pot-roast-recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 14:41:12.000 -0800
 updated: 2025.02.15 14:47:49.794 -0800
 banner: "[[pan-fried-cantonese-noodles.jpg]]"
+diet: []
 ---
 Easy, weeknight-friendly Pan Fried Cantonese Noodles! These noodles have a smoky delicious taste just like your favourite Chinese restaurants version! Seriously the best stir-fry noodles you'll ever have!
 

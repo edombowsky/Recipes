@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 10:42:45.000-08:00
 updated: 2026.08.01 20:15:52.478-07:00
 banner: "[[easy-christmas-pecan-balls.jpg]]"
+diet: []
+vegetarian:
 ---
 
 These snowball cookies are surprisingly easy to make. Pecans can be finely chopped or coarsely ground in a food processor, and *toasting* them first makes all the difference. I could not find a way to make these with less butter, I tried! (RECIPE CAN BE DOUBLED)

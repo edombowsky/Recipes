@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.16 17:48:59.269 -0700
 updated: 2024.09.16 18:09:22.834 -0700
 banner: "[[Lentil-Vegetable-Patties.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

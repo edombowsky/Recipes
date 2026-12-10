@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.08 22:46:10.000 -0800
 updated: 2025.03.08 23:01:21.910 -0800
 banner: "[[pita-bread.jpg]]"
+diet: []
 ---
 This homemade pita bread recipe is easy to make and requires a few ingredients you may already have on hand! Mix up the very simple dough, let it rise, and experience the magic of fresh, warm, perfectly puffy homemade pita bread. Baking and frying-pan instructions included!
 

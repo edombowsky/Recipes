@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.14 22:40:11.000 -0800
 updated: 2025.02.14 22:58:51.287 -0800
 banner: "[[greek-chicken-souvlaki-skewers.jpg]]"
+diet: []
 ---
 Greek Chicken Souvlaki skewers marinated in Greek olive oil, lemon juice, minced garlic, and Greek oregano. The marinade ingredients are simple but the flavours they yield are seriously amazing! Serve with tzatziki sauce and a Greek salad or wrapped up in warm pita bread with French fries on the side.
 

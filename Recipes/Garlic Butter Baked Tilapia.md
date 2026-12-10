@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Garlic-Butter-Baked-Tilapia.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

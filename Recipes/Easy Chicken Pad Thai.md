@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.15 14:26:41.000 -0800
 updated: 2025.02.28 15:13:14.363 -0800
 banner: "[[easy-chicken-pad-thai.jpg]]"
+diet: []
 ---
 The easiest chicken pad thai you'll ever make! Not only is it better than take-out or your favourite restaurants version of it, it's also quick and easy and takes just 30 minutes! Simple enough to accomplish on a weeknight!
 

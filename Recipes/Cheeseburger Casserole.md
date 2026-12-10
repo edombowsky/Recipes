@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 22:34:05.230-07:00
 banner: "[[Cheeseburger Casserole.webp]]"
+diet: []
 ---
 
 People make casseroles for a reason, but they’re typically a little bland and mushy. My cheeseburger casserole takes what you know about the classic casserole and makes it worthy of any party, potluck, or weeknight dinner.

@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[garlic-and-chilli-prawn-spaghetti.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

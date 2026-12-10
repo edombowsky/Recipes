@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Blendar-Hollandaise-Sauce.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

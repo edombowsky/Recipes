@@ -20,6 +20,9 @@ cssclasses:
 created: 2024.08.13 11:56:34.983 -0700
 updated: 2024.08.13 12:12:17.418 -0700
 banner: "[[types-of-beans.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Rules of Thumb

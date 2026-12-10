@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.08 16:22:11.000 -0800
 updated: 2025.03.09 13:57:43.348 -0700
 banner: "[[lebanese-rice.jpg]]"
+diet: []
 ---
 Basic Lebanese rice typically consists of broken vermicelli pasta, a short, thin pasta that’s used in a few traditional dishes like Catalan Fideuà. You’ll also need rice (medium or long grain rice works), and extra virgin olive oil or butter (or a combination of both). I use only extra virgin olive oil here. There is but a pinch of salt to season this rice.
 

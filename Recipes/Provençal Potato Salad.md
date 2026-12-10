@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Provençal-Potato-Salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 20:15:02.316-07:00
 banner: "[[grilled-tuna.jpg]]"
+diet: []
 ---
 
 ## Ingredients

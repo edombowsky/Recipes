@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[linguine-canned-clam-sauce-recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

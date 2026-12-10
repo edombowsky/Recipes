@@ -25,6 +25,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[vegan-chickpea-and-black-bean-burgers.jpg]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

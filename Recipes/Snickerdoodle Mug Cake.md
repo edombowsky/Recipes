@@ -25,6 +25,7 @@ meal_type:
 banner: "[[snickerdoodle-mug-cake.jpg]]"
 vegan: ""
 vegetarian: ""
+diet: []
 ---
 
 ## Ingredients

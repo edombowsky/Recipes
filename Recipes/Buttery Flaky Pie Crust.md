@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.05.09 07:41:07.000 -0700
 updated: 2025.05.09 08:27:02.343 -0700
 banner: "[[perfect-pie-crust.jpg]]"
+diet: []
 ---
 
 ## Ingredients

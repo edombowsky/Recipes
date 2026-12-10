@@ -23,6 +23,9 @@ meal_type:
   - Side
   - Lunch
 banner: "[[Classic-Three-Bean-Salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

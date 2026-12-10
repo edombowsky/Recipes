@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[smoked-salmon-cheese-cake.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

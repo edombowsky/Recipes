@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.26 21:19:06.000 -0700
 updated: 2024.10.26 21:28:33.663 -0700
 banner: "[[parmesan-crusted-acorn-squash.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

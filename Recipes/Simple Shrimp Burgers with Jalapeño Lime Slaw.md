@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.14 22:25:47.000 -0800
 updated: 2025.02.14 22:34:09.180 -0800
 banner: "[[shrimp-burgers-with-jalapeno-lime-slaw.jpg]]"
+diet: []
 ---
 Simple Shrimp burgers that you can serve on top of the yummiest jalapeno lime slaw. You can also stuff them into a brioche bun and serve it up with the slaw on top! So many ways to enjoy this.
 

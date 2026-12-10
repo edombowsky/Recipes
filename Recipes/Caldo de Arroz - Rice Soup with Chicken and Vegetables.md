@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[rice-soup-with-hicken-and-vegetables.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.29 17:04:20.000 -0700
 updated: 2025.03.29 17:16:45.556 -0700
 banner: "[[cornish-pasties.webp]]"
+diet: []
 ---
 Cornish Pasties with tender **peppery chunks of beef** mixed with melt-in-your-mouth vegetables, all wrapped up in buttery **golden pastry**. The Cornish Pasty is one of the most famous foods to come out of the south of England, and I can completely understand why the Cornish folk have so much pride in this tasty hand-held meal.
 

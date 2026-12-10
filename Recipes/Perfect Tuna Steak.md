@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Tuna-Steak.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

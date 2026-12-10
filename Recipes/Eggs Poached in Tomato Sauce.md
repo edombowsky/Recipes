@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.08.25 18:30:13.289 -0700
 updated: 2024.08.25 18:37:23.160 -0700
 banner: "[[eggs-poached-in-tomato-sauce.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

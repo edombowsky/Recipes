@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[Big-Mac-Sauce.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

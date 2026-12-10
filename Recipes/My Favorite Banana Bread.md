@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.08 21:13:44.000 -0700
 updated: 2025.06.09 15:05:11.370 -0700
 banner: "[[banana-bread.jpg]]"
+diet: []
 ---
 With its super-moist and buttery texture, banana and brown sugar flavours, soft crumb, this is a delicious AND undeniably popular banana bread recipe. You need 4 medium or 3 large ripe bananas.
 

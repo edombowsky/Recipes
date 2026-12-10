@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.14 19:55:09.000 -0800
 updated: 2025.02.14 20:02:05.249 -0800
 banner: "[[easy-tandoori-chicken.jpg]]"
+diet: []
 ---
 Delicious, Authentic, Easy Tandoori Chicken Sheet Pan Dinner is about to become your new favorite meal! Loaded with warming spices, fresh ginger and garlic, and comes with a side too! The masala roasted potatoes are out of this world!
 

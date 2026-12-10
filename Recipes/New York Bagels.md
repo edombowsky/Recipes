@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.27 18:08:09.562-07:00
 banner: "[[new-york-bagel-with-cream-cheese-shmear.webp]]"
+diet: []
 ---
 
 The key to authentic New York Style Bagels is one click away. I really went deep to find out what truly makes these bagels unique, I even went to New York to prove that New York's tap water is not the secret ingredient. Try this out to discover the real secrets.

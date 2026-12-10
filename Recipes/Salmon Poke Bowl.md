@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Lunch
 banner: "[[salmon_poke_bowl.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

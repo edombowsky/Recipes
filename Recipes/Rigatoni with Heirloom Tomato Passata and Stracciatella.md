@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[rigatoni-with-heirloom-tomato-passata-and-stracciatella.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

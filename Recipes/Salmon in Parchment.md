@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.22 17:29:59.407 -0700
 updated: 2024.09.22 17:36:19.874 -0700
 banner: "[[salmon-in-parchment.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

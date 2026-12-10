@@ -20,6 +20,8 @@ cssclasses:
 created: 2024.11.27 17:41:28.000 -0800
 updated: 2024.11.27 18:21:23.319 -0800
 banner: "[[how-to-make-a-soft-boiled-egg.jpg]]"
+diet: []
+vegetarian:
 ---
 Make perfect soft-boiled eggs with fully cooked white and a deliciously runny yolk to add to grain bowls, ramen, or enjoy for breakfast with your favourite toast.
 

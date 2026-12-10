@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
   - Snack
+diet: []
+vegetarian:
+vegan:
 ---
 
 Canned salmon, a versatile and convenient pantry staple, has emerged as a popular choice for discerning cooks who've had enough of the same old tuna or who want a healthier meal without the complications of cooking fish from scratch. Packed with omega-3 fatty acids, protein, and essential minerals, canned salmon acts as a perfect vessel to deliver components of a nutritious diet. Its extended shelf life makes this task even more convenient to accomplish.

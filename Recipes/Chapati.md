@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Chapati.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

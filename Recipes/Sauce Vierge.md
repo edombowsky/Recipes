@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.26 17:55:32.000 -0700
 updated: 2024.10.26 18:04:32.340 -0700
 banner: "[[Sauce-Vierge.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

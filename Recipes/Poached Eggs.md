@@ -24,6 +24,7 @@ cssclasses:
 created: 2024.12.01 22:47:26.000-08:00
 updated: 2026.08.01 19:53:17.152-07:00
 banner: "[[poached-eggs.webp]]"
+diet: []
 ---
 
 **Poached eggs** are a beautiful thing. The whites are just firm enough on the outside to contain an oozy, golden yolk in a round little egg package. And with a few tips, you too can learn **how to poach an egg** perfectly every time!

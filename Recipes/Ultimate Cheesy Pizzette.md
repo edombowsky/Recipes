@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 20:10:34.873-07:00
 banner: "[[Ultimate-Cheesy-Pizzette.jpg]]"
+diet: []
 ---
 
 Sometimes you just want to impress a room full of people without actually trying. Enter: **Pizzette**. These _bite-sized_, _cheesy_, _crowd-pleasing_ little snacks are my go-to party trick when I need something _quick_ but still want everyone to think I spent hours in the kitchen.

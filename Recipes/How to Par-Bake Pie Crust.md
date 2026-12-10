@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.09 07:58:43.000 -0700
 updated: 2025.05.09 08:26:13.761 -0700
 banner: "[[blind-bake-pie-crust.webp]]"
+diet: []
 ---
 
 Use this page to learn how to blind bake a pie crust, whether that’s fully blind-baking before adding a no-bake filling, or partially baking (par-baking) the crust before returning to the oven with a filling. Many pie recipes require par-baking pie crust and this tutorial provides step-by-step instructions, as well as a helpful video tutorial and plenty of success tips.

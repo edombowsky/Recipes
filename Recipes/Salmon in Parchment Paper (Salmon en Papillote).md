@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 18:51:43.000 -0700
 updated: 2025.03.09 19:01:18.903 -0700
 banner: "[[salmon-in-parchment.jpg]]"
+diet: []
 ---
 
 This salmon _en papillote_–or salmon in parchment paper–may look fancy, but it’s a healthy and easy sheet pan dinner that’s ready in 20 minutes! Salmon, baby potatoes, and asparagus bake together with bright, assertive Greek flavours until everything is tender and aromatic. Light, fresh, and wholly satisfying!

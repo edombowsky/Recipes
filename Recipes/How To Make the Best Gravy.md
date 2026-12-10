@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.17 23:02:16.000 -0800
 updated: 2024.11.17 23:10:16.997 -0800
 banner: "[[how-to-make-the-best-gravy.webp]]"
+diet: []
+vegetarian:
 ---
 
 ### Let’s Talk About Drippings

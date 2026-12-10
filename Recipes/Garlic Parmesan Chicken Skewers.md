@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.14 22:33:59.000 -0800
 updated: 2025.02.14 22:56:51.951 -0800
 banner: "[[garlic-parmesan-chicken-skewers.jpg]]"
+diet: []
 ---
 
 Garlic Parmesan Chicken skewers made in the air fryer or the grill! These skewers have a unique flavour that’s savory and so irresistible! The family is going to love them!

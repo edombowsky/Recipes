@@ -24,6 +24,8 @@ created: Wednesday, November 20th 2024, 11:03:46 am
 updated: 2024.11.20 11:07:26.247 -0800
 banner: "[[2_minute_vanilla_frosting.jpg]]"
 modified: Saturday, July 5th 2025, 3:23:25 pm
+diet: []
+vegetarian:
 ---
 You can double or triple the recipe if you need more but make sure you add the milk very slowly. It thickens up very quickly.
 

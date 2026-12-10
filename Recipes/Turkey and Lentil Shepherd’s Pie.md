@@ -23,6 +23,9 @@ created: 2024.09.26 23:04:10.000 -0700
 updated: 2025.01.15 09:49:30.527 -0800
 banner: "[[turkey-and-lentil-shepherds-pie.jpg]]"
 banner-y: 1
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

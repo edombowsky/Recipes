@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dressing
 banner: "[[Greek-Salad-Dressing.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

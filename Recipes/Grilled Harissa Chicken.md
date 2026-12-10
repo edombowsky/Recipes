@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.09 19:46:28.000 -0700
 updated: 2025.03.09 20:00:17.586 -0700
 banner: "[[grilled-harissa-chicken.jpg]]"
+diet: []
 ---
 
 Ready to spice up your chicken dinner? This quick harissa chicken recipe is your ticket! Chicken thighs coated in harissa chilli paste, garlic, onion, and a few warm spices. Savoury, smoky, with a little spice kick!

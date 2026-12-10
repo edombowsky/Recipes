@@ -22,6 +22,9 @@ meal_type:
   - Side
   - Snack
 banner: "[[pickled-asparagus.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

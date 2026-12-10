@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.09.26 22:58:28.000-07:00
 updated: 2026.01.11 17:16:22.265-08:00
 banner: "[[shakshuka.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

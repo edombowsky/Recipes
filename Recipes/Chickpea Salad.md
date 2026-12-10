@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Chickpea-Salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

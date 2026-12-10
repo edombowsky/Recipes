@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[shepherds-pie-recipe.jpg|banner]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

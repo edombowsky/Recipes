@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[homemade-garam-masala.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

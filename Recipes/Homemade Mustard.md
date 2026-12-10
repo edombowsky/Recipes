@@ -22,6 +22,9 @@ meal_type:
   - Seasoning
   - Condiment
 banner: "[[homemade-yellow-mustard.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[cream-of-mushroom-soup.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

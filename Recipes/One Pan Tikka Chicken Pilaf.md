@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[one-pan-tikka-chicken-pilaf.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

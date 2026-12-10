@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[five-minute-stir-fry-noodles.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

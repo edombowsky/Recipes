@@ -25,6 +25,9 @@ cssclasses:
 created: 2024.05.30 10:58:37.741 -0700
 updated: 2024.08.28 21:45:47.174 -0700
 banner: "[[ny-deli-shrimp-salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

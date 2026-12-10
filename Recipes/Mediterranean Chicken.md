@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.07.04 10:12:06.010 -0700
 updated: 2024.07.04 10:36:07.880 -0700
 banner: "[[Mediterranean-chicken.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

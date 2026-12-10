@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.09 09:48:38.000 -0700
 updated: 2025.03.09 13:54:30.298 -0700
 banner: "[[spanish-style-rice-and-beans.jpg]]"
+diet: []
 ---
 
 Healthy, hearty, and full of flavour, this Spanish Rice and Beans is one of my favourite 30 minute, one pan recipes. Spanish rice and beans is a quick and easy vegetarian, vegan, and gluten-free weeknight dinner. Serve as a side dish, vegan main dish, or top with baked chicken or shrimp for a little extra protein. It’s ready in just 30-minutes and made with pantry staples like rice, kidney beans, and olives.

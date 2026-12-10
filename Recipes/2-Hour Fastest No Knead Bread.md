@@ -23,6 +23,8 @@ cssclasses:
 created: 2024-11-20 10:34:00.000-08:00
 updated: 2026-11-05 17:19:53.409-07:00
 banner: "[[fastest-no-knead-bread-ever.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

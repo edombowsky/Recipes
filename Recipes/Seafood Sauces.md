@@ -25,6 +25,9 @@ cssclasses:
 created: 2024.08.04 13:44:25.556 -0700
 updated: 2024.08.04 14:08:17.199 -0700
 banner: "[[seafood-dipping-sauces.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

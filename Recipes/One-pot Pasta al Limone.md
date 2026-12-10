@@ -25,6 +25,9 @@ cssclasses:
 created: 2024.05.29 23:15:53.436 -0700
 updated: 2024.05.29 23:47:29.213 -0700
 banner: "[[One-pot-pasta-al-limone.avif]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

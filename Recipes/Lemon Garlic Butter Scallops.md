@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Lemon-Garlic-Butter-Scallops.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

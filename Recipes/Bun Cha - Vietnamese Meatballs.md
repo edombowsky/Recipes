@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.01.31 15:31:59.000 -0800
 updated: 2025.03.17 11:59:03.554 -0700
 banner: "[[Bun-Cha-Vietnamese-Pork-Meatballs.webp]]"
+diet: []
 ---
 
 Bun Cha is a traditional Vietnamese pork dish that’s a speciality of Hanoi, the capital city of Vietnam. Seasoned pork patties (I call them squished meatballs) and caramelised pork belly slices are served in a broth alongside rice noodles, fresh vegetables and herbs.

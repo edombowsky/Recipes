@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Best-Clam-Chowder.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

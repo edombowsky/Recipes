@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[Herbs-de-Provence.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

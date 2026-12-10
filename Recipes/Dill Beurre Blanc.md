@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.09.23 06:52:28.261 -0700
 updated: 2025.03.17 15:19:26.960 -0700
 banner: "[[Dill-Beurre-Blanc.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

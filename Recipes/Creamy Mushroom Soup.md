@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 20:11:49.873-07:00
 banner: "[[chef-johns-creamy-mushroom-soup.jpg]]"
+diet: []
 ---
 
 This mushroom soup is creamy and rich — it's one of my favourite soups of all time, and it's so easy! The long, slow caramelization of the mushrooms requires a little patience, but it really unlocks their magical flavour, which is the secret to this mushroom soup.

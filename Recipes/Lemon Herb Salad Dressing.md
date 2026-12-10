@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Dressing
 banner: "[[lemon-herb-vinaigrette.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

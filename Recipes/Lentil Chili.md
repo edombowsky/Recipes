@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.06.04 17:04:30.185-07:00
 updated: 2026.08.01 20:08:54.733-07:00
 banner: "[[Lentil-Chili.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

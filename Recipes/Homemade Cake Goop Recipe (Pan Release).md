@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.01 17:45:28.000 -0800
 updated: 2025.03.01 17:50:57.541 -0800
 banner: "[[cake-goop.jpg]]"
+diet: []
 ---
 Make this **homemade cake goop** recipe for an easy pan release when baking! It’s made of three ingredients, and simple variations are included! You’ll use it time and again!
 

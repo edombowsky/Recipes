@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.26 21:58:58.000 -0700
 updated: 2024.10.26 22:07:03.560 -0700
 banner: "[[lemon-chicken-potatoes.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

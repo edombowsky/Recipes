@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Dressing
 banner: "[[julia-childs-vinaigrette.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

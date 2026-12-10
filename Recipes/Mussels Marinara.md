@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.10 11:01:06.000 -0700
 updated: 2025.03.10 11:12:54.212 -0700
 banner: "[[mussels-marinara.jpg]]"
+diet: []
 ---
 
 In this classic mussels marinara recipe, fresh mussels are gently simmered with tomatoes, garlic, and white wine until juicy and plump. The richly flavoured tomato-seafood broth is the perfect pair for garlicky grilled bread.

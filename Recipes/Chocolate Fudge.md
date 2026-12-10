@@ -31,6 +31,7 @@ cook_history:
     note: Sent to Andrew and Kathleen for Christmas
 last_made: 2025-12-12
 cooked_count: 1
+diet: []
 ---
 
 This Eagle Brand Fudge recipe is a great way to soothe that sweet tooth with minimal effort. It's so dense, chewy, and chocolatey, and comes together faster than you can finish this sentence. The hardest part is waiting for it to chill.

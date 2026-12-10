@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.26 18:22:00.000 -0700
 updated: 2024.09.26 18:54:06.660 -0700
 banner: "[[burrito-bowl.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

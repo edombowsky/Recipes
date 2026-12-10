@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 10:55:04.000 -0800
 updated: 2025.02.15 23:19:59.896 -0800
 banner: "[[no_knead_greek_olive_bread.jpg]]"
+diet: []
+vegetarian:
 ---
 Olives are salty, so with this recipe, you don’t need as much salt as with other breads. For a softer loaf, use 1 cup whole wheat and 2 cups bread flour. Always aerate your flour before measuring.
 

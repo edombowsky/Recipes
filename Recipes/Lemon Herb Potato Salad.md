@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.06.01 14:16:51.392 -0700
 updated: 2024.06.01 14:25:36.820 -0700
 banner: "[[lemon-herb-potato-salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

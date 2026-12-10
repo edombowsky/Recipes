@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Shrimp-Fried-Rice.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

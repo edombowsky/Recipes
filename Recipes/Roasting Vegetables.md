@@ -24,5 +24,6 @@ banner: "[[oven-roasted-vegetables.jpg]]"
 banner-height: 400
 banner_x: 50
 banner_y: 50
+diet: []
 ---
 ![[vegetable-roasting-times.jpg]]

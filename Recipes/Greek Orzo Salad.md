@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.04.24 20:26:12.000 -0700
 updated: 2025.04.24 20:32:58.502 -0700
 banner: "[[greek-orzo-salad.jpg]]"
+diet: []
 ---
 Quick and easy to make, packed full of wholesome ingredients, and bursting with flavour, this Greek Orzo Salad is sure to become a favourite!
 

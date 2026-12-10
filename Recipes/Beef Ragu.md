@@ -20,6 +20,10 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[beef-ragu.jpg]]"
+diet: []
+course: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

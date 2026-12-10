@@ -27,6 +27,9 @@ cssclasses:
 created: 2024.06.01 14:26:34.763 -0700
 updated: 2024.08.28 21:44:50.504 -0700
 banner: "[[Potato-and-Leek-Soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

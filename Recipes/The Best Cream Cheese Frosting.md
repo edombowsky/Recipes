@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 19:09:49.000 -0800
 updated: 2025.02.15 19:14:22.277 -0800
 banner: "[[buttercream-frosting.jpg]]"
+diet: []
 ---
 Sweet and creamy and delicious, our The Best Cream Cheese Frosting recipe never disappoints and is super easy to make. Always a crowd-favourite frosting!
 

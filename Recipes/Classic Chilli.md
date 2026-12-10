@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Classic-Chilli.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

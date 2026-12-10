@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.04.03 15:17:32.000 -0700
 updated: 2025.04.03 15:32:44.880 -0700
 banner: "[[lighter-slow-ooked-spicy-chicken-rogan-josh.webp]]"
+diet: []
 ---
 Packed with flavour, this **lighter slimming-friendly**, slow-cooked, **spicy Chicken Rogan Josh** really hits the spot. Just the thing when you’re trying to eat lighter!
 

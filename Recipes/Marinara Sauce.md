@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[marinara-sauce.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

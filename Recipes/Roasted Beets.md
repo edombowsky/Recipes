@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.23 11:38:31.673-07:00
 updated: 2026.08.01 20:06:37.892-07:00
 banner: "[[Roasted-Beets.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

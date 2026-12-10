@@ -25,6 +25,7 @@ cssclasses:
 created: 2024.12.10 09:45:35.000 -0800
 updated: 2025.07.02 13:42:06.724 -0700
 banner: "[[egg-salad-sandwich.jpg]]"
+diet: []
 ---
 
 ## Ingredients

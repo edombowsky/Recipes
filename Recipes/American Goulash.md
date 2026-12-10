@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.07.07 21:01:40.617 -0700
 updated: 2024.09.28 11:42:17.625 -0700
 banner: "[[American-Goulash.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

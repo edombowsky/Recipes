@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.02 18:31:39.000 -0700
 updated: 2025.08.19 14:00:31.288 -0700
 banner: "[[whole-wheat-gingerbread-pancakes.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

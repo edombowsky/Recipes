@@ -19,6 +19,9 @@ cssclasses:
   - obsidian-banner
 meal_type:
 banner: "[[farberware-professional-plastic-measuring-cups-set-5-piece-measuring-cup-set.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 1 gallon = 4 quarts = 8 pints = 16 cups = 128 fluid ounces and ~3.8 litres

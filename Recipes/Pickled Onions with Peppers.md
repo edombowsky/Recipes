@@ -23,6 +23,9 @@ meal_type:
   - Snack
   - Condiment
 banner: "[[pickled-onions-with-peppers.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

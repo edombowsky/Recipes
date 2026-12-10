@@ -21,5 +21,6 @@ cssclasses:
 created: 2025.01.27 17:41:58.000 -0800
 updated: 2025.01.27 17:49:40.422 -0800
 banner: "[[baking-conversion-chart.jpg]]"
+diet: []
 ---
 ![[baking-conversion-chart.jpg]]

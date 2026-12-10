@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.09 09:24:15.000 -0700
 updated: 2025.03.17 15:57:53.979 -0700
 banner: "[[vegetable-soup.jpg]]"
+diet: []
 ---
 
 You’ll love this easy homemade vegetable soup, prepared Mediterranean-style with loads of vegetables, including zucchini, carrots, and mushrooms, and fresh herbs. A little lime juice finishes this soup to add brightness and round out flavour.

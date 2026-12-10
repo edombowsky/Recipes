@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.02.14 23:08:11.000 -0800
 updated: 2025.03.17 15:27:09.008 -0700
 banner: "[[most-delicious-homemade-shawarma-seasoning.jpg]]"
+diet: []
 ---
 
 ## Ingredients

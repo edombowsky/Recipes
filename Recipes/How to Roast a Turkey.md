@@ -23,5 +23,7 @@ cssclasses:
 created: 2024.11.24 11:21:59.000 -0800
 updated: 2024.11.24 11:27:29.174 -0800
 banner: "[[roasted-turkey.jpg]]"
+diet: []
+vegetarian:
 ---
 ![[how-to-roast-a-turkey.jpg]]

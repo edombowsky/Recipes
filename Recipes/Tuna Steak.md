@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.26 18:04:53.000 -0700
 updated: 2025.07.11 22:33:10.730 -0700
 banner: "[[Tuna-Steak.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

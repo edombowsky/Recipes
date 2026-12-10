@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.08.11 17:25:33.627 -0700
 banner: "[[Broccoli-Beef-Like-Panda-Express.jpg]]"
+diet: []
 ---
 
 Love Chinese-style beef and broccoli? So do I, so I made this quick and easy broccoli beef just like Panda Express! It's a delicious dish with tender slices of beef, crunchy broccoli florets and a savoury sauce and it's just a fraction of the cost.

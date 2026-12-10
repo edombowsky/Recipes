@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Potato-Pancakes-with-Shrimp-and-Dill.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

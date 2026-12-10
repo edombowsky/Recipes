@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 22:37:40.441-07:00
 banner: "[[potato-puree.webp]]"
+diet: []
 ---
 
 Potato Purée, or Pomme Purée as the French call it, is the classiest way to eat potatoes. In this recipe I’ll show you how to get the creamiest, silkiest potato puree of your life. The only regret you will have is that you did not make more.

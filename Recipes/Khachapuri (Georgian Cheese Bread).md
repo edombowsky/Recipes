@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.10.11 21:01:19.560 -0700
 banner: "[[khachapuri.jpg]]"
+diet: []
 ---
 
 This soft, cheese-filled bread is the national dish of the country of Georgia. Part of its charm is that it varies by region; the open-faced Adjaruli version is filled with cheese and herbs, and garnished with an egg on top. Georgians typically serve khachapuri for breakfast or enjoy it at lunch; either way, it's a traditional way to welcome friends and family to the table. Using bread flour in this recipe makes the dough easier to work with, less prone to tear, and a sturdier "nest" for its substantial filling

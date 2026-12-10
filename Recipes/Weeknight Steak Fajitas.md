@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-28 16:39:05.092-07:00
 banner: "[[Weeknight Steak Fajitas.jpg]]"
+diet: []
 ---
 
 Fajitas are too easy and too good not to make them more often. Check out my easy recipe for juicy steak and perfectly cooked veg.

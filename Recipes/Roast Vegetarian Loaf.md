@@ -22,6 +22,10 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[roast-vegetarian-loaf.jpg]]"
+diet:
+  - vegetarian
+vegetarian: true
+vegan:
 ---
 
 ## Ingredients

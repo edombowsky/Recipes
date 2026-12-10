@@ -19,6 +19,9 @@ cssclasses:
 created: 2024.08.28 11:15:47.965 -0700
 updated: 2024.09.28 17:41:50.820 -0700
 banner: "[[high-protein-foods.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 Chicken

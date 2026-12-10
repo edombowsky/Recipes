@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[chicken-cacciatore-pie.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

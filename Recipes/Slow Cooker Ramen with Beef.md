@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.27 11:22:48.000 -0800
 updated: 2024.11.27 11:30:54.222 -0800
 banner: "[[slow-cooker-beef-ramen.jpg]]"
+diet: []
+vegetarian:
 ---
 This easy Slow Cooker Ramen with beef is perfect for those nights when you’re craving your favorite bowl of ramen in the cozy comfort of your home.
 

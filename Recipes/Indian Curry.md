@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 22:27:46.652-07:00
 banner: "[[indian-curry.jpeg]]"
+diet: []
 ---
 
 My new favourite curry right here. It has a really nice spice to it and the mouthfeel of this sauce is insane. It requires just a little bit of finesse, but is still simple to make and the end result is SO good.

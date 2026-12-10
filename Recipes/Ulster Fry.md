@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-10-08 13:08:54.795-07:00
 banner: "[[ulster-fry.jpg]]"
+diet: []
 ---
 
 The Ulster fry-up from Northern Ireland will make everything all right again. Along with all the carbs you ever need in potato pancakes and soda bread, there's fried eggs, bacon, sausages, and black pudding.

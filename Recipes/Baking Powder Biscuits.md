@@ -29,6 +29,7 @@ cook_hIstory:
     note: ""
 last_made: 2025-10-05
 cooked_count: 1
+diet: []
 ---
 
 ## Ingredients

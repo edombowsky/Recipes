@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Chickpea-Meatless-Loaf.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

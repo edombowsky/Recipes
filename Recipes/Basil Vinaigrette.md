@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.10.10 11:01:41.000 -0700
 updated: 2025.03.17 14:59:28.743 -0700
 banner: "[[basil-vinaigrette.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

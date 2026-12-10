@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.23 16:58:50.974-07:00
 updated: 2026.08.01 20:21:31.401-07:00
 banner: "[[oven-baked-pork-chops.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

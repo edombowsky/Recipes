@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[souvlaki-lamb-wraps.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

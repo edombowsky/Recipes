@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[liver-and-onions.jpeg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

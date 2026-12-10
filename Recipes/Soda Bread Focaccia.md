@@ -23,6 +23,9 @@ meal_type:
   - Side
   - Bread
 banner: "[[sodabread-focaccia.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

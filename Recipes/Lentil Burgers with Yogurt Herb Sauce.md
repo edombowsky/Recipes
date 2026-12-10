@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.10 08:38:36.000 -0700
 updated: 2025.03.10 08:51:54.639 -0700
 banner: "[[lentil-walnut-burgers.jpg]]"
+diet: []
 ---
 
 Brown lentils and walnuts combined with assertive spices and a tangy Yogurt-Herb sauce make these Mediterranean-inspired vegetarian burgers a satisfying meat-free meal even carnivores will love.

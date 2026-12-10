@@ -19,6 +19,9 @@ cssclasses:
 created: 2024.08.28 11:14:45.358 -0700
 updated: 2024.09.28 17:32:59.918 -0700
 banner: "[[high-fiber-foods.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 Black beans

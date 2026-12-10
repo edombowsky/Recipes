@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.27 08:31:42.000 -0700
 updated: 2024.09.27 08:39:23.285 -0700
 banner: "[[couscous-egg-wraps.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

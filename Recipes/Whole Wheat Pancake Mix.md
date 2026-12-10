@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.02 20:25:53.000 -0700
 updated: 2024.10.02 20:37:32.872 -0700
 banner: "[[whole-wheat-pancake-mix.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

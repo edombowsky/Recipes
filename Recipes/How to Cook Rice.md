@@ -20,6 +20,9 @@ cssclasses:
 created: 2024.07.04 21:59:37.199 -0700
 updated: 2024.07.04 22:09:31.656 -0700
 banner: "[[how-to-cook-jasmine-rice.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Instructions

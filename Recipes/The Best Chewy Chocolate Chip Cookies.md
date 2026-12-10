@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.02.15 14:16:29.000 -0800
 updated: 2025.03.17 15:36:49.816 -0700
 banner: "[[the-best-chewy-chocolate-chip-cookies.jpg]]"
+diet: []
 ---
 Learn how to make the best, thin and chewy chocolate chip cookies EVER! The cookies are crispy around the edges and super chewy in the middle!
 

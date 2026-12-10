@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 19:47:32.469-07:00
 banner: "[[Red-Sauce-For-Pizza.jpg]]"
+diet: []
 ---
 
 Meet your new favourite red **Pizza Sauce**! This is how the pros make red sauce for pizza using just 5 simple ingredients, and it’s ridiculously easy with no cooking required.

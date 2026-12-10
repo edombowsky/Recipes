@@ -19,6 +19,9 @@ cssclasses:
   - obsidian-banner
 meal_type:
 banner: "[[soak-potatoes.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 If you want to make flawless french fries, soaking the sliced potatoes may just help you achieve the perfect crispy texture for your fries. As fries cook in the oven or fry in oil, the heat can draw moisture out, which evaporates and contributes to the resulting crispy texture. But potatoes are full of starch, which can block the moisture from leaving the potatoes.

@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.05.09 08:28:15.000 -0700
 updated: 2025.05.09 08:48:02.299 -0700
 banner: "[[homemade-bagels.jpg]]"
+diet: []
 ---
 
 This easy homemade bagels' recipe proves that you can make deliciously chewy bagels in your own kitchen with only a few basic ingredients and baking tools!

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.11.13 18:26:27.489 -0800
 banner: "[[best-pizza-sauce-no-cook.jpeg]]"
+diet: []
 ---
 The best pizza sauce recipe is also the easiest! The best part is, it’s also an authentic Italian (Neapolitan) recipe–so what are you waiting for? Next time you make pizza, this is your recipe!
 

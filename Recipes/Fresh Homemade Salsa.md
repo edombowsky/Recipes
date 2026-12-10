@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.06.04 18:41:34.000-07:00
 updated: 2026.08.01 19:53:37.630-07:00
 banner: "[[fresh-homemade-salsa.jpg]]"
+diet: []
 ---
 
 The Best Homemade Salsa Recipe! This homemade restaurant-style Salsa is one of my most frequently made recipes! It's perfect served with tortilla chips or as a topping over your favourite Mexican food, like tacos, burritos, taquitos and so forth. Homemade salsa is the best party dish around, the perfect Super Bowl party food and a healthy after school snack!

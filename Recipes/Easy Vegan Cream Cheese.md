@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.08.22 11:15:02.166 -0700
 updated: 2025.03.17 15:21:50.714 -0700
 banner: "[[vegan-cream-cheese.jpg]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

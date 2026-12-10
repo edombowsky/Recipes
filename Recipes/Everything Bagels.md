@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.05.09 08:45:46.000 -0700
 updated: 2025.05.09 09:00:49.362 -0700
 banner: "[[homemade-everything-bagels.jpg]]"
+diet: []
 ---
 
 Here’s a complete recipe and tutorial for hot & fresh homemade everything bagels. Skip the store-bought and bakery because bagels are easier than you think! Don’t skip the water bath and egg wash, both provide an extra chewy and golden brown crust.

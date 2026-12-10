@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.05.08 21:49:03.000 -0700
 updated: 2025.05.08 23:19:35.099 -0700
 banner: "[[baking-soda-baking-powder.webp]]"
+diet: []
 ---
 If you’ve ever wondered about the difference between baking powder and baking soda, and why some recipes call for one or both, you’ve come to the right place. Understanding the science behind this simple question is essential to your baking recipes turning out as expected.
 

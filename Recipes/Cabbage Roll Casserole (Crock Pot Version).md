@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.24 16:49:13.000 -0800
 updated: 2024.11.24 23:30:11.359 -0800
 banner: "[[cabbage-roll-casserole.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

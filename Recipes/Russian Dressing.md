@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.05.31 19:38:48.634-07:00
 updated: 2026.08.01 19:59:01.836-07:00
 banner: "[[russian-dressing.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

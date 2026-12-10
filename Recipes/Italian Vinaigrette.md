@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.05.30 11:12:49.859 -0700
 updated: 2025.03.17 15:04:20.421 -0700
 banner: "[[italian-vinaigrette.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

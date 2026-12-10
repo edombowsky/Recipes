@@ -24,6 +24,10 @@ cssclasses:
 created: 2024.06.04 16:55:23.113 -0700
 updated: 2024.06.08 12:25:17.491 -0700
 banner: "[[Loaded-Vegetarian-Chili.webp]]"
+diet:
+  - vegetarian
+vegetarian: true
+vegan:
 ---
 
 ## Ingredients

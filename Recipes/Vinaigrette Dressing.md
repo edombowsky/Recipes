@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.03 10:35:37.001 -0700
 updated: 2024.09.03 15:41:15.066 -0700
 banner: "[[Vinaigrette-Dressing.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

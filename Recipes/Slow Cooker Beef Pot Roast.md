@@ -25,6 +25,9 @@ cssclasses:
 created: 2024.07.11 13:31:34.956 -0700
 updated: 2024.07.11 14:09:25.109 -0700
 banner: "[[Slow-Cooker-Beef-Pot-Roast.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

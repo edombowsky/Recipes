@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[cajun-seasoning.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

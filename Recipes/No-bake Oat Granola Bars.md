@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.27 08:00:27.000 -0700
 updated: 2024.09.27 08:06:18.229 -0700
 banner: "[[no-bake-oat-granola-bars.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

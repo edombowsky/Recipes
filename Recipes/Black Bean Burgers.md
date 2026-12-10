@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.06.08 14:58:44.198 -0700
 updated: 2024.06.08 15:07:44.094 -0700
 banner: "[[Coit-Black-Bean-Burger.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

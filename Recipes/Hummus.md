@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[hummus.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

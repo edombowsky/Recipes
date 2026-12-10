@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.03.09 12:34:28.000 -0700
 updated: 2025.03.09 12:44:19.699 -0700
 banner: "[[toasted-orzo-salad.jpg]]"
+diet: []
 ---
 
 Prepared Mediterranean-style, this nutty **Toasted Orzo Pasta Recipe with Garlic, Parmesan and Sundried Tomatoes** will steal the show next to your favourite protein. You can even serve it as a quick and easy vegetarian meal on its own!

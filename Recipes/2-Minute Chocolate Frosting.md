@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 11:00:22.000 -0800
 updated: 2025.02.27 21:35:11.679 -0800
 banner: "[[2-Minute_Chocolate_Frosting.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

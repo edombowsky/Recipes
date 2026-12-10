@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.01.28 18:38:51.000 -0800
 updated: 2025.10.26 11:52:56.496 -0700
 banner: "[[gravy_recipe_tastes_like_kfc.webp]]"
+diet: []
 ---
 
 ## Ingredients

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.03.01 23:23:28.000 -0800
 updated: 2025.03.17 15:34:54.897 -0700
 banner: "[[stone-house-seasoning.jpg]]"
+diet: []
 ---
 Stone House Seasoning Recipe – A quick, easy and delicious seasoning blend that adds so much flavour in a snap! Made of three simple ingredients, it really is one of those seasoning blends that combines the flavours that perk up so many dishes from meats to vegetables with such ease!
 

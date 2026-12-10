@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.10.23 23:17:22.000 -0700
 updated: 2024.10.23 23:26:24.753 -0700
 banner: "[[Cabbage_Rolls.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

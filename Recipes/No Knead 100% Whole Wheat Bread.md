@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 10:50:16.000 -0800
 updated: 2025.02.15 23:25:43.499 -0800
 banner: "[[no-knead-whole-wheat-bread.jpg]]"
+diet: []
+vegetarian:
 ---
 UPDATED FASTER RECIPE: Good news — I eliminated the 2-hour resting time. Keep in mind that whole wheat will always produce a heavier, more dense loaf. You'll need a Dutch oven (I use a 3 1/2 quart Dutch oven for this loaf) and it's good to have oven gloves and an oven thermometer.
 

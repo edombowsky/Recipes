@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[chicken-chow-mein.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 19:01:43.000 -0700
 updated: 2025.03.09 19:12:29.014 -0700
 banner: "[[shrimp-foil-packets-with-vegetbles.jpg]]"
+diet: []
 ---
 
 In this festive recipe, veggies and shrimp are tossed with garlic, lemon, and white wine, then grilled to tender, smoky perfection. These grilled shrimp foil packets are easy to assemble, delicious, and ready in 30 minutes. Perfect for your next backyard BBQ or camping trip!

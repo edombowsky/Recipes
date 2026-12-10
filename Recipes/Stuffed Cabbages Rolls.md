@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.07.20 09:07:24.506 -0700
 updated: 2024.07.20 09:17:13.849 -0700
 banner: "[[Stuffed-Cabbages-Rolls.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

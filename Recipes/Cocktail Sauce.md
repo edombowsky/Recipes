@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.04.24 20:45:08.000 -0700
 updated: 2025.04.24 20:53:49.569 -0700
 banner: "[[cocktail-sauce.jpg]]"
+diet: []
 ---
 Are you looking for the perfect sauce to accompany your shrimp, oysters, clams, crab legs, crab cakes and more?  Look no further than this homemade Cocktail Sauce recipe that takes just 5 minutes to prepare, is free from all the junk ingredients found in the store-bought stuff, and tastes even better than the restaurant versions!
 

@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.10.10 10:41:35.000 -0700
 updated: 2025.03.17 15:04:37.828 -0700
 banner: "[[pasta-salad-dressing.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

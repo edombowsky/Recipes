@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.01.08 10:49:16.000-08:00
 updated: 2026.08.01 19:48:24.375-07:00
 banner: "[[chocolate-sauce.jpg]]"
+diet: []
 ---
 
 ## Ingredients

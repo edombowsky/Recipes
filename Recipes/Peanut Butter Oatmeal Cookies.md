@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Snack
 banner: "[[Peanut-Butter-Oatmeal-Cookies.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

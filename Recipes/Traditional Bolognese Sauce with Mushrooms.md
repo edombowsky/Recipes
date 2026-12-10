@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.08.19 12:54:43.464 -0700
 updated: 2024.08.19 14:09:54.846 -0700
 banner: "[[Meaty-Mushroom-Bolognese-Sauce.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

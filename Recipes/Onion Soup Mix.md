@@ -25,6 +25,9 @@ created: 2024.10.10 11:30:22.000 -0700
 updated: 2025.03.17 15:38:55.602 -0700
 banner: "[[Homemade-Onion-Soup-Mix.jpg]]"
 banner-y: 0.409
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

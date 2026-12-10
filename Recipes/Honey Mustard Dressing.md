@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.08.18 21:52:55.291 -0700
 updated: 2025.03.17 15:58:46.479 -0700
 banner: "[[honey-mustard-dressing.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

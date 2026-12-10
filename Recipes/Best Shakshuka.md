@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.11 17:25:00.766-08:00
 banner: "[[best-shakshuka.jpg]]"
+diet: []
 ---
 
 ## What is Shakshuka?

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Moroccan-Meatballs.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

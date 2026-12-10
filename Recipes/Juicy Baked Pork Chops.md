@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.06.13 21:46:39.000 -0700
 updated: 2025.06.13 22:02:31.084 -0700
 banner: "[[Baked-Pork-Chops.jpg]]"
+diet: []
 ---
 These baked pork chops are the best oven baked pork chops ever! They are so easy to make, super juicy, and flavourful. Rub them with a few pantry staple spices and pop them into the oven for about 20 minutes and dinner will be ready!
 

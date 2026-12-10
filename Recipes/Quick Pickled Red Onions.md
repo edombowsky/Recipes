@@ -22,6 +22,9 @@ meal_type:
   - Side
   - Condiment
 banner: "[[quick-pickled-onions.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

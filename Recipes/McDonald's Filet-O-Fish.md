@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.06.27 12:46:38.090 -0700
 updated: 2024.06.27 12:52:34.050 -0700
 banner: "[[mcdonalds-filet-o-fish.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

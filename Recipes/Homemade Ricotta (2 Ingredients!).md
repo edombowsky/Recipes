@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.09 17:12:37.000 -0700
 updated: 2025.03.17 15:03:18.890 -0700
 banner: "[[homemade-ricotta.jpg]]"
+diet: []
 ---
 
 Homemade ricotta is one of the easiest fresh cheeses to make in your home kitchen. This fresh Italian cheese only requires two ingredients and a little time. Use it in sweet and savoury recipes.

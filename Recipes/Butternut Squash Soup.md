@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[butternut-squash-soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -25,6 +25,14 @@ cssclasses:
 created: 2025.03.29 17:20:45.000-07:00
 updated: 2026.08.01 20:03:25.701-07:00
 banner: "[[vegetarian-sausage-rolls.webp]]"
+diet:
+  - vegetarian
+cook_hIstory:
+  - id: mxi6mn41-h4qm
+    date: 2026-12-10
+    note: ""
+last_made: 2026-12-10
+cooked_count: 1
 ---
 
 Golden pastry stuffed with tangy **cheddar cheese**, tender **breadcrumbs** and **spring onions** – these tried and tested **Vegetarian Sausage Rolls** are a **simple pastry treat** for vegetarians and meat-eaters alike. Easy to prep ahead and perfect party food.
@@ -71,3 +79,7 @@ Yes, you can replace the egg with milk. It should still brown, but you won’t g
 ## Nutrition
 
 **Calories**: 123kcal | **Carbohydrates**: 7g | **Protein**: 3g | **Fat**: 8g | **Saturated Fat**: 3g | **Cholesterol**: 17 mg | **Sodium**: 103 mg | **Potassium**: 29 mg | **vitamin A**: 150IU | **vitamin C**: 0.5 mg | **Calcium**: 69 mg | **Iron**: 0.6 mg
+
+## Cook History
+<!-- This section managed by the Recipe Box plugin. Manual edits will be overwritten. -->
+- **2026-12-10:** <!--rb-id:mxi6mn41-h4qm-->

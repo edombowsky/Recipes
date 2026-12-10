@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Olive-Tapenade.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.08.30 21:10:00.979-07:00
 updated: 2026.01.11 16:55:27.996-08:00
 banner: "[[Lentil-Soup.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

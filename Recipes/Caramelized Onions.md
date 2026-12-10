@@ -24,6 +24,9 @@ meal_type:
   - Side
   - Condiment
 banner: "[[caramelized-onions.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

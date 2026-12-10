@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.06.04 17:05:46.000 -0700
 updated: 2025.06.04 17:09:50.395 -0700
 banner: "[[OliveTunaLinguine.jpg]]"
+diet: []
 ---
 This quick tuna and olive linguine is an absolute lifesaver on evenings when you're short on time! With fewer than five fresh ingredients and a can of our wild Albacore tuna, it's the perfect weeknight wonder.
 

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.08.11 17:03:31.275 -0700
 banner: "[[Crispy-Salmon-Bites.jpg]]"
+diet: []
 ---
 
 This awesome recipe is THE easiest way to make THE crispiest salmon bites ever! With just a few easy ingredients and **less than 15 minutes,** you'll have **crispy salmon bites** on the table.

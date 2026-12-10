@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.14 22:02:10.000 -0800
 updated: 2025.02.14 22:09:19.936 -0800
 banner: "[[garlic-honey-lime-salmon-bowls.jpg]]"
+diet: []
 ---
 Garlic Honey Lime Salmon Bowls are an easy weeknight dinner recipe the whole family will love! Load your rice bowls with sliced or diced avocado, crunchy cucumbers, and a drizzle of sriracha mayo! These are sure to be a hit with everyone!
 

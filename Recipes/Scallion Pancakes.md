@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.22 18:37:07.494 -0700
 updated: 2024.09.22 18:41:38.197 -0700
 banner: "[[scallion-pancake.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

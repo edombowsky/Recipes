@@ -24,6 +24,9 @@ meal_type:
   - Dinner
   - Lunch
 banner: "[[Chuckwagon-Casserole.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

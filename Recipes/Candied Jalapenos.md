@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.21 22:56:57.981-07:00
 banner: "[[Candied-Jalapenos.webp]]"
+diet: []
 ---
 
 Candied Jalapeno are the perfect combination of sweet and spicy!  Perfect on burgers, sandwiches, nachos, or just by themselves!

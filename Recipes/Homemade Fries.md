@@ -27,6 +27,7 @@ banner: "[[Best-Homemade-Fries-Recipe.jpg]]"
 aliases:
   - french fries
   - chips
+diet: []
 ---
 
 ## The Best Baked Fries You’ll Ever Eat

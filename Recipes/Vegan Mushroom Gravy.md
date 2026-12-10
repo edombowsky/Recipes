@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.11.18 16:37:09.000 -0800
 updated: 2024.11.18 17:12:38.469 -0800
 banner: "[[vegan-mushroom-gravy.webp]]"
+diet:
+  - vegan
+vegetarian: false
 ---
 Oven-roasted onions and cremini mushrooms (also called baby bellas because they are actually baby Portobello mushrooms) give the gravy a fantastic depth of flavour. Roasting actually intensifies the flavour of most vegetables, and mushrooms are no exception.
 

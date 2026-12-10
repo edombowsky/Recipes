@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[homemade-shepherds-pie.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

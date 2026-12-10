@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[tuna-pasta-bake.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

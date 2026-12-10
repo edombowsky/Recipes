@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Bolognese.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

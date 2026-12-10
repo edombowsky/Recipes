@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 18:53:13.868-07:00
 banner: "[[Faster-Better-Spaghettiand-and-Meat-Sauce.jpeg]]"
+diet: []
 ---
 
 This one pot spaghetti with meat sauce breaks all the rules of how you “should” do it. But when it comes together in less than 30 minutes AND is just as good if not BETTER than the recipes that take hours? I’m sold.

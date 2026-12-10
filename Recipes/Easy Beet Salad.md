@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.23 11:30:11.010-07:00
 updated: 2026.08.01 19:52:55.570-07:00
 banner: "[[Easy-Beet-Salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

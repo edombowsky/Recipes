@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.08 15:57:32.000 -0800
 updated: 2025.03.15 16:45:47.597 -0700
 banner: "[[chicken-doner-kebab.jpg]]"
+diet: []
 ---
 
 It's easier than you think to make delicious, meltingly tender chicken döner kebab at home! This recipe gives you the option to cook the döner kebabs on the grill or in the oven. I like using metal skewers here, but you can use bamboo skewers for the grill (be sure to soak them in water for an hour before using). The secret to juicy, flavour chicken d is in the yogurt marinade, loaded with garlic, citrus, and a few spices. If you have time, let the chicken sit in the marinade for 3 hours up to overnight. But even 30 minutes at room temperature will make a big difference in the flavour of your Turkish kebabs! Cook them on the grill or in the oven – I share tips for both methods!

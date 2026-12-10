@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.18 17:21:55.000 -0800
 updated: 2024.11.18 17:30:22.555 -0800
 banner: "[[spicy-ramen-noodles.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

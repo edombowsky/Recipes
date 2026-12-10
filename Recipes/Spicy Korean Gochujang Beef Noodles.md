@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.18 17:30:17.000 -0800
 updated: 2024.11.18 17:36:15.653 -0800
 banner: "[[korean-gochujang-noodles.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

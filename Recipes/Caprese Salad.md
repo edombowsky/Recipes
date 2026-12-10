@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.06.02 02:39:13.000 -0700
 updated: 2025.06.02 02:49:50.882 -0700
 banner: "[[Caprese_Salad.jpg]]"
+diet: []
 ---
 A Caprese salad is the tastiest way to make use of all those tomatoes and basil that seem to multiply in your garden overnight. Just add fresh mozzarella and a homemade vinaigrette, and you're set!
 

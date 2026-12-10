@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dressing
 banner: "[[vinaigrette-style-coleslaw-dressing.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

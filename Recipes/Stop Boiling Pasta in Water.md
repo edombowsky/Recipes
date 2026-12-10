@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Stop-Boiling-Pasta-in-Water.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

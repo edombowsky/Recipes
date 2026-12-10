@@ -29,6 +29,7 @@ cssclasses:
 created: 2024.12.01 23:04:09.000-08:00
 updated: 2026.01.07 23:29:05.843-08:00
 banner: "[[how-to-boil-eggs.webp]]"
+diet: []
 ---
 
 ## Ingredients

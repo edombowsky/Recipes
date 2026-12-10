@@ -20,5 +20,8 @@ cssclasses:
 created: 2024.10.21 21:44:20.000 -0700
 updated: 2024.10.21 21:54:59.108 -0700
 banner: "[[Seasoning-Banner.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 ![[Seasoning-Formulas.png|600]]

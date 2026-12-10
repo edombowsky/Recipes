@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.29 16:04:52.000-07:00
 updated: 2026.04.18 18:32:13.187-07:00
 banner: "[[chicken-biryani.webp]]"
+diet: []
 ---
 
 Tender chicken in a **richly spiced sauce**, layered up with fragrant, flavour-packed rice and topped with saffron and thinly sliced fried onion. Chicken Biryani is one of those special dishes that gets passed down through generations. Second helpings **are a must**!

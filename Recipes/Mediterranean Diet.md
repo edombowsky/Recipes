@@ -32,6 +32,7 @@ cssclasses:
 created: 2025.01.30 19:16:49.000-08:00
 updated: 2025.12.17 23:03:39.713-08:00
 banner: "[[mediterranean-diet.avif]]"
+diet: []
 ---
 
 [Mediterranean Diet 101: Meal Plan, Foods List, and Tips](https://www.healthline.com/nutrition/mediterranean-diet-meal-plan#snackshuion%20graphics%20tablet)

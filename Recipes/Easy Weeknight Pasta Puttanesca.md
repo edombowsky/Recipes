@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.15 14:34:25.000 -0800
 updated: 2025.02.15 14:41:23.072 -0800
 banner: "[[spaghetti-puttanesca.jpg]]"
+diet: []
 ---
 Pasta Puttanesca is a spicy tomato-based Italian dish made with aromatic garlic, olive oil, anchovies, olives, and capers. This classic Italian dish has so many beautiful flavours, and it's easy to make for a quick dinner!
 

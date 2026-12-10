@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.26 18:14:16.000-07:00
 updated: 2026.01.11 16:28:27.197-08:00
 banner: "[[curried-cauliflower-and-peas.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.26 18:37:17.000-07:00
 updated: 2026.08.01 20:33:26.789-07:00
 banner: "[[yogurt-bark-with-berries.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

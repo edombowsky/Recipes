@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.15 17:41:08.000 -0700
 updated: 2024.10.15 17:59:15.756 -0700
 banner: "[[mushroom-lentil-cabbage-rolls.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

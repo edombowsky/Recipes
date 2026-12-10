@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[red-potato-salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

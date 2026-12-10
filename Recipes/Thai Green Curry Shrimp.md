@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[thai-green-curry-shrimp.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

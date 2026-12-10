@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 20:22:18.582-07:00
 banner: "[[green-bean-salad-hot-or-cold.jpg]]"
+diet: []
 ---
 
 Green bean salad made with this easy Italian recipe will be a hit whenever you serve it. Perfect for barbecues, picnics, as well as lunch or dinner buffets, even a side for Thanksgiving, or any other holiday meal!

@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.18 20:31:47.000 -0700
 updated: 2025.03.18 20:38:29.560 -0700
 banner: "[[greek-potatoes.jpg]]"
+diet: []
 ---
 These Greek Potatoes with lemon, garlic, and oregano are roasted in a delicious blend of olive oil, lemon, and chicken stock so they’re slightly crisp on the outside and incredibly creamy on the inside. These are the lemony potatoes you’d find at your local Greek restaurant and couldn’t be easier to make at home!
 

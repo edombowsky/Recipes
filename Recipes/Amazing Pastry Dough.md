@@ -25,6 +25,9 @@ created: 2024.10.05 15:52:11.000-07:00
 updated: 2026.04.09 00:38:12.862-07:00
 banner: "[[multi-layers-of-pastry.jpg]]"
 banner-y: 0.62
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

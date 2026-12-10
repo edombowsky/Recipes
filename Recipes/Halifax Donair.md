@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.05.16 14:57:51.000 -0700
 updated: 2025.05.16 15:15:54.074 -0700
 banner: "[[halifax-donair.jpg]]"
+diet: []
 ---
 This **Halifax Donair** is a true Canadian Treasure and the official food of Halifax. But you don’t have to go to Halifax to enjoy one, you can now make it right at home. With bold flavours, easy to follow steps and convenient ingredients, the Donair will become a guaranteed family favourite!
 

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Lunch
 banner: "[[salmon-and-rice-lunch-bowl.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

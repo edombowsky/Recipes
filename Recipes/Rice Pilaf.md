@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.08.04 16:54:49.741 -0700
 updated: 2025.04.16 22:36:53.387 -0700
 banner: "[[Easy-Homemade-Rice-Pilaf.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

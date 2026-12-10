@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Lunch
 banner: "[[jamie-oliver-quick-falafel.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

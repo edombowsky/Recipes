@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 11:48:14.000 -0800
 updated: 2025.02.15 23:20:34.039 -0800
 banner: "[[honey-whole-wheat-oatmeal-bread.jpg]]"
+diet: []
 ---
 Absolutely nothing beats the taste and smell of homemade bread! This honey oatmeal bread is made with white whole wheat flour, honey, and rolled oats. The taste of this bread is far superior to store-bought bread. Once you try making it at home, you'll never go back to the store-bought stuff!
 

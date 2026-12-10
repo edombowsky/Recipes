@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.04.24 16:46:57.000 -0700
 updated: 2025.04.24 17:44:54.278 -0700
 banner: "[[sweet-chilli-sauce.jpg]]"
+diet: []
 ---
 Sometimes also referred to as Thai Sweet Chilli Sauce or Asian Sweet Chilli Sauce, it’s a simultaneously sweet, savoury, tangy and spicy sauce incorporating red chillies, garlic, ginger, sugar, and vinegar.
 

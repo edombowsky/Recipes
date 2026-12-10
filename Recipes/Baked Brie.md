@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Appetizer
 banner: "[[baked-brie.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

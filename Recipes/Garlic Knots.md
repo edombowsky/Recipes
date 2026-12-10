@@ -21,6 +21,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.11 17:07:19.863-08:00
 banner: "[[garlic-knots.jpg]]"
+diet: []
 ---
 
 These homemade garlic knots are soft, chewy, and packed with rich garlic flavour, and they're surprisingly easy to make!

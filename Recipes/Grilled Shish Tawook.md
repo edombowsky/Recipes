@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 21:56:54.000 -0700
 updated: 2025.03.10 07:45:39.389 -0700
 banner: "[[shish-tawook.jpg]]"
+diet: []
 ---
 
 In Turkish, the word “shish” means skewer, and “tawook,” also spelled taouk, means chicken. Shish tawook is basically Middle Eastern chicken skewers or chicken kebabs, bathed in a bold yogurt-based marinade with citrus, garlic, and lots of warm spices. Originally, this dish was a part of Ottoman Cuisine, shish tawook became a popular dish in many parts of the Middle East, including Egypt and the Levant during the Ottoman’s rule starting 1516 and through 1918, in the case of Lebanon.

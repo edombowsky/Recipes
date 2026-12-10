@@ -25,6 +25,8 @@ cssclasses:
 created: 2025.05.16 15:41:48.000 -0700
 updated: 2025.10.18 10:37:00.260 -0700
 banner: "[[vegetarian-shepherds-pie.jpg]]"
+diet:
+  - vegetarian
 ---
 If cold-weather comfort food is what you’re after, this vegetarian shepherd’s pie is sure to satisfy. Loaded with vegetables, white beans, and tons of savoury flavours, this hearty casserole is topped with a blanket of cheesy mashed potatoes. Naturally gluten-free! See recipe notes for some substitution suggestions.
 

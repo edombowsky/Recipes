@@ -22,6 +22,9 @@ meal_type:
   - Seasoning
   - Condiment
 banner: "[[homemade-ketchup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

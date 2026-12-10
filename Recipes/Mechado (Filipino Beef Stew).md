@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.04.12 18:51:36.872-07:00
 banner: "[[mechado-filipino-beef-stew.webp]]"
+diet: []
 ---
 
 Mechado is one of those Filipino dishes that always tastes like home to me. It’s a slow-cooked beef stew with potatoes and carrots simmered in a tomato-based sauce. My mum used to make this for us when I was growing up, and it’s still one of my favourite meals. Whenever the pot was simmering on the stove, I knew dinner was going to be something comforting and delicious.

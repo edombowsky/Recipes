@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.11 16:43:41.298-08:00
 banner: "[[roasted-garlic-mashed-potatoes.jpg]]"
+diet: []
 ---
 
 **I’m not kidding when I say that these are the best mashed potatoes I’ve tried.** They’re ultrarich and blissfully creamy, and the sour cream gives them a delicious tangy kick. They’re easy to make (and make ahead!), and they’re guaranteed to be a crowd pleaser at Thanksgiving or any meal. If not from me, then take it from Jack—you’re going to love this mashed potatoes recipe.

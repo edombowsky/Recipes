@@ -22,6 +22,9 @@ meal_type:
   - Side
   - Dressing
 banner: "[[ranch-dressing.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

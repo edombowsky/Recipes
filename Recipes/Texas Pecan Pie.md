@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.08.14 17:07:16.531 -0700
 banner: "[[Texas Pecan Pie.webp]]"
+diet: []
 ---
 
 Pecan pie before corn syrup with a custard filling and lots of pecan flavour, topped with toasted meringue.

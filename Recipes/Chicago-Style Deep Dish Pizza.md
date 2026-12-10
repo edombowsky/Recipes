@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.05.09 07:22:04.000 -0700
 updated: 2025.05.12 21:21:31.487 -0700
 banner: "[[best-chicago-style-pizza-recipe.jpg]]"
+diet: []
 ---
 Here’s how to make authentic-tasting Chicago deep dish pizza. Complete with the buttery crust, slightly sweet tomato sauce, and a thick layer of cheese. This recipe makes two deep dish 9-inch pizzas. Make them both if you have a family of 4-5 or are having friends over. If your family is smaller, freeze half of the dough per the make-ahead/freezing instructions in the recipe notes.
 

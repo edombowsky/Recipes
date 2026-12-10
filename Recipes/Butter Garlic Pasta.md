@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.06.13 22:02:37.000 -0700
 updated: 2025.06.13 22:08:18.405 -0700
 banner: "[[garlic-butter-pasta.jpg]]"
+diet: []
 ---
 
 ## Ingredients

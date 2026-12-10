@@ -24,6 +24,9 @@ meal_type:
   - Dressing
   - Side
 banner: "[[tahini-sauce.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 BEST tahini sauce recipe with lime juice, fresh garlic and parsley! Serve it as part of your mezze table, or use it to jazz up sandwiches like falafel pitas or chicken shawarma; or to drizzle on things like roasted cauliflower. The possibilities are endless!

@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.10.20 15:22:18.000-07:00
 updated: 2026.04.09 00:39:33.216-07:00
 banner: "[[Vegan-English-Muffins.png]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

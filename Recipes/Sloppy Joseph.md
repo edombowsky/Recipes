@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-28 16:14:25.751-07:00
 banner: "[[Grown Up Sloppy Joes.jpeg]]"
+diet: []
 ---
 
 Sloppy Joe tucked his shirt in and wants to meet the parents. This recipe has more developed flavours and is a little less sloppy than the Joe you grew up eating.

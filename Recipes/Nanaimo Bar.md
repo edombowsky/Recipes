@@ -25,6 +25,7 @@ updated: 2025.11.13 23:46:55.698 -0800
 banner: "[[nanaimo-bar-from-home.jpg]]"
 banner_x: 48
 banner_y: 43
+diet: []
 ---
 
 This creamy, chocolatey treat's origin is elusive, shrouded in mystery, and claimed by many as their own. Of course, we know that Nanaimo Bars originated in Nanaimo, or they would be called New York Bars, or New Brunswick Bars.

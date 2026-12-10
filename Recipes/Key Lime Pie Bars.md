@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.15 13:46:35.000 -0800
 updated: 2025.02.15 13:53:11.077 -0800
 banner: "[[key-lime-bars.jpg]]"
+diet: []
 ---
 These Key Lime Pie Bars are outrageously delicious, and you need less than 10 ingredients to make them! These squares are zesty, filled with lime juice, and are the perfect springtime dessert! And the crust is seriously irresistible!
 

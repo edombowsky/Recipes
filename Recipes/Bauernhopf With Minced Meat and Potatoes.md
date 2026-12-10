@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.07 22:59:09.000-08:00
 updated: 2026.08.01 20:32:17.351-07:00
 banner: "[[bauerntopf.jpg]]"
+diet: []
 ---
 
 A hearty **peasant pot** with minced meat and potatoes. This farm pot with potatoes and minced meat is basically nothing more than a hearty stew. A **classic family meal** that was probably cooked by Grandma. It tastes of home and is one of these dishes that you cook with love and where you can get out of a lot of taste with a few ingredients.

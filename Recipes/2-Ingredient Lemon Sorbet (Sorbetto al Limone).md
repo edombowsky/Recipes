@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.09 09:59:05.000 -0700
 updated: 2025.03.09 13:52:38.987 -0700
 banner: "[[lemon-sorbet.jpg]]"
+diet: []
 ---
 
 A classic Italian summer treat, this refreshing dessert is vegan, gluten-free, easy, uses just 2 ingredients, and a total crowd pleaser–what's not to like? Just be sure to make it when you'll be at home for about 4 hours, as you need to mix it every 30 minutes or so until it's frozen for a creamy consistency. Or feel free to use an ice cream machine if you have one (see note).

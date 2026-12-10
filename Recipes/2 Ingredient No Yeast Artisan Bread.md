@@ -29,6 +29,9 @@ meal_type:
 banner: "[[2-ingredient-no-yeast-bread.jpg]]"
 banner-y: 0.5
 modified: Friday, July 4th 2025, 10:55:16 pm
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[oven-roasted_cauliflower_rice.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.05.31 19:46:01.188 -0700
 updated: 2025.03.17 15:03:03.101 -0700
 banner: "[[homemade-chilli-sauce.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

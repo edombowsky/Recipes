@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.01 23:17:32.000 -0800
 updated: 2025.03.01 23:33:59.051 -0800
 banner: "[[frying-pan-lasagna.jpg]]"
+diet: []
 ---
 
 Frying-pan Lasagna Recipe – This quick and easy recipe is the perfect weeknight solution for the lasagna lover! Made in one pan, this frying-pan recipe is a definite favourite!

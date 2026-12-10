@@ -19,6 +19,9 @@ obsidianUIMode: preview
 class: Recipe
 meal_type:
 banner: "[[how-to-cook-dried-chickpeas.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 [How to Cook Dried Chickpeas (Ultimate Guide) - YouTube](https://www.youtube.com/watch?v=zoUz8d_e-Ww&embeds_referring_euri=https%3A%2F%2Fwww.inspiredtaste.net%2F&source_ve_path=OTY3MTQ&feature=emb_imp_woyt)

@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-08-27 22:41:43.545-07:00
 banner: "[[mums-30-minute-spaghetti-sauce.webp]]"
+diet: []
 ---
 
 This elevated Mum-style spaghetti sauce captures all the comforting, nostalgic flavours of the jarred Prego you grew up with, but delivers a massive payoff with only 30 minutes of effort. By leaning on a few simple techniques, this sauce still develops a rich, slow-simmered depth that tastes like there were no shortcuts. It's the perfect, hearty staple to keep in your weeknight rotation.

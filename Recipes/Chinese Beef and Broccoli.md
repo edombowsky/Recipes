@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.04.24 20:16:56.000 -0700
 updated: 2025.04.24 20:24:45.294 -0700
 banner: "[[beef-and-broccoli.jpg]]"
+diet: []
 ---
 Something of a fusion of Chinese and American cuisine, it likely originated from Chinese chefs in the United States. It has since become one of the most popular Chinese takeout dishes, featuring succulent beef with broccoli, onions, and bean sprouts tossed in a phenomenally delicious sauce!
 

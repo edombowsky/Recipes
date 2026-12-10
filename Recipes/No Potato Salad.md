@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[No-Potato-Salad.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

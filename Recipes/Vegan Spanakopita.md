@@ -27,6 +27,8 @@ cssclasses:
 created: 2025.03.10 08:27:55.000 -0700
 updated: 2025.03.10 08:38:25.345 -0700
 banner: "[[vegan-spanakopita.jpg.jpg]]"
+diet:
+  - vegan
 ---
 
 If you’ve ever swooned over the savoury, flaky layers of spanakopita, this Spanakopita-inspired White Bean and Spinach Frying-pan could be worthy of a spot in your weeknight dinner rotation. Combining creamy white beans, rich olive oil, and vibrant spinach, this dish evokes the comfort-food vibes of spanakopita but with a lot more fibre and less saturated fat.

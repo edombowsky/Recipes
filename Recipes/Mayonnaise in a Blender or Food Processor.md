@@ -23,6 +23,9 @@ meal_type:
   - Dressing
   - Seasoning
 banner: "[[mayonnaise.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

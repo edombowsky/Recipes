@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[sausage-and-cauliflower-with-eggs-and-gbejniet.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

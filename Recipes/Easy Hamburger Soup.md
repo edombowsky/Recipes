@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.10.10 11:16:03.000-07:00
 updated: 2026.08.01 19:52:13.894-07:00
 banner: "[[Easy-Hamburger-Soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -25,6 +25,7 @@ cssclasses:
 banner: "[[martha-stewarts-classic-stuffing.jpg]]"
 created: 2025.12.15 19:09:23.000-08:00
 updated: 2025.12.15 19:22:27.216-08:00
+diet: []
 ---
 Martha’s classic stuffing recipe is crisp and golden on the outside, moist and tender on the inside, and built for a crowd. Its savoury flavour comes from a generous amount of sautéed onion and celery, plus plenty of fresh parsley and sage. For added texture, mix in the optional toasted pecans and dried cherries, which contribute nutty and tangy notes, or leave them out for a more classic side dish. Stir in other herbs like thyme and marjoram, or brown some sausage to mix in for a meatier result. It doesn’t get more delicious—or adaptable—than this easy stuffing.​
 

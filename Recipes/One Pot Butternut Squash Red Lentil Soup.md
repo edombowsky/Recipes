@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.10.27 11:25:48.000-07:00
 updated: 2026.08.01 19:58:12.196-07:00
 banner: "[[one-pot-butternut-squash-red-lentil-soup.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

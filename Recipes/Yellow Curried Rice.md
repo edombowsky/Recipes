@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.22 21:40:06.429 -0700
 updated: 2024.09.22 21:46:48.084 -0700
 banner: "[[yellow-curried-rice.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

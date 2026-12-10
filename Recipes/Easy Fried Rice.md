@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[fried-rice.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

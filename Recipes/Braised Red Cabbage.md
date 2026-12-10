@@ -23,6 +23,9 @@ cssclasses:
 banner: "[[Braised-Red-Cabbage.jpeg]]"
 meal_type:
   - Side
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.02.15 14:05:13.000 -0800
 updated: 2025.02.15 14:16:39.981 -0800
 banner: "[[easy-chicken-lettuce-wraps.jpg]]"
+diet: []
 ---
 Easy homemade Chicken Lettuce Wraps. These are low in carbs but loaded with protein so it'll keep you full for hours without all the guilt! Great for a light lunch or dinner.
 

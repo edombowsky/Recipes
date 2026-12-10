@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[cauliflower-soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

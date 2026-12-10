@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.29 16:54:17.000 -0700
 updated: 2025.03.29 17:02:16.815 -0700
 banner: "[[cranberry-sauce-with-port.webp]]"
+diet: []
 ---
 A favourite cranberry sauce recipe with just the **right amount of tanginess** can be made with **fresh** or **frozen** cranberries.  
 Only four ingredients needed and 10 minutes to make – it’s an easy-to-make homemade addition to the Christmas dinner table.  

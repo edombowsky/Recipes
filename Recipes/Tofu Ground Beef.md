@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[tofu-ground-beef.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

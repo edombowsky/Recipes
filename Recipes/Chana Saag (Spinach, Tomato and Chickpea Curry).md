@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Chana-Saag-(Spinach,-Tomato-and-Chickpea-Curry).webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

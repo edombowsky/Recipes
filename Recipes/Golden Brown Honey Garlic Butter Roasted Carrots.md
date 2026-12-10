@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.14 21:56:14.000 -0800
 updated: 2025.02.14 23:00:46.267 -0800
 banner: "[[garlic-butter-roasted-carrots.jpg]]"
+diet: []
 ---
 Garlic Butter Roasted Carrots are tossed in a homemade honey garlic butter sauce and roasted until golden and delicious. Serve with just about any kind of protein you like.
 

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.01.31 19:52:19.000-08:00
 updated: 2026.08.01 19:48:05.599-07:00
 banner: "[[Moroccan-Chicken-Tagine.jpg]]"
+diet: []
 ---
 
 Chicken tagine is a traditional Moroccan dish of chicken braised with spices, garlic, onion, olives, and preserved lemons. It’s a company-worthy dish yet easy enough to throw together on a not-too-busy weeknight. The word tagine refers to the shallow clay vessel with a cone-shaped lid in which the dish is traditionally cooked, but you don’t need one to make it. I use a large cast-iron braiser; a wide Dutch oven or heavy covered frying-pan will work, too.

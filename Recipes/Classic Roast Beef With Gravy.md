@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[classic-roast-beef-gravy.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

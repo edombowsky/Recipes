@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.04.16 09:54:05.393-07:00
 banner: "[[Beef-Plov-Beef-Rice-Pilaf.jpg]]"
+diet: []
 ---
 
 This Eastern European plov is the ultimate comfort food. It’s packed with tender chunks of beef, hearty chickpeas, and a whole lot of wholesome flavour. Savory garlic, sweet raisins, and a mouthwatering array of spices make this a rice dish you’ll come back to again and again._

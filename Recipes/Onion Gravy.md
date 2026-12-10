@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.04.24 17:49:15.000 -0700
 updated: 2025.04.24 18:00:14.820 -0700
 banner: "[[onion-gravy.jpg]]"
+diet: []
 ---
 No recipe collection is complete without a truly phenomenal onion gravy.  And this one is exactly that.  This homemade onion gravy recipe features caramelized onions in a luxuriously rich, brown gravy that is sure to “wow” your dinner guests.
 

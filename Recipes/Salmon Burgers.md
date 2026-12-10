@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 18:39:06.000-07:00
 updated: 2026.04.12 18:34:28.271-07:00
 banner: "[[salmon-burger.jpg]]"
+diet: []
 ---
 
 Make super juicy, flavour-packed salmon burgers with a few simple tricks! My salmon patties recipe takes on a bit of a Mediterranean twist––fresh herbs, spices, and a splash of lemon juice. Serve burger-style with arugula, tomatoes, onions, and homemade [[Easy Tzatziki Sauce|Tzatziki sauce]]. For a low-carb option, serve on a bed of lettuce and sliced seasonal vegetables dressed in lemon and olive oil.

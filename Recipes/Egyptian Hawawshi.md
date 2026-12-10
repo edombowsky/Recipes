@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 21:45:23.000 -0700
 updated: 2025.03.09 21:56:17.077 -0700
 banner: "[[egyptian-hawawshi.jpg]]"
+diet: []
 ---
 
 Straight from my Egyptian kitchen, this hawawshi recipe is made with crispy pita pockets that are stuffed with a tantalizing meat mixture, seasoned with a warm spice mixture, onions, peppers, and fresh herbs. Think of it as Egypt's answer to a hamburger but on steroids!

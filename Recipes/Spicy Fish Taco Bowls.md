@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.14 22:09:48.000 -0800
 updated: 2025.03.15 16:44:40.847 -0700
 banner: "[[spicy-fish-taco-bowls.jpg]]"
+diet: []
 ---
 Fish Taco Bowls are everything you love about a delicious fish taco – but loaded into a bowl. Tender cod fish seasoned with a select spice, served with pickled onions, black beans, rice, jalapeño sauce and the most delicious slaw!
 

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Lunch
 banner: "[[sesame-tomato-soba.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

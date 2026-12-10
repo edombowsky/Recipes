@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.04.03 15:03:01.000 -0700
 updated: 2025.04.03 15:16:59.382 -0700
 banner: "[[lamb-rogan-josh.jpg]]"
+diet: []
 ---
 Rich, aromatic, and layered with the deep flavours of the spices, together with the rich lamb, this lamb rogan josh is a comforting classic curry. This step-by-step, easy to follow recipe will guide you to creating a curry that’s both impressive and delicious. Perfect for a cosy family meal or a special gathering, it’s a recipe that brings warmth to the table.
 

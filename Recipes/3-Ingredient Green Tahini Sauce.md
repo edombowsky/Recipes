@@ -22,6 +22,9 @@ cssclasses:
 created: 2024-10-10 10:46:07.000-07:00
 updated: 2026-11-05 17:45:05.038-07:00
 banner: "[[3-Ingredient-Green-Tahini-Sauce.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

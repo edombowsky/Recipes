@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[taco-seasoning.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

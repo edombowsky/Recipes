@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.01.04 20:54:56.000 -0800
 updated: 2025.11.15 20:00:44.096 -0800
 banner: "[[chilli.jpg]]"
+diet: []
 ---
 
 ## Ingredients

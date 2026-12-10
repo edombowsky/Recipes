@@ -22,6 +22,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[quick-cream-cheese-chocolate-mousse.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

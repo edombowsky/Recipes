@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.01 19:59:19.694-07:00
 banner: "[[perfect-chocolate-buttercream.jpg]]"
+diet: []
 ---
 
 **Chocolate buttercream frosting** is an essential recipe. Rich, soft, creamy, and delicious, my recipe for chocolate buttercream is easy to make and simple to pipe and decorate for cakes, cupcakes, and other desserts. It is the best I’ve ever tasted and pairs perfectly with my favourite [[The Best Chocolate Cake Recipe {Ever}|chocolate cake recipe]]

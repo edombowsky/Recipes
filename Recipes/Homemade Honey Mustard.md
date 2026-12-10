@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Condiment
 banner: "[[Homemade-Honey-Mustard.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

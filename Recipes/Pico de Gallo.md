@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Pico-de-gallo.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

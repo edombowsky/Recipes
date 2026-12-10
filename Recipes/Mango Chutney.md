@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Mango-Chutney.jpeg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

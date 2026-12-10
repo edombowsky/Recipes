@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.04.24 16:30:17.000 -0700
 updated: 2025.04.24 16:45:57.539 -0700
 banner: "[[sweet-sour-sauce.jpg]]"
+diet: []
 ---
 Sweet and sour sauce is a popular condiment made, just as its name suggests, by combining sweet and sour flavour components (a sugar and a vinegar) with a thickener to make a sauce that is used for dipping, drizzling, and incorporated into dishes. Chinese food and sweet and sour sauce go hand in hand, and for that reason you’ll find it served in every Chinese restaurant and at every takeout.
 

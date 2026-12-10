@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.10 10:41:04.000 -0700
 updated: 2025.03.10 10:58:50.609 -0700
 banner: "[[chickpea-salad-sandwich.jpg]]"
+diet: []
 ---
 
 Turn a simple can of chickpeas into a protein-packed, healthy vegan sandwich! This recipe takes its inspiration from a classic egg salad sandwich but is completely plant-based. Rather than creamy mayo, a zippy [[Dijon Vinaigrette]] takes a lighter, more flavourful approach where the fresh herbs and veggies can shine. Feel free to swap in your favourite gluten-free bread. Or, if you avoid bread entirely, simply serve on a bed of lettuce.

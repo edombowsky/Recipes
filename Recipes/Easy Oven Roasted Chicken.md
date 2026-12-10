@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 19:12:18.000 -0700
 updated: 2025.03.09 19:31:36.716 -0700
 banner: "[[roasted-whole-chicken.jpg]]"
+diet: []
 ---
 
 This easy roasted chicken is a versatile and impressive dish that's perfect for any special occasion or even just a weeknight dinner. Check out all of our tips and tricks for a chicken that is crispy on the outside and perfectly juicy on the inside.

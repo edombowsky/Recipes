@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.10 08:15:57.000 -0700
 updated: 2025.03.10 08:25:24.511 -0700
 banner: "[[chicken-paella.jpg]]"
+diet: []
 ---
 
 This festive entrée may look impressive, but it's easy enough for a weeknight. And feel free to swap in whatever quick-cooking vegetables you have on hand. Just avoid the temptation to stir the rice once you've added the stock! Leaving it undisturbed will help you get that golden crispy layer at the bottom known as the socarrat.

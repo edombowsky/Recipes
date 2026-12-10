@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[oven-baked-margarita-spaghetti.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

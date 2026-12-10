@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 17:51:33.000 -0700
 updated: 2025.03.09 18:28:05.276 -0700
 banner: "[[moroccan-fish.jpg]]"
+diet: []
 ---
 This delicious Moroccan fish recipe takes the fish dinner game to a new level of delicious! Braised cod recipe in a saucy chickpea, tomato, and bell pepper medley and lots of warm Moroccan flavours from [[Authentic Ras el Hanout Recipe (Moroccan Spice Mix)|Ras El Hanout]], paprika and cumin.
 

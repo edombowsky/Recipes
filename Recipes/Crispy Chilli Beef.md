@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.29 17:31:54.000 -0700
 updated: 2025.03.29 17:43:21.670 -0700
 banner: "[[crispy-chilli-beef.webp]]"
+diet: []
 ---
 Perfect crispy strips of beef in a tangy spicy sauce. This is my favourite dish from the Chinese takeaway, so it has a lot to live up to. I’m going to show you how to get that lovely craggily exterior and even better, we don’t need to use the deep fryer!
 

@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.29 15:40:31.000 -0700
 updated: 2025.03.29 15:54:54.302 -0700
 banner: "[[butter-chicken.webp]]"
+diet: []
 ---
 This butter chicken is a lovely, rich curry – without the spicy heat of some curries. It comes with plenty of sauce to soak into the rice! A small bit of up front prep is all you need, then you can cook this dish in less than 30 minutes.
 

@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.09.27 07:38:25.000 -0700
 updated: 2024.09.27 07:47:03.569 -0700
 banner: "[[mujadarrah.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

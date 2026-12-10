@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.09.23 07:07:28.237 -0700
 updated: 2025.03.17 15:03:50.460 -0700
 banner: "[[italian-salad-dressing.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

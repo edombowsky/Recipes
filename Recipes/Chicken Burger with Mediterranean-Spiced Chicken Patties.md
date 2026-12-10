@@ -29,6 +29,7 @@ banner: "[[chicken-burger.jpg]]"
 banner_x: 50
 banner_y: 68
 banner-height: 400
+diet: []
 ---
 
 The trick to juicy, flavourful chicken burgers is a really excellent chicken patty. And this recipe pulls out all the stops: seasoning to perfection with Mediterranean-style aromatics and breading the patty for an extra crispy exterior. For a gluten-free option, simply use gluten-free breadcrumbs and serve wrapped in lettuce or on top of your favourite salad.

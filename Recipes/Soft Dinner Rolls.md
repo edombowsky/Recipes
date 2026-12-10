@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.05.16 15:19:25.000 -0700
 updated: 2025.05.16 15:35:08.420 -0700
 banner: "[[yeast-dinner-rolls.jpg]]"
+diet: []
 ---
 You only need 7 ingredients to make these dinner rolls. Flaky, soft, and buttery, these fresh dinner rolls outshine any main dish. See recipe notes for freezing and overnight instructions. You can reference [[Baking with Yeast Guide]] for answers to common yeast FAQs.
 

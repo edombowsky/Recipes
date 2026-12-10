@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.04.27 18:39:15.000 -0700
 updated: 2025.04.27 19:02:28.735 -0700
 banner: "[[banana-muffins.jpg]]"
+diet: []
 ---
 Very moist. Great for the Lunch Box!
 

@@ -23,6 +23,9 @@ meal_type:
   - Dinner
   - Lunch
 banner: "[[vegan-chickpea-tikka-masala.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

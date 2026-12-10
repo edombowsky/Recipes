@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.01.05 14:44:09.000 -0800
 updated: 2025.01.05 14:52:29.360 -0800
 banner: "[[smoky-and-spicy-yogurt-marinated-chicken-kebabs.webp]]"
+diet: []
 ---
 
 ## Ingredients

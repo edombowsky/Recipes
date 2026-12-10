@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.11 16:56:31.881-08:00
 banner: "[[lentil-soup.jpg]]"
+diet: []
 ---
 
 This easy lentil soup recipe is healthy and delicious, filled with fresh veggies, herbs, and spices. Serve it with crusty bread for a simple weeknight meal! Skip the cheese to make this recipe vegan.

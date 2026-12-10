@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[chickpea-chorizo-and-spinach-soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.08 23:01:44.000 -0800
 updated: 2025.03.09 13:54:08.731 -0700
 banner: "[[mediterranean-cucumber-tomato-salad.jpg]]"
+diet: []
 ---
 
 You'll love this everyday cucumber and tomato salad, with just a handful of ingredients and no cooking involved. You can change it up by adding feta cheese, chickpeas, or even a cup of cooked couscous to turn it into a meal!

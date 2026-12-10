@@ -21,6 +21,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.07.11 17:50:56.798 -0700
 banner: "[[Chicken & Dumpling Soup.jpeg]]"
+diet: []
 ---
 
 ## Ingredients

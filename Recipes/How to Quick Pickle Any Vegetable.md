@@ -25,6 +25,9 @@ meal_type:
   - Snack
   - Condiment
 banner: "[[how-to-quick-pickle-any-vegetable.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

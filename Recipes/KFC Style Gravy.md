@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.10.14 22:43:22.000 -0700
 updated: 2025.03.17 15:25:19.461 -0700
 banner: "[[kfc-style-gravy.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,9 @@ meal_type:
   - Side
   - Lunch
 banner: "[[Easy-Orzo-Salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

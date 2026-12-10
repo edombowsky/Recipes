@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.01.23 18:22:38.000 -0800
 updated: 2025.01.23 18:28:12.137 -0800
 banner: "[[dill-pickle-popcorn.webp]]"
+diet: []
 ---
 Okay, so you’re not going to mistake your bowl of popcorn for a crisp dill pickle spear, but topped with a zesty herb and spice blend, this savoury popcorn is the next best thing.
 

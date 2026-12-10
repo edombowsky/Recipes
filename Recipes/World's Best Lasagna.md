@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.17 07:32:49.033-07:00
 updated: 2026.08.01 20:23:38.961-07:00
 banner: "[[worlds-best-lasagna.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

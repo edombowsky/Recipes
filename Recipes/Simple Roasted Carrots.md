@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.09 10:13:52.000 -0700
 updated: 2025.03.09 13:57:13.173 -0700
 banner: "[[roasted-carrots.jpg]]"
+diet: []
 ---
 
 A couple of small tips make all the difference in making the BEST roasted carrots! Roasted at a high temperature, these carrots are perfectly tender with beautiful caramelized edges. So many ways to flavour roasted carrots, whether you like them sweet or savoury.

@@ -21,6 +21,7 @@ cssclasses:
 created: 2025.05.08 21:38:08.000 -0700
 updated: 2025.07.15 15:31:01.874 -0700
 banner: "[[measuring_cups_and_spoons.jpg]]"
+diet: []
 ---
 ![[ingredients-flour-butter-milk-eggs.jpg]]
 

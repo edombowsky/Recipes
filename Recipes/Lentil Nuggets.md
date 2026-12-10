@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.26 22:46:03.000 -0700
 updated: 2024.09.26 22:52:41.179 -0700
 banner: "[[lentil-nuggets-croquettes.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

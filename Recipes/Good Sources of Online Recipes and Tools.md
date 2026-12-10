@@ -21,6 +21,9 @@ cssclasses:
   - two-column-list
 banner: "[[open-cookbook.jpg]]"
 meal_type:
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## General Collections

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 19:56:15.000 -0700
 updated: 2025.03.17 15:20:46.866 -0700
 banner: "[[homemade-harissa-paste.jpg]]"
+diet: []
 ---
 
 Make this easy harissa paste with dried chillies, garlic, and warm North African spices and keep it in the fridge for use on meat, chicken, fish, or even veggies. You can also stir in a bit of harissa in your soups and stews or to add a little kick to your shakshuka or hummus!

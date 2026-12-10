@@ -22,6 +22,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.09.12 17:51:38.298 -0700
 banner: "[[Amazingly-Crispy-Crust Bread.jpg]]"
+diet: []
 ---
 **This is the best crust I have ever made!** The crust is **amazingly crispy** while being **perfectly soft inside**. This therapeutic bread-making process is pure joy - from the gentle mixing to the satisfying 'lift and slap' technique. Every step is precious, and the result is absolutely worth it. So crispy and flaky on the outside, so light and airy inside!
 

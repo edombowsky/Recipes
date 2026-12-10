@@ -26,6 +26,9 @@ meal_type:
 banner: "[[Chicken-Jalfrezi.webp]]"
 banner_x: 53
 banner_y: 58
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

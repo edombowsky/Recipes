@@ -27,6 +27,7 @@ cssclasses:
 created: 2025.02.13 21:43:41.000 -0800
 updated: 2025.02.15 23:17:48.419 -0800
 banner: "[[protein-bagels.jpg]]"
+diet: []
 ---
 
 ## Ingredients

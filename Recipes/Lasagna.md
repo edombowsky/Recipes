@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[lasagna.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

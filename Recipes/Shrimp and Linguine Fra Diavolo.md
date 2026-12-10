@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Shrimp-and-Linguine-Fra-Diavolo.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

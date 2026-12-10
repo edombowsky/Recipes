@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.29 14:42:54.000 -0700
 updated: 2025.03.29 14:58:02.351 -0700
 banner: "[[chris's-chilli-con-carne.jpg]]"
+diet: []
 ---
 Chris has been making this chilli con carne for over **20 years**. This chilli con carne recipe is the **perfect blend** of meat, spices, beans and extra veggies, which means you can make a pound of minced beef to feed 8 people!
 

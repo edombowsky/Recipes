@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.02.15 12:08:57.000 -0800
 updated: 2025.02.15 13:57:10.122 -0800
 banner: "[[my-moms-beef-samosa.jpg]]"
+diet: []
 ---
 Crispy, crunchy beef samosas (or keema samosas) are eaten all around the world! We start by making a delicious beef filling then wrap it up into cute little triangles using spring roll wrappers. Bake or fry them fresh, or you can freeze these for later too!
 

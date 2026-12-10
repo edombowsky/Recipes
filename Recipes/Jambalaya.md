@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - ""
 banner: "[[jambalaya.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

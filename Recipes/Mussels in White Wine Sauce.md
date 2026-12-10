@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[mussels-white-wine-sauce-recipe.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

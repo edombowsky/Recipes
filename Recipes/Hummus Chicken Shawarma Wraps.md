@@ -21,6 +21,7 @@ cssclasses:
 created: 2025.02.14 23:22:43.000 -0800
 updated: 2025.02.14 23:32:47.196 -0800
 banner: "[[hummus-chicken-shawarma-wraps.jpg]]"
+diet: []
 ---
 Hummus Chicken Shawarma Wraps made with my homemade shawarma blend! No need to use the expensive store-bought stuff when you can make it at home with pantry staples. These wraps are perfect for a quick lunch or easy dinner!
 

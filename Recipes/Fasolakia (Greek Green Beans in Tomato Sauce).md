@@ -27,6 +27,7 @@ calories: 255
 protein: 5
 fat: 29
 carbs: 21
+diet: []
 ---
 
 Fasolakia is a Greek side of tender green beans slowly braised in olive oil, onion, and tomato. It’s simple and comforting, with a garlic finish and an optional crumble of feta, a lovely change on your Thanksgiving table.

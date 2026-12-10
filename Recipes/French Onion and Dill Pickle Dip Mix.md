@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[a-trio-of-dips-for-atco-blue-flame-kitchen.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

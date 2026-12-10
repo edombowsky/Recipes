@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[salmon-loaf.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

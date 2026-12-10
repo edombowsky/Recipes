@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.04.24 20:04:49.000 -0700
 updated: 2025.04.24 20:16:35.661 -0700
 banner: "[[shanghai-noodles.jpg]]"
+diet: []
 ---
 These Chinese fried noodles feature thinly sliced pork, cabbage, garlic, ginger, green onions, and a sauce that will make your mouth water!  This Shanghai Noodles recipe is Chinese street food at its best.  Quick and easy to make, it’s perfect for a weeknight meal.
 

@@ -23,6 +23,9 @@ cssclasses:
   - hide_properties
   - obsidian-banner
 banner: "[[Baked-Basa-Fish-Fillet.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

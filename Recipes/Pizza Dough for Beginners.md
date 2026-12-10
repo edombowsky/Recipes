@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.05.09 06:58:11.000 -0700
 updated: 2025.05.16 16:41:30.553 -0700
 banner: "[[homemade-pizza-dough.jpg]]"
+diet: []
 ---
 This easy pizza dough recipe is great for beginners and produces 2 soft and chewy homemade pizza crusts. Skip the pizza delivery because you only need 6 basic ingredients to begin!
 

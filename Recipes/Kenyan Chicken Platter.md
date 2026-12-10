@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.07.17 10:28:45.172 -0700
 updated: 2024.07.17 22:14:27.965 -0700
 banner: "[[Kenyan-Chicken-Platter.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.18 22:38:44.000 -0800
 updated: 2025.03.17 15:58:19.416 -0700
 banner: "[[pickeld-jalapenos.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

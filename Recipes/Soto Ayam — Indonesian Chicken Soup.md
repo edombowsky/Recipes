@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.09.21 19:58:08.846 -0700
 updated: 2024.09.22 07:13:48.697 -0700
 banner: "[[soto-ayam.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

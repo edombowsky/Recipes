@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.08 17:27:58.000 -0800
 updated: 2025.03.17 15:00:59.864 -0700
 banner: "[[tzatziki-sauce.jpg]]"
+diet: []
 ---
 
 Tzatziki is a creamy cucumber yogurt dip (or sauce) made from simple ingredients including strained yogurt (or Greek yogurt), cucumbers, garlic, and sometimes fresh herbs such as dill or mint. Traditionally, it is made from strained sheep or goat’s milk yogurt, but a full-fat Greek yogurt works just fine in this dip.

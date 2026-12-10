@@ -3,7 +3,7 @@ class: Recipe
 type:
   - recipe
 rating: 6
-favourite:
+favourite: true
 tried: true
 vegan:
 vegetarian: true
@@ -31,8 +31,12 @@ cook_hIstory:
   - id: mxbgnzvf-wsyi
     date: 2026-12-05
     note: Not bad, easy on the apple next time (a bit sweet)
+  - id: mxi4oxzx-z54c
+    date: 2026-12-01
+    note: ""
 last_made: 2026-12-05
-cooked_count: 1
+cooked_count: 2
+diet: []
 ---
 An easy homemade version of proper British chip shop curry sauce! Perfect served on fat, British-style chips.
 
@@ -69,3 +73,4 @@ _Note: Nutritional information is approximate, and will depend on exactly what i
 ## Cook History
 <!-- This section managed by the Recipe Box plugin. Manual edits will be overwritten. -->
 - **2026-12-05:** Not bad, easy on the apple next time (a bit sweet) <!--rb-id:mxbgnzvf-wsyi-->
+- **2026-12-01:** <!--rb-id:mxi4oxzx-z54c-->

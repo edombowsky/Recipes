@@ -25,6 +25,7 @@ created: 2024.12.08 17:47:31.000 -0800
 updated: 2025.01.15 09:44:02.232 -0800
 banner: "[[italian-sausage-stuffed-acron-squash.jpg]]"
 banner-y: 0.663
+diet: []
 ---
 
 ## Ingredients

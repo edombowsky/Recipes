@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[Spicy-Tequila-Lime-Tomato-Soup.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

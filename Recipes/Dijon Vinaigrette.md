@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.03.10 10:50:22.000 -0700
 updated: 2025.03.17 15:46:19.533 -0700
 banner: "[[dijon-vinagrette.jpg]]"
+diet: []
 ---
 
 This all-purpose vinaigrette is bold in flavour yet super versatile. And it will keep, covered in your fridge, for up to two weeks–simply give it a good shake before using. It’s perfect not only for all sorts of salads but also more generally as a condiment for roast vegetables, meat, chicken, fish, and beyond.

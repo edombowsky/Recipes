@@ -25,6 +25,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[corned-beef-hash.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

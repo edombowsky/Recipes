@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.12.15 22:38:43.081-08:00
 banner: "[[old-fashioned-stuffing.jpg]]"
+diet: []
 ---
 Make the best homemade stuffing the old-fashioned way with crusty bread, fresh herbs, and a simple savoury broth—no boxed mix needed!
 

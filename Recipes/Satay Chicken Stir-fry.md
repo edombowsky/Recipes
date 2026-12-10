@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[satay-chicken-stir-fry.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -24,6 +24,8 @@ cssclasses:
 created: 2024.11.03 17:10:13.000 -0800
 updated: 2024.11.03 17:28:16.339 -0800
 banner: "[[vegan-kung-pao-tofu.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.05.08 22:42:49.000 -0700
 updated: 2025.05.08 22:57:12.383 -0700
 banner: "[[best-banana-muffins.jpg]]"
+diet: []
 ---
 These **banana muffins** are soft, buttery, and spiced with cinnamon. They’re wonderful plain, with chopped walnuts, or even chocolate chips. You need 3 large ripe bananas and a few basic kitchen ingredients to get started.
 

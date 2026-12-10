@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.09.26 23:09:47.000 -0700
 updated: 2024.09.26 23:15:14.439 -0700
 banner: "[[tuna-tomato-salad.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

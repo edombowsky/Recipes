@@ -21,6 +21,9 @@ obsidianUIMode: preview
 meal_type:
   - Condiment
 banner: "[[pickle-relish.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

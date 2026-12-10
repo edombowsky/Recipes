@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.02.15 12:25:10.000 -0800
 updated: 2025.02.15 14:07:46.271 -0800
 banner: "[[coconut-rice.jpg]]"
+diet: []
 ---
 
 Coconut rice is enjoyed in many regions around the world, especially in tropical areas where coconuts are grown. Some versions are more savoury, while others are more sweet.

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.02.13 21:31:33.000 -0800
 updated: 2025.02.13 21:41:15.743 -0800
 banner: "[[italian-meatball-soup.jpg]]"
+diet: []
 ---
 
 ## Ingredients

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[indian-butter-chickpeas.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

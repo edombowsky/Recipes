@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.06.04 10:33:31.083 -0700
 updated: 2024.06.04 10:45:37.575 -0700
 banner: "[[Brian-Lagerstrom-Pot-Roast.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

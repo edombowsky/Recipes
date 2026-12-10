@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[curry-bean-burgers-vegetarian.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

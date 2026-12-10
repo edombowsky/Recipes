@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.08.30 21:00:53.771 -0700
 updated: 2025.01.11 17:59:19.385 -0800
 banner: "[[Spiced-Lentils-With-Carrots.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

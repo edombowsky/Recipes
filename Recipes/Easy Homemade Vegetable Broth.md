@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Seasoning
 banner: "[[easy-homemade-vegetable-broth.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

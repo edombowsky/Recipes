@@ -23,6 +23,9 @@ created: 2024.10.23 20:37:51.000 -0700
 updated: 2025.03.17 16:00:13.856 -0700
 banner: "[[pickled-jalapenos.jpg]]"
 banner-y: 0.444
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

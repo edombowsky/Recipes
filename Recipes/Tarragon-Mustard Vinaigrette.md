@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dressing
 banner: "[[Tarragon-Mustard-Vinaigrette.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -24,6 +24,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[cheesy-salmon-frittata.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.11 11:20:31.000-07:00
 updated: 2025.12.11 18:56:16.571-08:00
 banner: "[[chocolate-no-bake-cookies.jpg]]"
+diet: []
 ---
 
 No Bake Cookies Recipe – These simple chocolate no bake cookies make a perfect sweet treat. Made with cocoa powder, peanut butter, and oats, these no bake cookies are always a favourite.

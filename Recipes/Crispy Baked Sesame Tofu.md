@@ -25,6 +25,8 @@ cssclasses:
 created: 2024.11.03 11:07:51.000 -0800
 updated: 2024.11.03 17:31:07.564 -0800
 banner: "[[crispy-baked-sesame-tofu.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

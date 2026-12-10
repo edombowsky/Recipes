@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.01.12 15:29:27.782-08:00
 banner: "[[oven-roasted-turkey-breast.jpg]]"
+diet: []
 ---
 
 This turkey breast recipe is easy to make and perfect for a 2-person household at Thanksgiving, and there will always be leftovers. It can easily be scaled up to feed a larger gathering with larger appetites!

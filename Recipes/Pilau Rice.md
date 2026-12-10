@@ -24,6 +24,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[Pilau-Rice.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

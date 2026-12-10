@@ -26,6 +26,9 @@ cssclasses:
 created: 2024.10.14 22:52:07.000 -0700
 updated: 2024.10.14 22:58:22.876 -0700
 banner: "[[eggroll-in-a-bowl.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

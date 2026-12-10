@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 12:59:29.000 -0700
 updated: 2025.03.09 13:07:33.643 -0700
 banner: "[[greek-pasta-salad.jpg]]"
+diet: []
 ---
 
 This mayo-free pasta salad is packed with bold Greek flavour and fresh herbs and vegetables. Plus, it gets better with age! Allow yourself at least 30 minutes of time to let the pasta soak up all the delicious flavour. From there, wrap up this Greek pasta salad for a picnic, or serve as a vegetarian main or a side dish alongside grilled meat.

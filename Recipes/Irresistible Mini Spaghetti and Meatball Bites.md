@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.03.05 09:21:34.812-08:00
 banner: "[[Mini-Spaghetti-and-Meatball-Appetizers.jpg]]"
+diet: []
 ---
 
 These mini spaghetti nests topped with meatballs are a showstopper at any party. They look fancy but are incredibly easy to make with pasta, frozen meatballs, and jarred sauce—talk about a win-win.

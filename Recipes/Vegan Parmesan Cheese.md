@@ -24,6 +24,9 @@ cssclasses:
 created: 2024.08.22 11:22:31.065 -0700
 updated: 2025.03.17 15:05:55.971 -0700
 banner: "[[vegan-parmesan-cheese.jpg]]"
+diet:
+  - vegan
+vegetarian:
 ---
 
 ## Ingredients

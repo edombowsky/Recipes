@@ -25,7 +25,9 @@ meal_type:
   - Dinner
 banner: "[[Minestrone-Soup.jpg]]"
 vegan: ""
-vegetarian: ""
+vegetarian: true
+diet:
+  - vegetarian
 ---
 
 ## Ingredients

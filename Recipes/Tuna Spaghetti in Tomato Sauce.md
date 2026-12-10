@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.24 10:11:35.000-07:00
 updated: 2026.08.01 20:20:43.783-07:00
 banner: "[[tuna-tomato-spaghetti.jpg]]"
+diet: []
 ---
 
 This Tuna Spaghetti is an AMAZING way to use canned tuna for a rich, flavour-packed dinner. The easy tomato sauce has a hint of chilli, plus garlic and olives for a Mediterranean feel. It’s all finished off with pecorino and baby salad leaves.  

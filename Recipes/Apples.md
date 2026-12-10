@@ -20,6 +20,9 @@ cssclasses:
 created: 2024.08.02 22:44:29.745 -0700
 updated: 2024.08.02 22:49:41.680 -0700
 banner: "[[ripe-apples-on-the-tree.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Sweetness

@@ -23,6 +23,9 @@ cssclasses:
 banner: "[[tuna-casserole.jpg]]"
 meal_type:
   - Lunch
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

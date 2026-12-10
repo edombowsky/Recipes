@@ -21,6 +21,9 @@ cssclasses:
 created: 2024.10.09 18:32:38.000 -0700
 updated: 2025.03.17 14:59:45.616 -0700
 banner: "[[Christines-House-Dressing.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

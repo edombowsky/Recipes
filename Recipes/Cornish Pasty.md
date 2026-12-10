@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2026.08.23 15:28:37.559-07:00
 banner: "[[Cornish-Pasty-Open.jpg]]"
+diet: []
 ---
 
 The national dish of Cornwall, England, this authentic Cornish Pasty recipe features savory flaky pastry pockets filled with beef and vegetables.  Cornish pasties have a long and fascinating history and are the very essence of comfort food. Learn how to make a Cornish pasty the authentic and traditional way.

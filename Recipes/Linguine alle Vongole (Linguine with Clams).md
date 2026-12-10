@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.09 18:28:53.000 -0700
 updated: 2025.03.09 18:38:49.090 -0700
 banner: "[[linguine-with-clams.jpg]]"
+diet: []
 ---
 
 Linguine alle Vongole is a classic Italian seafood dish popular all over the country, which isn’t surprising given that the whole region is a peninsula brimming with the freshest seafood. Whenever I’m at a restaurant on the coast of Abruzzo, where my family is from, I almost always order it.

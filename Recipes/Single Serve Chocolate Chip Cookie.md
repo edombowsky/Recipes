@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Snack
 banner: "[[single-serve-chocolate-cip-cookie.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

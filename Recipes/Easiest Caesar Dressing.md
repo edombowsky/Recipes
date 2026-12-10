@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dressing
 banner: "[[Easy-Caesar-Dressing.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

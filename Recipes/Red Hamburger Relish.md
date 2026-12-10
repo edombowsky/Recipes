@@ -23,6 +23,9 @@ created: 2024.08.04 17:03:25.756 -0700
 updated: 2025.03.17 15:46:50.278 -0700
 banner: "[[Red-relish.jpg]]"
 banner-y: 0.6
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

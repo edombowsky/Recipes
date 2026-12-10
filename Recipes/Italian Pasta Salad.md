@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.09 17:00:35.000 -0700
 updated: 2025.03.09 17:11:35.838 -0700
 banner: "[[mediterranean-dish_pasta-salad.jpg]]"
+diet: []
 ---
 
 This is one satisfying and flavour-packed cold pasta salad with crunchy veggies, fresh herbs, rustic old-world salami, tangy olives, and mozzarella. A zesty Italian dressing brings it all together.

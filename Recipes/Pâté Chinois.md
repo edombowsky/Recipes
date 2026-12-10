@@ -23,6 +23,7 @@ cssclasses:
 created: 2025-07-04 22:27:32.000-07:00
 updated: 2026-10-10 12:23:07.820-07:00
 banner: "[[Pâté-Chinois.avif]]"
+diet: []
 ---
 
 Pâté Cinois (lit. 'Chinese pie') is a traditional Quebec dish consisting of three layers baked in the oven: ground beef, corn, and mashed potato, arranged in that order. It is commonly served sprinkled with paprika and accompanied by simple condiments such as pickles or ketchup.

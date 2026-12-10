@@ -22,6 +22,9 @@ created: 2024.10.10 10:22:14.000 -0700
 updated: 2025.03.17 15:00:16.762 -0700
 banner: "[[tahini-dressing-drizzled-on-salad.webp]]"
 banner-y: 0.34
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

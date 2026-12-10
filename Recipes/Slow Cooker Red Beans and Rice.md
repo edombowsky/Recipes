@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[slow-cooker-red-beans-and-rice.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

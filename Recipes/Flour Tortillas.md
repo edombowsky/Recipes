@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.13 21:55:23.000 -0800
 updated: 2025.02.15 23:25:05.461 -0800
 banner: "[[authentic-flour-tortillas.jpg]]"
+diet: []
 ---
 Just five simple ingredients to make the best homemade flour tortillas. This authentic flour tortillas recipe produces soft and tender tortillas that you can make to use with tacos or burritos. You can even freeze them for later!
 

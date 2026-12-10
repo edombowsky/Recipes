@@ -21,6 +21,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[hungarian-goulash.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

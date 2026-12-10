@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.01.23 17:01:45.000 -0800
 updated: 2025.01.23 17:17:30.650 -0800
 banner: "[[caramelised-onion-soup.png]]"
+diet: []
 ---
 
 ## Ingredients

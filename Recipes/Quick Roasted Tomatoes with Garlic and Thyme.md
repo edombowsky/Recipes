@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.03.08 17:43:58.000 -0800
 updated: 2025.03.08 22:29:01.441 -0800
 banner: "[[roasted-tomatoes.jpg]]"
+diet: []
 ---
 
 Tomatoes, tossed with garlic, fresh thyme, and spices, then roasted in a high-heated oven until super tender and bursting with intense, concentrated flavour. There are so many ways to use up roasted tomatoes–as a delicious side; tossed in pasta or soup; or served bruschetta-style on top of your favourite toasted bread. Heck, you can serve them with homemade pita chips.

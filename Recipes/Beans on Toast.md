@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.10.21 21:57:01.000-07:00
 updated: 2026.08.01 20:01:59.131-07:00
 banner: "[[beans-on-toast.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

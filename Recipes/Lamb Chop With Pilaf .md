@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[rice-pilaf-with-grilled-lamb-chops.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

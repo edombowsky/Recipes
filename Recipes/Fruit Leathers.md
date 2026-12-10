@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.27 21:32:06.000 -0700
 updated: 2024.09.27 21:37:33.273 -0700
 banner: "[[fruit-leathers.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.09.22 17:37:28.307 -0700
 updated: 2024.09.22 17:44:23.855 -0700
 banner: "[[cioppino.jpeg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -25,6 +25,8 @@ cssclasses:
 created: 2024.11.24 11:06:20.000 -0800
 updated: 2024.11.24 11:16:32.043 -0800
 banner: "[[spicy-miso-ramen.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

@@ -25,6 +25,8 @@ cssclasses:
 created: 2024.11.20 09:39:14.000 -0800
 updated: 2024.11.20 09:46:58.486 -0800
 banner: "[[polish-pierogi.jpg]]"
+diet: []
+vegetarian:
 ---
 
 ## Ingredients

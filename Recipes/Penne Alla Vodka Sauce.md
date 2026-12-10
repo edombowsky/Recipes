@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[penne-alla-vodka-sauce.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

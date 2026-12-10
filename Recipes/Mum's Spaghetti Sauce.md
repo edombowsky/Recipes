@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[pasta-sauce-baked.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

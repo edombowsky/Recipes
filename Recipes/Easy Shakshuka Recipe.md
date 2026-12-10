@@ -28,6 +28,7 @@ cssclasses:
 created: 2025.03.07 22:40:29.000 -0800
 updated: 2025.03.07 22:55:07.877 -0800
 banner: "[[shakshuka-dish.jpg]]"
+diet: []
 ---
 
 Shakshuka is a simple dish made of gently poached eggs in a delicious chunky tomato and bell pepper sauce. Said to have originated in Tunisia, this breakfast recipe is popular in many parts of North Africa and the Middle East. It is so satisfying, you can serve it for breakfast, lunch, or dinner.

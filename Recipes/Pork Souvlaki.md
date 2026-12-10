@@ -26,6 +26,7 @@ cssclasses:
 created: 2025.03.10 07:46:04.000-07:00
 updated: 2026.08.01 20:17:49.189-07:00
 banner: "[[pork-souvlaki.jpg]]"
+diet: []
 ---
 
 Pork souvlaki is a popular Greek dish made with pork skewers flavoured with a bold Greek-style marinade and grilled until tender and juicy. Serve with warm pita bread and Tzatziki.

@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Cantonese-Style-Sweet-and-Sour-Pork.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

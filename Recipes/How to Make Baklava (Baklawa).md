@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.02.15 14:56:57.000 -0800
 updated: 2025.02.15 15:11:48.851 -0800
 banner: "[[the-best-baklava.jpg]]"
+diet: []
 ---
 Delicious homemade baklava starts with layers of crispy, golden phyllo pastry with ground walnuts (or pistachios) in between. Baklava is bathed in homemade simple syrup, scented with honey, lemon juice, cinnamon, and a few other ingredients. Trust me, you've never had baklava like this!
 

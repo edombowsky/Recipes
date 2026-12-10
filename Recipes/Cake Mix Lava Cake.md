@@ -23,6 +23,9 @@ created: 2024.05.22 16:32:24.326 -0700
 meal_type:
   - Dessert
 banner: "[[cake-mix-lava-mug-cake.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

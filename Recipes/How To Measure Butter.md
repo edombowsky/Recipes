@@ -20,6 +20,8 @@ cssclasses:
 created: 2024.11.21 22:09:04.000 -0800
 updated: 2024.12.04 18:01:52.689 -0800
 banner: "[[butter-stick.webp]]"
+diet: []
+vegetarian:
 ---
 ![[how-to-measure-butter.jpg]]
 

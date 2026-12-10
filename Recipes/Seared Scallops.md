@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Seared-Scallops.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

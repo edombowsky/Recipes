@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.29 16:37:01.000 -0700
 updated: 2025.03.29 16:49:11.762 -0700
 banner: "[[slow-cooked-spicy-chicken-curry.webp]]"
+diet: []
 ---
 This simple made-from-scratch slow-cooked spicy chicken curry is delicious! Cooked in the Crock Pot to intensify the heat and flavour.
 

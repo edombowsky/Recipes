@@ -25,6 +25,8 @@ cssclasses:
 created: 2024.11.27 21:10:28.000 -0800
 updated: 2024.11.27 21:34:18.833 -0800
 banner: "[[vegetarian-enchiladas.webp]]"
+diet:
+  - vegetarian
 ---
 
 ## Ingredients

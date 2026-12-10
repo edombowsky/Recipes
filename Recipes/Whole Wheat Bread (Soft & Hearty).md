@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.05.09 09:01:53.000 -0700
 updated: 2025.05.09 09:24:00.003 -0700
 banner: "[[whole-wheat-soft-and-hearty-bread.jpg]]"
+diet: []
 ---
 I know there’s major convenience with store-bought bread, but I encourage you to try making it from scratch at least once. (You might be hooked after that!) This whole wheat bread takes a few hours, but most of the work is hands-off while the dough rises. Fresh-baked bread smells incredible and tastes even better—store-bought sandwich bread just can’t compare! Wait until you smell a slice popping up in the toaster.
 

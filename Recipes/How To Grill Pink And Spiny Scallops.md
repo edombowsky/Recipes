@@ -24,6 +24,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.09.13 16:51:27.964 -0700
 banner: "[[grilled-pink-and-spiny-scallops.jpg]]"
+diet: []
 ---
 Even if you’re used to cooking and eating scallops at home, you’re probably not used to seeing them in the shell. You may not even know that what we usually refer to as a scallop - those little round white nuggets – are actually just part of the scallop. They are the scallop’s adductor muscle that allows them to “swim” by shooting water out of their shells to propel them.
 

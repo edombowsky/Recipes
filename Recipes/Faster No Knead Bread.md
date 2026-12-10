@@ -23,6 +23,8 @@ cssclasses:
 created: 2024.11.20 10:26:35.000 -0800
 updated: 2025.02.15 23:19:24.186 -0800
 banner: "[[faster-no-knead-bread.jpg]]"
+diet: []
+vegetarian:
 ---
 I recommend an oven thermometer to make sure your oven is hot enough, and a pair of oven gloves are advisable. (For the original overnight method, simply switch to COOL water and let the dough rest overnight on the counter top for 8 to 24 hours). [[No Knead Crusty Rolls#Aerating Flour|ALWAYS AERATE]] (not sift) YOUR FLOUR BEFORE MEASURING. I use a 5 1/2 quart Dutch oven.
 

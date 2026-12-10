@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[mexican-red-rice.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

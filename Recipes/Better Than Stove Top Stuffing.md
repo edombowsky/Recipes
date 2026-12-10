@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Side
 banner: "[[better-than-stove-top-stuffing.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

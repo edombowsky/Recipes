@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.03.08 17:04:12.000 -0800
 updated: 2025.03.08 17:14:05.201 -0800
 banner: "[[shirazi-salad.jpg]]"
+diet: []
 ---
 
 Shirazi Salad, or Salad-e Shirazi, is a simple and bright Persian cucumber and tomato salad that's loaded with herbs and dressed in lime juice and extra virgin olive oil! This quick no-lettuce salad is the perfect side to almost any entree. Read the full post for additional tips and suggestions for what to serve along!

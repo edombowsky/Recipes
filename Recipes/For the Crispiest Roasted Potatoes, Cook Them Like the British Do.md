@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.12 17:16:59.360 -0700
 updated: 2024.09.12 17:23:38.090 -0700
 banner: "[[Roasted-Potatoes-Tip.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 Chefs like Jamie Oliver use a simple trick to achieve the crust we all expect from a proper roasted potato. Once the potatoes are cooked in boiling water, drain them well. Then, **in the colander or the pot you cooked them in, swirl the potatoes vigorously enough to scrape and scuff the cut surfaces.** This increases the surface area of the potatoes so that more of the starchy flesh comes in contact with the hot pan, which means more brown, crispy bits.

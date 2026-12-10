@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.08.26 21:17:16.062 -0700
 updated: 2025.03.17 15:27:42.970 -0700
 banner: "[[new-york-style-pizza-sauce.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

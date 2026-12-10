@@ -23,6 +23,9 @@ meal_type:
   - Condiment
 banner: "[[Blackie's-Copycat-Pepper-Relish-Recipe.png]]"
 modified: Saturday, July 5th 2025, 12:25:48 pm
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

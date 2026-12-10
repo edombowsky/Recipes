@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[Savoury-Pulled-Mushroom-and-Tofu-Brisket.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

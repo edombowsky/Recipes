@@ -22,6 +22,9 @@ cssclasses:
 created: 2024.10.26 21:37:00.000 -0700
 updated: 2024.10.26 21:43:20.183 -0700
 banner: "[[roasted-brussel-sprouts.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

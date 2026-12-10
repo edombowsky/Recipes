@@ -22,6 +22,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[thai-peanut-with-beef.png]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

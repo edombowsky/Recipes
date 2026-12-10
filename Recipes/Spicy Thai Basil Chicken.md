@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.10.07 12:14:57.000 -0700
 updated: 2024.10.07 14:35:34.654 -0700
 banner: "[[spicy-thai-basil-chicken.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

@@ -22,6 +22,9 @@ meal_type:
   - Seasoning
   - Side
 banner: "[[chimichurri-sauce.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

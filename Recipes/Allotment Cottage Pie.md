@@ -25,6 +25,7 @@ cssclasses:
 created: 2025.06.23 17:17:47.000 -0700
 updated: 2025.06.23 17:49:54.126 -0700
 banner: "[[allotment-cottage-pie.webp]]"
+diet: []
 ---
 
 Extraordinarily delicious, this corker of a recipe is super nutritious and comforting – and guaranteed to put a smile on anyone’s face. Think of this as another principle recipe and let it bend and flex to work for you. Have fun with it.

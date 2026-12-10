@@ -23,6 +23,9 @@ meal_type:
   - Lunch
   - Dinner
 banner: "[[beef-tomato-chow-mein.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

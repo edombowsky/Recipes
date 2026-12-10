@@ -20,6 +20,9 @@ cssclasses:
 created: 2024.07.01 23:10:44.903 -0700
 updated: 2025.04.14 15:31:10.981 -0700
 banner: "[[meat-wallpaper.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Beef

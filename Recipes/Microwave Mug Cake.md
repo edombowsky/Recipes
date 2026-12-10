@@ -23,6 +23,9 @@ cssclasses:
 meal_type:
   - Snack
 banner: "[[microwave-mug-cake.webp]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

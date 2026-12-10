@@ -22,6 +22,9 @@ cssclasses:
 meal_type:
   - Dinner
 banner: "[[pasta-with-scallops-tomatoes-and-herbs-master.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

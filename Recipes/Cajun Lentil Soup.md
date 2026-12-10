@@ -23,6 +23,9 @@ cssclasses:
 created: 2024.09.26 18:48:18.000 -0700
 updated: 2024.09.26 18:59:20.458 -0700
 banner: "[[cajun-lentil-soup.jpg]]"
+diet: []
+vegetarian:
+vegan:
 ---
 
 ## Ingredients

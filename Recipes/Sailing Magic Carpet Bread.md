@@ -23,6 +23,7 @@ cssclasses:
 created: 2025.07.04 22:27:32.000 -0700
 updated: 2025.09.28 18:17:46.635 -0700
 banner: "[[Magic Carpet Bread.png]]"
+diet: []
 ---
 
 ## Ingredients
