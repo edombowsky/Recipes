@@ -55,6 +55,13 @@ fields:
     type: Boolean
     options: []
     path: ""
+  - name: diet
+    id: pi3KB6
+    type: Multi
+    options:
+      sourceType: ValuesListNotePath
+      valuesListNotePath: Lookup - Diet Types.md
+    path: ""
 icon: fork-knife-crossed
 extends:
 baseFile:

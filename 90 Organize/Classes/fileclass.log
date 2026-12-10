@@ -1,0 +1,4 @@
+# Fileclass log — what happened to your schemas, and what Fileclass did to your vault.
+# One line per event: timestamp, level, event id, message, JSON details.
+# Fileclass never edits a fileClass definition on its own; these are yours to act on.
+2026-12-10 16:29:46	INFO	schema.fields-inserted	Recipe: inserted 1304 field(s) across 608 note(s)	{"fileClass":"Recipe","fields":1304,"notes":608}

@@ -7,6 +7,7 @@ favourite:
 tried:
 vegan:
 vegetarian:
+diet:
 meal_type:
 cuisine:
 course:
