@@ -4,11 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "4fa9ef1471c000b3",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "0b4aab8edfae192c",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-recipe-view",
+              "state": {
+                "file": "Recipes/Chocolate Sauce.md"
+              },
+              "icon": "lucide-file",
+              "title": "Chocolate Sauce"
+            }
+          },
+          {
+            "id": "3f0b2200faf96501",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-dashboard-view",
+              "state": {},
+              "icon": "chef-hat",
+              "title": "Dashboard"
+            }
+          },
+          {
+            "id": "9b3e47f38639b251",
             "type": "leaf",
             "state": {
               "type": "recipe-box-gallery-view",
@@ -22,16 +44,17 @@
                   "minRating": 0,
                   "neverCooked": false,
                   "excludeAllergens": false,
-                  "search": "",
+                  "search": "chocolate",
                   "fieldFilters": []
                 },
-                "filterPanelOpen": true
+                "filterPanelOpen": false
               },
               "icon": "layout-grid",
               "title": "Recipe gallery"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -159,8 +182,7 @@
               "title": "Source Control"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -194,34 +216,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "71d312ff613054e5",
+  "active": "9b3e47f38639b251",
   "lastOpenFiles": [
+    "Recipes/Chocolate Sauce.md",
+    "Recipes/10-Minute Chocolate Mug Cake.md",
+    "Recipes/How to Roast Every Vegetable (At Least the Ones You'd Want to Roast).md",
+    "Recipes/Sun-Dried Tomato Hummus.md",
+    "Recipes/Jasmine Rice.md",
+    "Recipes/Gnocchi with Mushrooms and Onion.md",
+    "Recipes/Golden Brown Honey Garlic Butter Roasted Carrots.md",
+    "Recipes/Allotment Cottage Pie.md",
+    "Recipes/Flour Tortillas.md",
+    "Recipes/Potato Puree.md",
+    "Recipes/Roasted Frozen Corn.md",
+    "Recipes/Homemade Pizza Sauce.md",
+    "Recipes/Perfect Baked Potato.md",
+    "Recipes/Best Tomato Tart with Puff Pastry.md",
+    "Recipes/Homemade Chip Shop Curry Sauce.md",
+    "Recipes/Vegetarian Butternut Squash and Black Bean Enchiladas.md",
+    "Recipes/Toasted Orzo Pasta Recipe with Parmesan and Sun-dried Tomatoes.md",
+    "Recipes/Ultimate Cheesy Pizzette.md",
+    "Recipes/5-Minute Caprese Salad Bites.md",
+    "90 Organize/Classes/Recipe.md",
+    "90 Organize/Lookups/Lookup - Diet Types.md",
+    "90 Organize/Classes/fileclass.log",
     "Recipes/Snickerdoodle Mug Cake.md",
     "Recipes/Simple Guacamole.md",
     "Recipes/Easy Green Bean Salad.md",
     "Recipes/Minestrone Soup.md",
     "Recipes/Vegetarian Sausage Rolls.md",
-    "Recipes/Vegetarian Shepherd’s Pie.md",
-    "Recipes/Vegetarian Butternut Squash and Black Bean Enchiladas.md",
-    "Recipes/Roast Vegetarian Loaf.md",
-    "Recipes/Loaded Vegetarian Chili.md",
-    "Recipes/Vegan Sun Dried Tomato and Basil Butter.md",
-    "Recipes/Vegan Spanakopita.md",
-    "Recipes/Vegan Sausage.md",
-    "Recipes/Vegan Red Pepper Pasta with Charred Corn & Basil.md",
-    "Recipes/Vegan Parmesan Cheese.md",
-    "Recipes/Vegan Mushroom Gravy.md",
-    "Recipes/Vegan English Muffins.md",
-    "Recipes/Vegan Crab Cakes.md",
-    "Recipes/Vegan Chickpea and Black Bean Burger.md",
-    "Recipes/Easy Vegan Cream Cheese.md",
-    "Recipes/Vegan Burger.md",
-    "90 Organize/Templates/Template - Recipe.md",
-    "90 Organize/Classes/Recipe.md",
-    "Lookup - Diet Types.md",
-    "Recipes/2-Hour Crusty No Knead Rolls.md",
-    "Recipes/2-Minute Chocolate Frosting.md",
-    "Recipes/2 Ingredient No Yeast Artisan Bread.md",
     "zAttachments/ricotta-scrambed-eggs.avif",
     "zAttachments/Unconfirmed 134797.crdownload",
     "zAttachments/Shakshuka-feta.avif",
@@ -240,7 +263,6 @@
     "90 Organize/Bases/Recipe Index.base",
     "90 Organize/Templates",
     "90 Organize/Lookups",
-    "90 Organize/Content Maps",
     "zAttachments/How-To-Make-Butter-Milk.webp"
   ]
 }

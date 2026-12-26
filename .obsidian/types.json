@@ -12,6 +12,7 @@
     "example": "multitext",
     "vegetarian": "checkbox",
     "diet": "multitext",
-    "vegan": "checkbox"
+    "vegan": "checkbox",
+    "course": "multitext"
   }
 }

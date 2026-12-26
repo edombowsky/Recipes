@@ -2,8 +2,8 @@
 class: Recipe
 type:
   - recipe
-rating: 4
-favourite:
+rating: 5
+favourite: true
 tried: true
 vegan:
 vegetarian:
@@ -26,6 +26,12 @@ created: 2025.01.08 10:49:16.000-08:00
 updated: 2026.08.01 19:48:24.375-07:00
 banner: "[[chocolate-sauce.jpg]]"
 diet: []
+cook_hIstory:
+  - id: mxihixq0-lbke
+    date: 2026-12-10
+    note: Excellent
+last_made: 2026-12-10
+cooked_count: 1
 ---
 
 ## Ingredients
@@ -49,3 +55,7 @@ diet: []
 ## Nutrition
 
 **Calories**: 127kcal · **Carbohydrates**: 32g · **Protein**: 1g · Sodium: 43 mg · **Potassium**: 93 mg · **Fibre**: 2g · **Sugar**: 28g · **Calcium**: 8 mg · **Iron**: 0.8 mg
+
+## Cook History
+<!-- This section managed by the Recipe Box plugin. Manual edits will be overwritten. -->
+- **2026-12-10:** Excellent <!--rb-id:mxihixq0-lbke-->
