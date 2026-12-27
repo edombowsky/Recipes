@@ -30,7 +30,7 @@
             }
           },
           {
-            "id": "9b3e47f38639b251",
+            "id": "342f2c5143782d7f",
             "type": "leaf",
             "state": {
               "type": "recipe-box-gallery-view",
@@ -44,13 +44,42 @@
                   "minRating": 0,
                   "neverCooked": false,
                   "excludeAllergens": false,
-                  "search": "chocolate",
+                  "search": "",
                   "fieldFilters": []
                 },
                 "filterPanelOpen": false
               },
               "icon": "layout-grid",
               "title": "Recipe gallery"
+            }
+          },
+          {
+            "id": "0ce87abcc64773b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Recipes/Raspberry Ricotta Cake.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Raspberry Ricotta Cake"
+            }
+          },
+          {
+            "id": "9b3e47f38639b251",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-recipe-view",
+              "state": {
+                "file": "Recipes/10-Minute Chocolate Mug Cake.md"
+              },
+              "icon": "lucide-file",
+              "title": "10-Minute Chocolate Mug Cake"
             }
           }
         ],
@@ -216,10 +245,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9b3e47f38639b251",
+  "active": "342f2c5143782d7f",
   "lastOpenFiles": [
-    "Recipes/Chocolate Sauce.md",
     "Recipes/10-Minute Chocolate Mug Cake.md",
+    "Recipes/Raspberry Ricotta Cake.md",
+    "zAttachments/raspberry-ricotta-cake.jpg",
+    "Recipes/Chocolate Sauce.md",
     "Recipes/How to Roast Every Vegetable (At Least the Ones You'd Want to Roast).md",
     "Recipes/Sun-Dried Tomato Hummus.md",
     "Recipes/Jasmine Rice.md",
@@ -243,8 +274,6 @@
     "Recipes/Snickerdoodle Mug Cake.md",
     "Recipes/Simple Guacamole.md",
     "Recipes/Easy Green Bean Salad.md",
-    "Recipes/Minestrone Soup.md",
-    "Recipes/Vegetarian Sausage Rolls.md",
     "zAttachments/ricotta-scrambed-eggs.avif",
     "zAttachments/Unconfirmed 134797.crdownload",
     "zAttachments/Shakshuka-feta.avif",
@@ -262,7 +291,6 @@
     "zAttachments/Chicken & Dumpling Soup.jpeg",
     "90 Organize/Bases/Recipe Index.base",
     "90 Organize/Templates",
-    "90 Organize/Lookups",
-    "zAttachments/How-To-Make-Butter-Milk.webp"
+    "90 Organize/Lookups"
   ]
 }

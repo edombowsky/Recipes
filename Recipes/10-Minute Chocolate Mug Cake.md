@@ -26,7 +26,7 @@ cook_history:
   - id: mw4b3b6c-ngu5
     date: 2026-11-05
     note: ""
-last_made: 2026-11-05
+last_made: 2026-12-25
 cooked_count: 1
 recipe-share:
   slug: 10-minute-chocolate-mug-cake
@@ -36,6 +36,10 @@ recipe-share:
 diet: []
 vegetarian:
 vegan:
+cook_hIstory:
+  - id: my52xra2-v8tt
+    date: 2026-12-25
+    note: Nice taste but took much longer than stated to cook.
 ---
 
 ## Ingredients
@@ -66,6 +70,5 @@ vegan:
 ![[10-Minute Chocolate Mug Cake Nutrition.png]]
 
 ## Cook History
-
 <!-- This section managed by the Recipe Box plugin. Manual edits will be overwritten. -->
-- **2026-11-05:** <!--rb-id:mw4b3b6c-ngu5-->
+- **2026-12-25:** Nice taste but took much longer than stated to cook. <!--rb-id:my52xra2-v8tt-->
