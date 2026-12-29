@@ -3,8 +3,8 @@ cssclasses:
   - cards
   - cards-1-1
   - cards-cover
-created: 2025.04.16 22:38:54.000 -0700
-updated: 2025.07.11 17:28:31.349 -0700
+created: 2025.04.16 22:38:54.000-07:00
+updated: 2025.07.11 17:28:31.349-07:00
 obsidianUIMode: preview
 dvLimit: 10
 tags:
