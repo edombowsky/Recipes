@@ -54,20 +54,15 @@
             }
           },
           {
-            "id": "0ce87abcc64773b8",
+            "id": "438710c18a0ea90c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "recipe-box-recipe-view",
               "state": {
-                "file": "Recipes/Raspberry Ricotta Cake.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Recipes/Turkey Gravy.md"
               },
               "icon": "lucide-file",
-              "title": "Raspberry Ricotta Cake"
+              "title": "Turkey Gravy"
             }
           },
           {
@@ -83,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -167,7 +162,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "Recipes/10-Minute Chocolate Mug Cake.md"
+              },
               "icon": "lucide-info",
               "title": "File properties"
             }
@@ -211,7 +208,8 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -245,10 +243,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "342f2c5143782d7f",
+  "active": "71d312ff613054e5",
   "lastOpenFiles": [
+    "Recipes/Turkey Gravy.md",
     "Recipes/10-Minute Chocolate Mug Cake.md",
     "Recipes/Raspberry Ricotta Cake.md",
+    "zAttachments/classic-roast-turkey-with-gravy.webp",
+    "zAttachments/classic-roast-turkey-with gravy.webp",
     "zAttachments/raspberry-ricotta-cake.jpg",
     "Recipes/Chocolate Sauce.md",
     "Recipes/How to Roast Every Vegetable (At Least the Ones You'd Want to Roast).md",
@@ -273,7 +274,6 @@
     "90 Organize/Classes/fileclass.log",
     "Recipes/Snickerdoodle Mug Cake.md",
     "Recipes/Simple Guacamole.md",
-    "Recipes/Easy Green Bean Salad.md",
     "zAttachments/ricotta-scrambed-eggs.avif",
     "zAttachments/Unconfirmed 134797.crdownload",
     "zAttachments/Shakshuka-feta.avif",
@@ -287,8 +287,6 @@
     "zAttachments/Unconfirmed 129353.crdownload",
     "zAttachments/chip-shop-curry-sauce.webp",
     "zAttachments/Unconfirmed 740556.crdownload",
-    "zAttachments/Classic-Beef-Stew.webp",
-    "zAttachments/Chicken & Dumpling Soup.jpeg",
     "90 Organize/Bases/Recipe Index.base",
     "90 Organize/Templates",
     "90 Organize/Lookups"
