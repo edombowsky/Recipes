@@ -812,30 +812,9 @@
     "remove-multiple-blank-lines-on-paste": {
       "enabled": true
     },
-    "add-blank-line-after-yaml": {
-      "enabled": false
-    },
     "default-language-for-code-fences": {
       "enabled": true,
       "default-language": "plaintext"
-    },
-    "dedupe-yaml-array-values": {
-      "enabled": true,
-      "dedupe-alias-key": true,
-      "dedupe-tag-key": true,
-      "dedupe-array-keys": true,
-      "ignore-keys": []
-    },
-    "sort-yaml-array-values": {
-      "enabled": false,
-      "sort-alias-key": true,
-      "sort-tag-key": true,
-      "sort-array-keys": true,
-      "ignore-keys": [],
-      "sort-order": "Ascending Alphabetical"
-    },
-    "empty-line-around-horizontal-rules": {
-      "enabled": true
     },
     "move-inline-fields-to-yaml": {
       "enabled": false,
@@ -856,6 +835,7 @@
   "suppressLintAllFilesConfirmationModal": false,
   "suppressLintAllFilesInFolderConfirmationModal": false,
   "lintOnFileChange": true,
+  "ignoreFilesOutsideVault": false,
   "displayLintOnFileChangeNotice": true,
   "settingsConvertedToConfigKeyValues": true,
   "textAreaSettingsConvertedToListItemSettings": true,

@@ -33,30 +33,6 @@
             "id": "342f2c5143782d7f",
             "type": "leaf",
             "state": {
-              "type": "recipe-box-gallery-view",
-              "state": {
-                "galleryState": {
-                  "sortField": "title",
-                  "sortDirection": "asc",
-                  "folder": null,
-                  "favoriteOnly": false,
-                  "tag": null,
-                  "minRating": 0,
-                  "neverCooked": false,
-                  "excludeAllergens": false,
-                  "search": "",
-                  "fieldFilters": []
-                },
-                "filterPanelOpen": false
-              },
-              "icon": "layout-grid",
-              "title": "Recipe gallery"
-            }
-          },
-          {
-            "id": "438710c18a0ea90c",
-            "type": "leaf",
-            "state": {
               "type": "recipe-box-recipe-view",
               "state": {
                 "file": "Recipes/Turkey Gravy.md"
@@ -64,21 +40,9 @@
               "icon": "lucide-file",
               "title": "Turkey Gravy"
             }
-          },
-          {
-            "id": "9b3e47f38639b251",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/10-Minute Chocolate Mug Cake.md"
-              },
-              "icon": "lucide-file",
-              "title": "10-Minute Chocolate Mug Cake"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -163,7 +127,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Recipes/10-Minute Chocolate Mug Cake.md"
+                "file": "Recipes/Turkey Gravy.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -243,10 +207,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "71d312ff613054e5",
+  "active": "342f2c5143782d7f",
   "lastOpenFiles": [
+    "Recipes/test.md",
+    "90 Organize/Templates/Template - Recipe.md",
     "Recipes/Turkey Gravy.md",
     "Recipes/10-Minute Chocolate Mug Cake.md",
+    "Untitled.md",
     "Recipes/Raspberry Ricotta Cake.md",
     "zAttachments/classic-roast-turkey-with-gravy.webp",
     "zAttachments/classic-roast-turkey-with gravy.webp",
@@ -272,8 +239,6 @@
     "90 Organize/Classes/Recipe.md",
     "90 Organize/Lookups/Lookup - Diet Types.md",
     "90 Organize/Classes/fileclass.log",
-    "Recipes/Snickerdoodle Mug Cake.md",
-    "Recipes/Simple Guacamole.md",
     "zAttachments/ricotta-scrambed-eggs.avif",
     "zAttachments/Unconfirmed 134797.crdownload",
     "zAttachments/Shakshuka-feta.avif",
