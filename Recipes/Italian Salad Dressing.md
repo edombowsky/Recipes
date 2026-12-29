@@ -18,8 +18,8 @@ source: https://kellyscleankitchen.com/2022/08/09/italian-salad-dressing/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 07:07:28.237 -0700
-updated: 2025.03.17 15:03:50.460 -0700
+created: 2024.09.23 07:07:28.237-07:00
+updated: 2025.03.17 15:03:50.460-07:00
 banner: "[[italian-salad-dressing.jpg]]"
 diet: []
 vegetarian:

@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.20 07:47:14.758 -0700
-updated: 2024.07.20 09:07:21.153 -0700
+created: 2024.07.20 07:47:14.758-07:00
+updated: 2024.07.20 09:07:21.153-07:00
 banner: "[[grilled-chicken-thighs.jpg]]"
 diet: []
 vegetarian:

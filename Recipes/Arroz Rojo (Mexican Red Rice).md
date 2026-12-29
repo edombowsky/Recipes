@@ -11,8 +11,8 @@ total_time: 1 hr
 prep_time:
 cooking_time: 30 mins
 source: https://www.washingtonpost.com/recipes/arroz-rojo-mexican-red-rice/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2024.09.28 11:43:09.345 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2024.09.28 11:43:09.345-07:00
 obsidianUIMode: preview
 class: Recipe
 course:

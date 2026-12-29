@@ -21,8 +21,8 @@ source: https://skipperotto.com/whole-scallops/?__s=dps1yf82onr75un3wqeb
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.09.13 16:51:27.964 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.09.13 16:51:27.964-07:00
 banner: "[[grilled-pink-and-spiny-scallops.jpg]]"
 diet: []
 ---

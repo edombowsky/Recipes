@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 20:36:12.000 -0700
-updated: 2025.04.24 20:44:27.539 -0700
+created: 2025.04.24 20:36:12.000-07:00
+updated: 2025.04.24 20:44:27.539-07:00
 banner: "[[best-italian-dressing.jpg]]"
 diet: []
 ---

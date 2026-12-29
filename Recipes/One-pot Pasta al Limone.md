@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.05.29 23:15:53.436 -0700
-updated: 2024.05.29 23:47:29.213 -0700
+created: 2024.05.29 23:15:53.436-07:00
+updated: 2024.05.29 23:47:29.213-07:00
 banner: "[[One-pot-pasta-al-limone.avif]]"
 diet: []
 vegetarian:

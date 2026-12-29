@@ -20,8 +20,8 @@ source: https://food-guide.canada.ca/en/recipes/spiced-butternut-squash-soup/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 07:31:58.000 -0700
-updated: 2025.03.17 15:50:04.836 -0700
+created: 2024.09.27 07:31:58.000-07:00
+updated: 2025.03.17 15:50:04.836-07:00
 banner: "[[spiced-up-butternut_squash_soup.jpg]]"
 diet: []
 vegetarian:

@@ -16,8 +16,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.08.28 11:15:47.965 -0700
-updated: 2024.09.28 17:41:50.820 -0700
+created: 2024.08.28 11:15:47.965-07:00
+updated: 2024.09.28 17:41:50.820-07:00
 banner: "[[high-protein-foods.jpg]]"
 diet: []
 vegetarian:

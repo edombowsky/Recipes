@@ -23,8 +23,8 @@ source: https://www.kitchensanctuary.com/seafood-laksa/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 15:23:56.000 -0700
-updated: 2025.03.29 15:39:02.381 -0700
+created: 2025.03.29 15:23:56.000-07:00
+updated: 2025.03.29 15:39:02.381-07:00
 banner: "[[seafood-laksa.webp]]"
 diet: []
 ---

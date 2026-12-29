@@ -20,8 +20,8 @@ source: https://www.simplyrecipes.com/crispy-roasted-potatoes-british-trick-8701
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.12 17:16:59.360 -0700
-updated: 2024.09.12 17:23:38.090 -0700
+created: 2024.09.12 17:16:59.360-07:00
+updated: 2024.09.12 17:23:38.090-07:00
 banner: "[[Roasted-Potatoes-Tip.webp]]"
 diet: []
 vegetarian:

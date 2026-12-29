@@ -20,8 +20,8 @@ source: https://food-guide.canada.ca/en/recipes/greek-style-couscous-egg-wrap/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 08:31:42.000 -0700
-updated: 2024.09.27 08:39:23.285 -0700
+created: 2024.09.27 08:31:42.000-07:00
+updated: 2024.09.27 08:39:23.285-07:00
 banner: "[[couscous-egg-wraps.jpg]]"
 diet: []
 vegetarian:

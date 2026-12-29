@@ -13,7 +13,7 @@ total_time: 1 hr 50 mins
 prep_time: 5 mins
 cooking_time: 1 hr 45 mins
 source: https://www.sipandfeast.com/beef-barley-soup/
-created: 2023.10.30 14:00:00.000 -0700
+created: 2023.10.30 14:00:00.000-07:00
 updated: 2025.01.30 19:09:36.442 -0800
 obsidianUIMode: preview
 class: Recipe

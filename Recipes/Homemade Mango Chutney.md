@@ -22,8 +22,8 @@ source: https://www.kitchensanctuary.com/mango-chutney-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 14:25:44.000 -0700
-updated: 2025.03.29 14:41:17.246 -0700
+created: 2025.03.29 14:25:44.000-07:00
+updated: 2025.03.29 14:41:17.246-07:00
 banner: "[[mango-chutney.webp]]"
 diet: []
 ---

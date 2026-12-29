@@ -13,7 +13,7 @@ prep_time: 20 mins
 cooking_time: 3-4 hrs
 source: https://www.thekitchn.com/beef-ragu-recipe-23586257
 created: 2023-10-15T21:29
-updated: 2024.05.28 19:47:21.495 -0700
+updated: 2024.05.28 19:47:21.495-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

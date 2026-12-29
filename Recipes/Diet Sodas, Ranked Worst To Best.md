@@ -17,8 +17,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.06 16:53:55.547 -0700
-updated: 2024.08.06 16:56:12.863 -0700
+created: 2024.08.06 16:53:55.547-07:00
+updated: 2024.08.06 16:56:12.863-07:00
 banner: "[[Diet-Sodas-Ranked-Worst-To-Best.webp]]"
 diet: []
 vegetarian:

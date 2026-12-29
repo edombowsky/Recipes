@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.06.27 12:46:38.090 -0700
-updated: 2024.06.27 12:52:34.050 -0700
+created: 2024.06.27 12:46:38.090-07:00
+updated: 2024.06.27 12:52:34.050-07:00
 banner: "[[mcdonalds-filet-o-fish.jpg]]"
 diet: []
 vegetarian:

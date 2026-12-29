@@ -18,8 +18,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.08 21:38:08.000 -0700
-updated: 2025.07.15 15:31:01.874 -0700
+created: 2025.05.08 21:38:08.000-07:00
+updated: 2025.07.15 15:31:01.874-07:00
 banner: "[[measuring_cups_and_spoons.jpg]]"
 diet: []
 ---

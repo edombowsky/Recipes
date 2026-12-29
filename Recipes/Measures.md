@@ -11,8 +11,8 @@ total_time:
 prep_time:
 cooking_time:
 source:
-created: 2023.10.17 12:00:00.000 -0700
-updated: 2024.07.26 17:19:59.176 -0700
+created: 2023.10.17 12:00:00.000-07:00
+updated: 2024.07.26 17:19:59.176-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

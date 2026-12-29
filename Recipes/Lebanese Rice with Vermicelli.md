@@ -22,7 +22,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.08 16:22:11.000 -0800
-updated: 2025.03.09 13:57:43.348 -0700
+updated: 2025.03.09 13:57:43.348-07:00
 banner: "[[lebanese-rice.jpg]]"
 diet: []
 ---

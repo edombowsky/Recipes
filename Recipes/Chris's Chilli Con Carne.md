@@ -22,8 +22,8 @@ source: https://www.kitchensanctuary.com/chilli-con-carne/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 14:42:54.000 -0700
-updated: 2025.03.29 14:58:02.351 -0700
+created: 2025.03.29 14:42:54.000-07:00
+updated: 2025.03.29 14:58:02.351-07:00
 banner: "[[chris's-chilli-con-carne.jpg]]"
 diet: []
 ---

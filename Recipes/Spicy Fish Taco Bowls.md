@@ -23,7 +23,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.02.14 22:09:48.000 -0800
-updated: 2025.03.15 16:44:40.847 -0700
+updated: 2025.03.15 16:44:40.847-07:00
 banner: "[[spicy-fish-taco-bowls.jpg]]"
 diet: []
 ---

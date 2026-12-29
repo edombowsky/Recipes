@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/lentil-bolognese/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.26 18:07:58.000 -0700
-updated: 2024.09.27 07:49:36.918 -0700
+created: 2024.09.26 18:07:58.000-07:00
+updated: 2024.09.27 07:49:36.918-07:00
 banner: "[[Lentil-Bolognese.jpg]]"
 diet: []
 vegetarian:

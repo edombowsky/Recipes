@@ -24,7 +24,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.01.28 18:38:51.000 -0800
-updated: 2025.10.26 11:52:56.496 -0700
+updated: 2025.10.26 11:52:56.496-07:00
 banner: "[[gravy_recipe_tastes_like_kfc.webp]]"
 diet: []
 ---

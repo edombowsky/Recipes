@@ -23,8 +23,8 @@ source: https://www.themediterraneandish.com/chicken-burger/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.10 08:01:52.000 -0700
-updated: 2025.03.10 08:15:38.506 -0700
+created: 2025.03.10 08:01:52.000-07:00
+updated: 2025.03.10 08:15:38.506-07:00
 banner: "[[chicken-burger.jpg]]"
 banner_x: 50
 banner_y: 68

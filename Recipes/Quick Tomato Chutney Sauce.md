@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.04 12:45:38.291 -0700
-updated: 2025.03.17 15:54:51.939 -0700
+created: 2024.08.04 12:45:38.291-07:00
+updated: 2025.03.17 15:54:51.939-07:00
 banner: "[[Homemade-tomato-chutney-burger-sauce.webp]]"
 diet: []
 vegetarian:

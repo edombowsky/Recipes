@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/shish-tawook/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 21:56:54.000 -0700
-updated: 2025.03.10 07:45:39.389 -0700
+created: 2025.03.09 21:56:54.000-07:00
+updated: 2025.03.10 07:45:39.389-07:00
 banner: "[[shish-tawook.jpg]]"
 diet: []
 ---

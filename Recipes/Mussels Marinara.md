@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/mussels-marinara/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.10 11:01:06.000 -0700
-updated: 2025.03.10 11:12:54.212 -0700
+created: 2025.03.10 11:01:06.000-07:00
+updated: 2025.03.10 11:12:54.212-07:00
 banner: "[[mussels-marinara.jpg]]"
 diet: []
 ---

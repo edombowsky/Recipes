@@ -19,8 +19,8 @@ source: https://www.recipetineats.com/pesto/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 18:35:25.000 -0700
-updated: 2025.03.17 15:28:53.832 -0700
+created: 2024.10.26 18:35:25.000-07:00
+updated: 2025.03.17 15:28:53.832-07:00
 banner: "[[pesto.webp]]"
 diet: []
 vegetarian:

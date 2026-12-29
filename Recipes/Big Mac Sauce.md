@@ -15,8 +15,8 @@ cooking_time:
 source:
   - https://mattsfitchef.com/big-mac-sauce/
   - https://www.daringgourmet.com/big-mac-sauce/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.04.24 20:59:30.014 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.04.24 20:59:30.014-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

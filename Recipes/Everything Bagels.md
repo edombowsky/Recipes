@@ -21,8 +21,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.09 08:45:46.000 -0700
-updated: 2025.05.09 09:00:49.362 -0700
+created: 2025.05.09 08:45:46.000-07:00
+updated: 2025.05.09 09:00:49.362-07:00
 banner: "[[homemade-everything-bagels.jpg]]"
 diet: []
 ---

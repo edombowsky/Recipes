@@ -24,7 +24,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.08 15:57:32.000 -0800
-updated: 2025.03.15 16:45:47.597 -0700
+updated: 2025.03.15 16:45:47.597-07:00
 banner: "[[chicken-doner-kebab.jpg]]"
 diet: []
 ---

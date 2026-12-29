@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 17:49:15.000 -0700
-updated: 2025.04.24 18:00:14.820 -0700
+created: 2025.04.24 17:49:15.000-07:00
+updated: 2025.04.24 18:00:14.820-07:00
 banner: "[[onion-gravy.jpg]]"
 diet: []
 ---

@@ -18,8 +18,8 @@ source: https://kellyscleankitchen.com/2024/06/16/italian-vinaigrette-2/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 06:42:21.831 -0700
-updated: 2025.03.17 15:04:08.851 -0700
+created: 2024.09.23 06:42:21.831-07:00
+updated: 2025.03.17 15:04:08.851-07:00
 banner: "[[Italian-Vinaigrette.webp]]"
 diet: []
 vegetarian:

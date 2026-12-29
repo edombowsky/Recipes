@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/harissa-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 19:56:15.000 -0700
-updated: 2025.03.17 15:20:46.866 -0700
+created: 2025.03.09 19:56:15.000-07:00
+updated: 2025.03.17 15:20:46.866-07:00
 banner: "[[homemade-harissa-paste.jpg]]"
 diet: []
 ---

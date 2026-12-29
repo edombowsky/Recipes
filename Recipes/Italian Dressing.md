@@ -19,8 +19,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.18 22:02:16.023 -0700
-updated: 2025.03.17 15:24:12.797 -0700
+created: 2024.08.18 22:02:16.023-07:00
+updated: 2025.03.17 15:24:12.797-07:00
 banner: "[[italian-dressing.jpg]]"
 diet: []
 vegetarian:

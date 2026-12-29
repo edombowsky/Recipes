@@ -20,8 +20,8 @@ source: https://lidiasitaly.com/recipes/eggs-poached-tomato-sauce/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.08.25 18:30:13.289 -0700
-updated: 2024.08.25 18:37:23.160 -0700
+created: 2024.08.25 18:30:13.289-07:00
+updated: 2024.08.25 18:37:23.160-07:00
 banner: "[[eggs-poached-in-tomato-sauce.png]]"
 diet: []
 vegetarian:

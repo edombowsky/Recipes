@@ -23,8 +23,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 20:04:49.000 -0700
-updated: 2025.04.24 20:16:35.661 -0700
+created: 2025.04.24 20:04:49.000-07:00
+updated: 2025.04.24 20:16:35.661-07:00
 banner: "[[shanghai-noodles.jpg]]"
 diet: []
 ---

@@ -18,8 +18,8 @@ source: https://www.thekitchn.com/christines-house-dressing-recipe-23078966
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.09 18:32:38.000 -0700
-updated: 2025.03.17 14:59:45.616 -0700
+created: 2024.10.09 18:32:38.000-07:00
+updated: 2025.03.17 14:59:45.616-07:00
 banner: "[[Christines-House-Dressing.webp]]"
 diet: []
 vegetarian:

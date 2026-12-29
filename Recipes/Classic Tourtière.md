@@ -14,7 +14,7 @@ total_time: 2 hrs 35 mins
 prep_time: 20 mins
 cooking_time: 1 hr 15 mins
 source: https://www.seasonsandsuppers.ca/classic-tourtiere/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.01.15 09:41:49.042 -0800
 obsidianUIMode: preview
 banner-y: 0.551

@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/italian-potato-salad/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 13:08:07.000 -0700
-updated: 2025.03.09 17:00:06.450 -0700
+created: 2025.03.09 13:08:07.000-07:00
+updated: 2025.03.09 17:00:06.450-07:00
 banner: "[[italian-potato-salad.jpg]]"
 diet: []
 ---

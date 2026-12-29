@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 16:46:57.000 -0700
-updated: 2025.04.24 17:44:54.278 -0700
+created: 2025.04.24 16:46:57.000-07:00
+updated: 2025.04.24 17:44:54.278-07:00
 banner: "[[sweet-chilli-sauce.jpg]]"
 diet: []
 ---

@@ -22,8 +22,8 @@ source: https://www.foodnetwork.com/recipes/food-network-kitchen/classic-roast-t
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000-0700
-updated: 2025.07.11 17:50:56.798-0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.07.11 17:50:56.798-07:00
 banner: "[[classic-roast-turkey-with-gravy.webp]]"
 cook_hIstory:
   - id: my93bnl6-ql0k

@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.04 10:12:06.010 -0700
-updated: 2024.07.04 10:36:07.880 -0700
+created: 2024.07.04 10:12:06.010-07:00
+updated: 2024.07.04 10:36:07.880-07:00
 banner: "[[Mediterranean-chicken.webp]]"
 diet: []
 vegetarian:

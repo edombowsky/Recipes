@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/quinoa-veggie-casserole/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 08:09:36.000 -0700
-updated: 2024.09.27 08:14:02.658 -0700
+created: 2024.09.27 08:09:36.000-07:00
+updated: 2024.09.27 08:14:02.658-07:00
 banner: "[[quinoa-and-vegetable-casserole.jpg]]"
 diet: []
 vegetarian:

@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.20 09:07:24.506 -0700
-updated: 2024.07.20 09:17:13.849 -0700
+created: 2024.07.20 09:07:24.506-07:00
+updated: 2024.07.20 09:17:13.849-07:00
 banner: "[[Stuffed-Cabbages-Rolls.jpg]]"
 diet: []
 vegetarian:

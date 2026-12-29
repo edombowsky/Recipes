@@ -19,8 +19,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.08 21:13:44.000 -0700
-updated: 2025.06.09 15:05:11.370 -0700
+created: 2025.05.08 21:13:44.000-07:00
+updated: 2025.06.09 15:05:11.370-07:00
 banner: "[[banana-bread.jpg]]"
 diet: []
 ---

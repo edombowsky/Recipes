@@ -19,8 +19,8 @@ source: https://kellyscleankitchen.com/2022/06/22/how-to-pan-sear-salmon/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 17:44:26.245 -0700
-updated: 2024.09.22 17:50:41.851 -0700
+created: 2024.09.22 17:44:26.245-07:00
+updated: 2024.09.22 17:50:41.851-07:00
 banner: "[[pan-seared-salmon.webp]]"
 diet: []
 vegetarian:

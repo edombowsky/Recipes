@@ -20,8 +20,8 @@ source: https://www.youtube.com/watch?v=RhS_o6eH9CA&t=3s
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.16 17:48:59.269 -0700
-updated: 2024.09.16 18:09:22.834 -0700
+created: 2024.09.16 17:48:59.269-07:00
+updated: 2024.09.16 18:09:22.834-07:00
 banner: "[[Lentil-Vegetable-Patties.png]]"
 diet: []
 vegetarian:

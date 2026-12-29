@@ -20,8 +20,8 @@ source: https://sabrinacurrie.com/rosemary-no-knead-no-mess-bread-pnw/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.08.11 17:08:52.472 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.08.11 17:08:52.472-07:00
 banner: "[[Fast and Easy Rosemary No Knead Bread.jpg]]"
 diet: []
 ---

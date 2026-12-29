@@ -23,8 +23,8 @@ source: https://www.facebook.com/photo.php?fbid=122144244800301845&set=a.1221240
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.14 22:52:07.000 -0700
-updated: 2024.10.14 22:58:22.876 -0700
+created: 2024.10.14 22:52:07.000-07:00
+updated: 2024.10.14 22:58:22.876-07:00
 banner: "[[eggroll-in-a-bowl.png]]"
 diet: []
 vegetarian:

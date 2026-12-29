@@ -22,8 +22,8 @@ source: https://www.kitchensanctuary.com/easy-keema-curry-minced-beef-curry/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 14:58:26.000 -0700
-updated: 2025.03.29 15:24:11.483 -0700
+created: 2025.03.29 14:58:26.000-07:00
+updated: 2025.03.29 15:24:11.483-07:00
 banner: "[[easy-keema-curry.jpg]]"
 diet: []
 ---

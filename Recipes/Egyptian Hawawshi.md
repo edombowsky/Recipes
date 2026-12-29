@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/hawawshi-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 21:45:23.000 -0700
-updated: 2025.03.09 21:56:17.077 -0700
+created: 2025.03.09 21:45:23.000-07:00
+updated: 2025.03.09 21:56:17.077-07:00
 banner: "[[egyptian-hawawshi.jpg]]"
 diet: []
 ---

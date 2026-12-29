@@ -24,8 +24,8 @@ source: https://www.themediterraneandish.com/skillet-vegan-spanakopita/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.10 08:27:55.000 -0700
-updated: 2025.03.10 08:38:25.345 -0700
+created: 2025.03.10 08:27:55.000-07:00
+updated: 2025.03.10 08:38:25.345-07:00
 banner: "[[vegan-spanakopita.jpg.jpg]]"
 diet:
   - vegan

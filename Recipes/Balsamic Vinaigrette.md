@@ -18,8 +18,8 @@ source: https://kellyscleankitchen.com/2024/01/08/balsamic-vinaigrette/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 06:59:14.857 -0700
-updated: 2025.03.17 14:59:15.848 -0700
+created: 2024.09.23 06:59:14.857-07:00
+updated: 2025.03.17 14:59:15.848-07:00
 banner: "[[Balsamic-Vinaigrette.webp]]"
 diet: []
 vegetarian:

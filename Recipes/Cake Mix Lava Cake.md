@@ -18,8 +18,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-updated: 2024.05.22 16:41:06.448 -0700
-created: 2024.05.22 16:32:24.326 -0700
+updated: 2024.05.22 16:41:06.448-07:00
+created: 2024.05.22 16:32:24.326-07:00
 meal_type:
   - Dessert
 banner: "[[cake-mix-lava-mug-cake.jpg]]"

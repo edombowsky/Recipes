@@ -19,8 +19,8 @@ source: https://kellyscleankitchen.com/2024/04/02/basmati-rice-pilaf/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 18:29:56.342 -0700
-updated: 2024.09.22 18:33:22.463 -0700
+created: 2024.09.22 18:29:56.342-07:00
+updated: 2024.09.22 18:33:22.463-07:00
 banner: "[[Basmati-Rice-Pilaf.webp]]"
 diet: []
 vegetarian:

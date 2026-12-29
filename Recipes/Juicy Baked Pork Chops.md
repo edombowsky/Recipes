@@ -23,8 +23,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.06.13 21:46:39.000 -0700
-updated: 2025.06.13 22:02:31.084 -0700
+created: 2025.06.13 21:46:39.000-07:00
+updated: 2025.06.13 22:02:31.084-07:00
 banner: "[[Baked-Pork-Chops.jpg]]"
 diet: []
 ---

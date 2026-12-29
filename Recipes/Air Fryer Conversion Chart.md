@@ -17,8 +17,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.20 07:35:27.677 -0700
-updated: 2024.09.28 18:51:16.618 -0700
+created: 2024.07.20 07:35:27.677-07:00
+updated: 2024.09.28 18:51:16.618-07:00
 banner: "[[air-fryer.webp]]"
 diet: []
 vegetarian:

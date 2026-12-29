@@ -21,8 +21,8 @@ source: https://www.themediterraneandish.com/lemon-sorbet/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 09:59:05.000 -0700
-updated: 2025.03.09 13:52:38.987 -0700
+created: 2025.03.09 09:59:05.000-07:00
+updated: 2025.03.09 13:52:38.987-07:00
 banner: "[[lemon-sorbet.jpg]]"
 diet: []
 ---

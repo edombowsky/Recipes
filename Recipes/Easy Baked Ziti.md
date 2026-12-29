@@ -20,8 +20,8 @@ source: https://www.thekitchn.com/how-to-make-an-all-star-baked-ziti-231963
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.08.22 20:18:41.682 -0700
-updated: 2024.08.22 20:29:10.100 -0700
+created: 2024.08.22 20:18:41.682-07:00
+updated: 2024.08.22 20:29:10.100-07:00
 banner: "[[baked-ziti.jpg]]"
 diet: []
 vegetarian:

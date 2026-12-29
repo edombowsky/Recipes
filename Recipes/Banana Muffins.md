@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.27 18:39:15.000 -0700
-updated: 2025.04.27 19:02:28.735 -0700
+created: 2025.04.27 18:39:15.000-07:00
+updated: 2025.04.27 19:02:28.735-07:00
 banner: "[[banana-muffins.jpg]]"
 diet: []
 ---

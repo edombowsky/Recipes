@@ -18,8 +18,8 @@ source: https://cookieandkate.com/creamy-tahini-dressing-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.10 10:22:14.000 -0700
-updated: 2025.03.17 15:00:16.762 -0700
+created: 2024.10.10 10:22:14.000-07:00
+updated: 2025.03.17 15:00:16.762-07:00
 banner: "[[tahini-dressing-drizzled-on-salad.webp]]"
 banner-y: 0.34
 diet: []

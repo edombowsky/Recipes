@@ -22,8 +22,8 @@ source: https://www.kitchensanctuary.com/cornish-pasties/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 17:04:20.000 -0700
-updated: 2025.03.29 17:16:45.556 -0700
+created: 2025.03.29 17:04:20.000-07:00
+updated: 2025.03.29 17:16:45.556-07:00
 banner: "[[cornish-pasties.webp]]"
 diet: []
 ---

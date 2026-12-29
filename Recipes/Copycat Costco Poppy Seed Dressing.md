@@ -18,8 +18,8 @@ source: https://www.thekitchn.com/copycat-costco-poppy-seed-dressing-recipe-2356
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.10 10:55:51.000 -0700
-updated: 2025.03.17 15:00:01.378 -0700
+created: 2024.10.10 10:55:51.000-07:00
+updated: 2025.03.17 15:00:01.378-07:00
 banner: "[[copycat-costco-poppyseed-dressing.jpg]]"
 diet: []
 vegetarian:

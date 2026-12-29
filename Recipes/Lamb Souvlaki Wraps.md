@@ -13,7 +13,7 @@ total_time: 20 mins
 prep_time: 5 mins
 cooking_time: 15 mins
 source: https://www.heartfoundation.org.au/Recipes/Lamb-souvlaki-wraps-2
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.03.08 22:36:43.656 -0800
 obsidianUIMode: preview
 class: Recipe

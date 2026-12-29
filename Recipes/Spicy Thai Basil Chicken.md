@@ -20,8 +20,8 @@ source: https://www.facebook.com/permalink.php?story_fbid=pfbid027dRPKbmic6eaeBh
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.07 12:14:57.000 -0700
-updated: 2024.10.07 14:35:34.654 -0700
+created: 2024.10.07 12:14:57.000-07:00
+updated: 2024.10.07 14:35:34.654-07:00
 banner: "[[spicy-thai-basil-chicken.jpg]]"
 diet: []
 vegetarian:

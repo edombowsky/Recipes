@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.17 10:28:45.172 -0700
-updated: 2024.07.17 22:14:27.965 -0700
+created: 2024.07.17 10:28:45.172-07:00
+updated: 2024.07.17 22:14:27.965-07:00
 banner: "[[Kenyan-Chicken-Platter.png]]"
 diet: []
 vegetarian:

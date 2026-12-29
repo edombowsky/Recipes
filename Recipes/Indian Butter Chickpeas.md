@@ -13,8 +13,8 @@ total_time: 40 mins
 prep_time: 10 mins
 cooking_time: 30 mins
 source: https://www.delish.com/cooking/a45877598/indian-butter-chickpeas-recipe/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2024.05.25 10:42:20.296 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2024.05.25 10:42:20.296-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

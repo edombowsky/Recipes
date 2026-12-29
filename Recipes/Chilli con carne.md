@@ -13,8 +13,8 @@ total_time: 1 hr
 prep_time: 15 mins
 cooking_time: 36-40 mins
 source: https://www.heartfoundation.org.au/recipes/chilli-con-carne
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.29 14:43:08.432 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.29 14:43:08.432-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

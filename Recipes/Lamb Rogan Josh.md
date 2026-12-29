@@ -21,8 +21,8 @@ source: https://www.kitchensanctuary.com/lamb-rogan-josh/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.03 15:03:01.000 -0700
-updated: 2025.04.03 15:16:59.382 -0700
+created: 2025.04.03 15:03:01.000-07:00
+updated: 2025.04.03 15:16:59.382-07:00
 banner: "[[lamb-rogan-josh.jpg]]"
 diet: []
 ---

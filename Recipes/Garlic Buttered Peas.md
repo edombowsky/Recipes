@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.04 13:21:37.936 -0700
-updated: 2024.08.04 13:33:56.889 -0700
+created: 2024.08.04 13:21:37.936-07:00
+updated: 2024.08.04 13:33:56.889-07:00
 banner: "[[garlic-buttered-peas.webp]]"
 diet: []
 vegetarian:

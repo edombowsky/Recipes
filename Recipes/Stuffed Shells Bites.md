@@ -21,8 +21,8 @@ source: https://www.facebook.com/reel/1249552492721717
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 12:18:43.673 -0700
-updated: 2024.09.23 12:30:23.421 -0700
+created: 2024.09.23 12:18:43.673-07:00
+updated: 2024.09.23 12:30:23.421-07:00
 banner: "[[stuffed-shell-bites.png]]"
 diet: []
 vegetarian:

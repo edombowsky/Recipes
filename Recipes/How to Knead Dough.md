@@ -19,8 +19,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.08 23:55:56.000 -0700
-updated: 2025.05.09 00:10:32.020 -0700
+created: 2025.05.08 23:55:56.000-07:00
+updated: 2025.05.09 00:10:32.020-07:00
 banner: "[[Artisan-Bread-Dough.jpg]]"
 diet: []
 ---

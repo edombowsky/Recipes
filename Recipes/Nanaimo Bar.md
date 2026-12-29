@@ -20,7 +20,7 @@ source: https://www.nanaimo.ca/about-nanaimo/nanaimo-bars
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
+created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.11.13 23:46:55.698 -0800
 banner: "[[nanaimo-bar-from-home.jpg]]"
 banner_x: 48

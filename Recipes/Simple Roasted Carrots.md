@@ -21,8 +21,8 @@ source: https://www.themediterraneandish.com/turmeric-roasted-carrots-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 10:13:52.000 -0700
-updated: 2025.03.09 13:57:13.173 -0700
+created: 2025.03.09 10:13:52.000-07:00
+updated: 2025.03.09 13:57:13.173-07:00
 banner: "[[roasted-carrots.jpg]]"
 diet: []
 ---

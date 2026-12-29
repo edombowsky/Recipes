@@ -19,8 +19,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.08 22:27:12.000 -0700
-updated: 2025.05.08 22:32:02.319 -0700
+created: 2025.05.08 22:27:12.000-07:00
+updated: 2025.05.08 22:32:02.319-07:00
 banner: "[[yeasts.jpg]]"
 diet: []
 ---

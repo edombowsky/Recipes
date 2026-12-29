@@ -20,8 +20,8 @@ source: https://www.facebook.com/share/p/SYRRg77guB2F5VKW/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.05 15:41:47.000 -0700
-updated: 2025.03.17 15:57:14.668 -0700
+created: 2024.10.05 15:41:47.000-07:00
+updated: 2025.03.17 15:57:14.668-07:00
 banner: "[[pickled-cherry-tomatoes-red-onions-and-cucumbers.jpg]]"
 diet: []
 vegetarian:

@@ -14,8 +14,8 @@ total_time: 1 hr 30 mins
 prep_time: "15"
 cooking_time: 1 hr 15 mins
 source: https://shop.hardybuoys.com/blog/seafood-lasagna/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2024.09.16 13:58:20.007 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2024.09.16 13:58:20.007-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

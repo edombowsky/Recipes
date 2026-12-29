@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/crispy-chickpeas/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.26 22:53:19.000 -0700
-updated: 2024.09.27 07:47:44.075 -0700
+created: 2024.09.26 22:53:19.000-07:00
+updated: 2024.09.27 07:47:44.075-07:00
 banner: "[[roasted-chickpeas.jpg]]"
 diet: []
 vegetarian:

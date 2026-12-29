@@ -14,7 +14,7 @@ prep_time: 10 mins
 cooking_time: 5 mins
 source: https://www.heartfoundation.org.au/recipes/blistered-tomato-and-cannellini-spirals
 created: 2023-09-19T21:58
-updated: 2024.06.04 13:18:15.853 -0700
+updated: 2024.06.04 13:18:15.853-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

@@ -19,8 +19,8 @@ source: https://kellyscleankitchen.com/2023/09/07/pan-gravy-updated/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.26 17:26:25.000 -0700
-updated: 2025.03.17 15:28:19.074 -0700
+created: 2024.09.26 17:26:25.000-07:00
+updated: 2025.03.17 15:28:19.074-07:00
 banner: "[[gravy.jpg]]"
 diet: []
 vegetarian:

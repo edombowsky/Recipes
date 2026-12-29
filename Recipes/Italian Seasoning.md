@@ -18,8 +18,8 @@ source: https://www.spendwithpennies.com/homemade-italian-seasoning-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.10 11:23:48.000 -0700
-updated: 2025.03.17 15:24:39.605 -0700
+created: 2024.10.10 11:23:48.000-07:00
+updated: 2025.03.17 15:24:39.605-07:00
 banner: "[[Italian-Seasoning.jpg]]"
 diet: []
 vegetarian:

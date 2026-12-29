@@ -13,8 +13,8 @@ total_time: 55 mins
 prep_time: 5 mins
 cooking_time: 45-50 mins
 source: https://www.eitanbernath.com/2022/01/27/making-every-condiment-from-scratch/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:54:12.018 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:54:12.018-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

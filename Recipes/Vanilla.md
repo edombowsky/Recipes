@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - clean-embeds
-created: 2025.05.07 21:54:08.000 -0700
-updated: 2025.09.17 19:35:54.242 -0700
+created: 2025.05.07 21:54:08.000-07:00
+updated: 2025.09.17 19:35:54.242-07:00
 banner: "[[vanilla-pods.jpg]]"
 diet: []
 ---

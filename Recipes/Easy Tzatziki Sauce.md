@@ -23,7 +23,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.08 17:27:58.000 -0800
-updated: 2025.03.17 15:00:59.864 -0700
+updated: 2025.03.17 15:00:59.864-07:00
 banner: "[[tzatziki-sauce.jpg]]"
 diet: []
 ---

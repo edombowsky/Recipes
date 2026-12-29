@@ -20,8 +20,8 @@ source: https://kellyscleankitchen.com/2023/11/08/how-to-cook-skinless-salmon-on
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 17:24:02.511 -0700
-updated: 2024.09.22 17:29:57.360 -0700
+created: 2024.09.22 17:24:02.511-07:00
+updated: 2024.09.22 17:29:57.360-07:00
 banner: "[[seared-salmon.webp]]"
 diet: []
 vegetarian:

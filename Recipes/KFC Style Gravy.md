@@ -18,8 +18,8 @@ source: https://www.facebook.com/photo/?fbid=435661116205286&set=a.2940290170351
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.14 22:43:22.000 -0700
-updated: 2025.03.17 15:25:19.461 -0700
+created: 2024.10.14 22:43:22.000-07:00
+updated: 2025.03.17 15:25:19.461-07:00
 banner: "[[kfc-style-gravy.png]]"
 diet: []
 vegetarian:

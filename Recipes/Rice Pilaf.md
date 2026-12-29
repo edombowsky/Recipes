@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.04 16:54:49.741 -0700
-updated: 2025.04.16 22:36:53.387 -0700
+created: 2024.08.04 16:54:49.741-07:00
+updated: 2025.04.16 22:36:53.387-07:00
 banner: "[[Easy-Homemade-Rice-Pilaf.jpg]]"
 diet: []
 vegetarian:

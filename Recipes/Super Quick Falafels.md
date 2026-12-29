@@ -13,7 +13,7 @@ total_time:
 prep_time:
 cooking_time: 15 mins
 source: https://www.jamieoliver.com/recipes/vegetable-recipes/quick-falafel/
-created: 2023.10.24 16:00:00.000 -0700
+created: 2023.10.24 16:00:00.000-07:00
 updated: 2025.03.08 22:34:46.597 -0800
 obsidianUIMode: preview
 class: Recipe

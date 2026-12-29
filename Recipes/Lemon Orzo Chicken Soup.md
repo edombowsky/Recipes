@@ -13,7 +13,7 @@ total_time: 65 mins
 prep_time: 10-15 mins
 cooking_time: 40-50 mins
 source: https://www.thekitchn.com/lemon-chicken-orzo-soup-recipe-23620607
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.01.15 09:44:57.440 -0800
 banner-y: 0.511
 obsidianUIMode: preview

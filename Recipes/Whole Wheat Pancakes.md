@@ -19,7 +19,7 @@ source: https://cookieandkate.com/whole-wheat-pancakes-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.02 19:14:23.000 -0700
+created: 2024.10.02 19:14:23.000-07:00
 updated: 2024.11.29 15:10:50.062 -0800
 banner: "[[whole-wheat-pancakes.jpg]]"
 diet: []

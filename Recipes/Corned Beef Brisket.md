@@ -19,8 +19,8 @@ source: https://www.delish.com/cooking/recipe-ideas/a26413859/corned-beef-briske
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.14 17:05:02.227 -0700
-updated: 2024.09.14 17:23:26.688 -0700
+created: 2024.09.14 17:05:02.227-07:00
+updated: 2024.09.14 17:23:26.688-07:00
 banner: "[[corned-beef-brisket.avif]]"
 diet: []
 vegetarian:

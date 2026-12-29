@@ -19,8 +19,8 @@ source: https://www.youtube.com/watch?v=UsNNuJ6krVo
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 12:03:03.566 -0700
-updated: 2024.09.23 12:15:59.614 -0700
+created: 2024.09.23 12:03:03.566-07:00
+updated: 2024.09.23 12:15:59.614-07:00
 banner: "[[one-pot-bean-and-quinoa.png]]"
 diet: []
 vegetarian:

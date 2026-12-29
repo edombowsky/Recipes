@@ -14,7 +14,7 @@ prep_time: 5 mins
 cooking_time: 4 hrs
 source: https://www.youtube.com/watch?v=1R7DxCwbY_8
 created: Tuesday, September 19th 2023, 9:00:00 pm
-updated: 2025.03.17 15:52:32.990 -0700
+updated: 2025.03.17 15:52:32.990-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

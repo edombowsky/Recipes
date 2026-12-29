@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/greek-potato-salad/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 12:44:46.000 -0700
-updated: 2025.03.09 13:53:54.844 -0700
+created: 2025.03.09 12:44:46.000-07:00
+updated: 2025.03.09 13:53:54.844-07:00
 banner: "[[greek-potato-salad.jpg]]"
 diet: []
 ---

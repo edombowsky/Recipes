@@ -18,8 +18,8 @@ source: https://www.inspiredtaste.net/49230/cashew-butter/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.09 21:22:33.975 -0700
-updated: 2025.03.17 15:22:46.876 -0700
+created: 2024.09.09 21:22:33.975-07:00
+updated: 2025.03.17 15:22:46.876-07:00
 banner: "[[Homemade-Cashew-Butter.jpg]]"
 diet: []
 vegetarian:

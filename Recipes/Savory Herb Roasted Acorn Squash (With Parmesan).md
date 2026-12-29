@@ -19,8 +19,8 @@ source: https://therealfooddietitians.com/herb-roasted-parmesan-acorn-squash/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 21:19:06.000 -0700
-updated: 2024.10.26 21:28:33.663 -0700
+created: 2024.10.26 21:19:06.000-07:00
+updated: 2024.10.26 21:28:33.663-07:00
 banner: "[[parmesan-crusted-acorn-squash.jpg]]"
 diet: []
 vegetarian:

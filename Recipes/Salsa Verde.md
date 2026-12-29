@@ -19,8 +19,8 @@ source: https://www.recipetineats.com/salsa-verde/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 18:29:07.000 -0700
-updated: 2025.03.17 15:06:15.833 -0700
+created: 2024.10.26 18:29:07.000-07:00
+updated: 2025.03.17 15:06:15.833-07:00
 banner: "[[salsa-verde.webp]]"
 diet: []
 vegetarian:

@@ -13,8 +13,8 @@ total_time: 18 mins
 prep_time: 3 mins
 cooking_time: 15 mins
 source: https://www.recipetineats.com/baked-brie-with-maple-syrup-thyme/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.09 13:53:09.387 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.09 13:53:09.387-07:00
 banner-y: 0.405
 obsidianUIMode: preview
 class: Recipe

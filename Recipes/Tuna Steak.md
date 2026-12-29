@@ -19,8 +19,8 @@ source: https://www.recipetineats.com/tuna-steak/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 18:04:53.000 -0700
-updated: 2025.07.11 22:33:10.730 -0700
+created: 2024.10.26 18:04:53.000-07:00
+updated: 2025.07.11 22:33:10.730-07:00
 banner: "[[Tuna-Steak.webp]]"
 diet: []
 vegetarian:

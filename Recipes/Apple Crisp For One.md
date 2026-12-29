@@ -20,8 +20,8 @@ source: https://onedishkitchen.com/apple-crisp/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.09.26 21:08:44.305 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.09.26 21:08:44.305-07:00
 banner: "[[apple-crisp-one.jpg]]"
 diet: []
 ---

@@ -14,7 +14,7 @@ prep_time: 5 mins
 cooking_time:
 source: https://www.acouplecooks.com/black-bean-and-corn-salad/
 created: 2023-09-19T21:58
-updated: 2024.06.08 14:58:43.126 -0700
+updated: 2024.06.08 14:58:43.126-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

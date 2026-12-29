@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/linguine-alle-vongole-linguine-with
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 18:28:53.000 -0700
-updated: 2025.03.09 18:38:49.090 -0700
+created: 2025.03.09 18:28:53.000-07:00
+updated: 2025.03.09 18:38:49.090-07:00
 banner: "[[linguine-with-clams.jpg]]"
 diet: []
 ---

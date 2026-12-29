@@ -14,7 +14,7 @@ total_time: 15 mins
 prep_time: 5 mins
 cooking_time: 10 mins
 source: https://www.seasonsandsuppers.ca/thai-green-curry-shrimp-with-asparagus/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.02.15 23:06:01.034 -0800
 obsidianUIMode: preview
 cssclasses:

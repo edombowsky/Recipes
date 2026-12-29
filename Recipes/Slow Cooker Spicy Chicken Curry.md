@@ -22,8 +22,8 @@ source: https://www.kitchensanctuary.com/slow-cooked-spicy-chicken-curry/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 16:37:01.000 -0700
-updated: 2025.03.29 16:49:11.762 -0700
+created: 2025.03.29 16:37:01.000-07:00
+updated: 2025.03.29 16:49:11.762-07:00
 banner: "[[slow-cooked-spicy-chicken-curry.webp]]"
 diet: []
 ---

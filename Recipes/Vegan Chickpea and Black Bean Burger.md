@@ -14,7 +14,7 @@ total_time: 15 mins
 prep_time: 5 mins
 cooking_time: 10 mins
 source: https://m.facebook.com/story.php?story_fbid=pfbid0wcwaRV4WM5YzfTNgaSxN7gwwHymPNfwWBSxPXMSNjbtovfwxnkgviUqeLgffJqbpl&id=100088305461716
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.01.15 09:49:47.597 -0800
 banner-y: 0.5
 obsidianUIMode: preview

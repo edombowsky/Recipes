@@ -22,8 +22,8 @@ source: https://www.youtube.com/watch?v=jxCti9Xltrc
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.15 15:09:38.000 -0700
-updated: 2024.10.15 15:25:33.829 -0700
+created: 2024.10.15 15:09:38.000-07:00
+updated: 2024.10.15 15:25:33.829-07:00
 banner: "[[chickpea-patties.png]]"
 diet: []
 vegetarian:

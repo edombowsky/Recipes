@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.06.02 02:39:13.000 -0700
-updated: 2025.06.02 02:49:50.882 -0700
+created: 2025.06.02 02:39:13.000-07:00
+updated: 2025.06.02 02:49:50.882-07:00
 banner: "[[Caprese_Salad.jpg]]"
 diet: []
 ---

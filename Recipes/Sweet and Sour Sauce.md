@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 16:30:17.000 -0700
-updated: 2025.04.24 16:45:57.539 -0700
+created: 2025.04.24 16:30:17.000-07:00
+updated: 2025.04.24 16:45:57.539-07:00
 banner: "[[sweet-sour-sauce.jpg]]"
 diet: []
 ---

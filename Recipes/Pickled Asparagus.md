@@ -12,8 +12,8 @@ total_time: 1 day
 prep_time: 15 mins
 cooking_time:
 source: https://www.loveandlemons.com/pickled-asparagus/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:29:55.564 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:29:55.564-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

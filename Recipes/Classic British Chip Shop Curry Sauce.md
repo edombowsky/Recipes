@@ -20,8 +20,8 @@ source: https://myhomemaderecipe.com/recipes/chip-shop-curry-sauce
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.07.11 17:50:56.798 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.07.11 17:50:56.798-07:00
 banner: "[[chip-shop-curry-sauce.webp]]"
 cook_hIstory:
   - id: mxi4riug-cdk6

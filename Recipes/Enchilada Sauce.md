@@ -21,7 +21,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2024.11.27 21:26:12.000 -0800
-updated: 2025.03.17 15:22:13.497 -0700
+updated: 2025.03.17 15:22:13.497-07:00
 banner: "[[enchilada-sauce.webp]]"
 diet: []
 ---

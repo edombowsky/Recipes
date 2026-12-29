@@ -14,8 +14,8 @@ total_time: 20 mins
 prep_time: 20 mins
 cooking_time: 20 mins
 source: https://www.kitchensanctuary.com/chapati-recipe/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.29 14:26:25.857 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.29 14:26:25.857-07:00
 obsidianUIMode: preview
 cssclasses:
   - hide_properties

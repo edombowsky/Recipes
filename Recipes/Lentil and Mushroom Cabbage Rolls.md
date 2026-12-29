@@ -19,8 +19,8 @@ source: https://www.youtube.com/watch?v=hTKV6gNmW-c
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.15 17:41:08.000 -0700
-updated: 2024.10.15 17:59:15.756 -0700
+created: 2024.10.15 17:41:08.000-07:00
+updated: 2024.10.15 17:59:15.756-07:00
 banner: "[[mushroom-lentil-cabbage-rolls.png]]"
 diet: []
 vegetarian:

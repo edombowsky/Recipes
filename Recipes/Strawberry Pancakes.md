@@ -20,8 +20,8 @@ source: https://food-guide.canada.ca/en/recipes/strawberry-pancakes/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 07:51:43.000 -0700
-updated: 2024.10.27 14:14:25.011 -0700
+created: 2024.09.27 07:51:43.000-07:00
+updated: 2024.10.27 14:14:25.011-07:00
 banner: "[[strawberry_pancakes.jpg]]"
 diet: []
 vegetarian:

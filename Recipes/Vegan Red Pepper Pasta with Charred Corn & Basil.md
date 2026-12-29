@@ -18,7 +18,7 @@ servings: 3-4 servings
 prep_time: 25 mins
 cooking_time: 30 mins
 source: https://thefirstmess.com/2022/07/27/vegan-red-pepper-pasta-recipe-charred-corn-basil/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2024.11.03 17:39:08.016 -0800
 obsidianUIMode: preview
 cssclasses:

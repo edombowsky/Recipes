@@ -19,8 +19,8 @@ source: https://www.facebook.com/groups/1131099094785867/permalink/1180311046531
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.03 10:35:37.001 -0700
-updated: 2024.09.03 15:41:15.066 -0700
+created: 2024.09.03 10:35:37.001-07:00
+updated: 2024.09.03 15:41:15.066-07:00
 banner: "[[Vinaigrette-Dressing.jpg]]"
 diet: []
 vegetarian:

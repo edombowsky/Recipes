@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/moroccan-fish-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 17:51:33.000 -0700
-updated: 2025.03.09 18:28:05.276 -0700
+created: 2025.03.09 17:51:33.000-07:00
+updated: 2025.03.09 18:28:05.276-07:00
 banner: "[[moroccan-fish.jpg]]"
 diet: []
 ---

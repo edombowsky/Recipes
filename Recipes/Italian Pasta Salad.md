@@ -23,8 +23,8 @@ source: https://www.themediterraneandish.com/italian-pasta-salad/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 17:00:35.000 -0700
-updated: 2025.03.09 17:11:35.838 -0700
+created: 2025.03.09 17:00:35.000-07:00
+updated: 2025.03.09 17:11:35.838-07:00
 banner: "[[mediterranean-dish_pasta-salad.jpg]]"
 diet: []
 ---

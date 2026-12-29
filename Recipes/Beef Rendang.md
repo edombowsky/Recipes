@@ -12,7 +12,7 @@ total_time: 2 hrs 45 mins
 prep_time: 15 mins
 cooking_time: 2 hrs 30 mins
 source: https://www.tastingtable.com/1393470/super-tender-beef-rendang-recipe/
-created: 2023.09.28 14:00:00.000 -0700
+created: 2023.09.28 14:00:00.000-07:00
 updated: 2024.11.26 14:00:01.673 -0800
 obsidianUIMode: preview
 class: Recipe

@@ -19,8 +19,8 @@ source: https://www.recipetineats.com/sauce-vierge/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 17:55:32.000 -0700
-updated: 2024.10.26 18:04:32.340 -0700
+created: 2024.10.26 17:55:32.000-07:00
+updated: 2024.10.26 18:04:32.340-07:00
 banner: "[[Sauce-Vierge.webp]]"
 diet: []
 vegetarian:

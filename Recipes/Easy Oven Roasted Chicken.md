@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/easy-oven-roasted-whole-chicken/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 19:12:18.000 -0700
-updated: 2025.03.09 19:31:36.716 -0700
+created: 2025.03.09 19:12:18.000-07:00
+updated: 2025.03.09 19:31:36.716-07:00
 banner: "[[roasted-whole-chicken.jpg]]"
 diet: []
 ---

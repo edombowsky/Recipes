@@ -14,7 +14,7 @@ total_time: 30 mins
 prep_time:
 cooking_time: 15 mins
 source: https://www.heartfoundation.org.au/Recipes/Chicken-Cacciatore-Pie-2
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.01.23 18:30:14.199 -0800
 obsidianUIMode: preview
 class: Recipe

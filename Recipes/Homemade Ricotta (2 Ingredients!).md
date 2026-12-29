@@ -21,8 +21,8 @@ source: https://www.themediterraneandish.com/homemade-ricotta/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 17:12:37.000 -0700
-updated: 2025.03.17 15:03:18.890 -0700
+created: 2025.03.09 17:12:37.000-07:00
+updated: 2025.03.17 15:03:18.890-07:00
 banner: "[[homemade-ricotta.jpg]]"
 diet: []
 ---

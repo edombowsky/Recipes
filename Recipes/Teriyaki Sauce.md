@@ -25,8 +25,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 19:54:35.000 -0700
-updated: 2025.04.24 20:03:43.626 -0700
+created: 2025.04.24 19:54:35.000-07:00
+updated: 2025.04.24 20:03:43.626-07:00
 banner: "[[teriyaki-sauce.jpg]]"
 diet: []
 ---

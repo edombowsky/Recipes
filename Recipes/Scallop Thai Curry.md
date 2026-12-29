@@ -21,8 +21,8 @@ source: https://sabrinacurrie.com/scallop-curry/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.08.11 17:07:58.055 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.08.11 17:07:58.055-07:00
 banner: "[[scallop-thai-curry.jpg]]"
 diet: []
 ---

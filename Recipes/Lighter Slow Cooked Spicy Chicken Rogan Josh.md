@@ -21,8 +21,8 @@ source: https://www.kitchensanctuary.com/lighter-slow-cooked-spicy-chicken-rogan
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.03 15:17:32.000 -0700
-updated: 2025.04.03 15:32:44.880 -0700
+created: 2025.04.03 15:17:32.000-07:00
+updated: 2025.04.03 15:32:44.880-07:00
 banner: "[[lighter-slow-ooked-spicy-chicken-rogan-josh.webp]]"
 diet: []
 ---

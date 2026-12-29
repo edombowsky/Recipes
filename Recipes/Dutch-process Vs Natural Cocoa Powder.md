@@ -19,8 +19,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.08 23:05:00.000 -0700
-updated: 2025.05.08 23:17:55.155 -0700
+created: 2025.05.08 23:05:00.000-07:00
+updated: 2025.05.08 23:17:55.155-07:00
 banner: "[[spoonful-of-cocoa.webp]]"
 diet: []
 ---

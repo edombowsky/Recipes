@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/shrimp-foil-packets/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 19:01:43.000 -0700
-updated: 2025.03.09 19:12:29.014 -0700
+created: 2025.03.09 19:01:43.000-07:00
+updated: 2025.03.09 19:12:29.014-07:00
 banner: "[[shrimp-foil-packets-with-vegetbles.jpg]]"
 diet: []
 ---

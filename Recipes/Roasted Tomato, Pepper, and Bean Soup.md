@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/roasted-tomato-pepper-bean-soup/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.26 17:55:37.776 -0700
-updated: 2025.03.17 16:01:42.487 -0700
+created: 2024.09.26 17:55:37.776-07:00
+updated: 2025.03.17 16:01:42.487-07:00
 banner: "[[Roasted-Tomato-and-Pepper-Soup.jpg]]"
 diet: []
 vegetarian:

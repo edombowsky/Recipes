@@ -23,8 +23,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.09 07:22:04.000 -0700
-updated: 2025.05.12 21:21:31.487 -0700
+created: 2025.05.09 07:22:04.000-07:00
+updated: 2025.05.12 21:21:31.487-07:00
 banner: "[[best-chicago-style-pizza-recipe.jpg]]"
 diet: []
 ---

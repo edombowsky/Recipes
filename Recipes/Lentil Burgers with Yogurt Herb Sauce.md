@@ -23,8 +23,8 @@ source: https://www.themediterraneandish.com/lentil-burger-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.10 08:38:36.000 -0700
-updated: 2025.03.10 08:51:54.639 -0700
+created: 2025.03.10 08:38:36.000-07:00
+updated: 2025.03.10 08:51:54.639-07:00
 banner: "[[lentil-walnut-burgers.jpg]]"
 diet: []
 ---

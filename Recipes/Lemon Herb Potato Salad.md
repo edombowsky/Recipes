@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.06.01 14:16:51.392 -0700
-updated: 2024.06.01 14:25:36.820 -0700
+created: 2024.06.01 14:16:51.392-07:00
+updated: 2024.06.01 14:25:36.820-07:00
 banner: "[[lemon-herb-potato-salad.jpg]]"
 diet: []
 vegetarian:

@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/salmon-in-parchment-paper/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 18:51:43.000 -0700
-updated: 2025.03.09 19:01:18.903 -0700
+created: 2025.03.09 18:51:43.000-07:00
+updated: 2025.03.09 19:01:18.903-07:00
 banner: "[[salmon-in-parchment.jpg]]"
 diet: []
 ---

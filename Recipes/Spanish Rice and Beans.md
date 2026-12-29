@@ -21,8 +21,8 @@ source: https://www.themediterraneandish.com/spanish-rice-and-beans/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 09:48:38.000 -0700
-updated: 2025.03.09 13:54:30.298 -0700
+created: 2025.03.09 09:48:38.000-07:00
+updated: 2025.03.09 13:54:30.298-07:00
 banner: "[[spanish-style-rice-and-beans.jpg]]"
 diet: []
 ---

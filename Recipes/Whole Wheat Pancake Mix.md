@@ -19,8 +19,8 @@ source: https://cookieandkate.com/whole-wheat-pancake-mix/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.02 20:25:53.000 -0700
-updated: 2024.10.02 20:37:32.872 -0700
+created: 2024.10.02 20:25:53.000-07:00
+updated: 2024.10.02 20:37:32.872-07:00
 banner: "[[whole-wheat-pancake-mix.jpg]]"
 diet: []
 vegetarian:

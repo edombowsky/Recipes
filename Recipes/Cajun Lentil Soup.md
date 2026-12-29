@@ -20,8 +20,8 @@ source: https://food-guide.canada.ca/en/recipes/cajun-lentil-soup/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.26 18:48:18.000 -0700
-updated: 2024.09.26 18:59:20.458 -0700
+created: 2024.09.26 18:48:18.000-07:00
+updated: 2024.09.26 18:59:20.458-07:00
 banner: "[[cajun-lentil-soup.jpg]]"
 diet: []
 vegetarian:

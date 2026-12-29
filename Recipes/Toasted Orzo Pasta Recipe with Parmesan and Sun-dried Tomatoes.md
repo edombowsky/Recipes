@@ -24,8 +24,8 @@ source: https://www.themediterraneandish.com/orzo-pasta-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 12:34:28.000 -0700
-updated: 2025.03.09 12:44:19.699 -0700
+created: 2025.03.09 12:34:28.000-07:00
+updated: 2025.03.09 12:44:19.699-07:00
 banner: "[[toasted-orzo-salad.jpg]]"
 diet:
   - vegetarian

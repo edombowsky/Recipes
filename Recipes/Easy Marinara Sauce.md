@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.07 20:51:18.189 -0700
-updated: 2024.07.07 20:57:55.858 -0700
+created: 2024.07.07 20:51:18.189-07:00
+updated: 2024.07.07 20:57:55.858-07:00
 banner: "[[Easy-Marinara-Sauce.jpg]]"
 diet: []
 vegetarian:

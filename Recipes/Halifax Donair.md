@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.16 14:57:51.000 -0700
-updated: 2025.05.16 15:15:54.074 -0700
+created: 2025.05.16 14:57:51.000-07:00
+updated: 2025.05.16 15:15:54.074-07:00
 banner: "[[halifax-donair.jpg]]"
 diet: []
 ---

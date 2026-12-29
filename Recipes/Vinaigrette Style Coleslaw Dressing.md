@@ -14,7 +14,7 @@ prep_time:
 cooking_time:
 source: https://chefjeanpierre.com/salad-recipes/coleslaw-dressing-recipe/
 created: 2023-11-01T23:27
-updated: 2024.06.19 22:53:31.742 -0700
+updated: 2024.06.19 22:53:31.742-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

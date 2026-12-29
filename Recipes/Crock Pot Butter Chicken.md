@@ -21,8 +21,8 @@ source: https://www.kitchensanctuary.com/crock-pot-butter-chicken/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 15:54:41.000 -0700
-updated: 2025.03.29 16:02:54.084 -0700
+created: 2025.03.29 15:54:41.000-07:00
+updated: 2025.03.29 16:02:54.084-07:00
 banner: "[[crockpot-butter-chicken.jpg]]"
 diet: []
 ---

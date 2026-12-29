@@ -20,7 +20,7 @@ source: https://www.christinascucina.com/best-pizza-sauce-recipe-no-cook-authent
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
+created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.11.13 18:26:27.489 -0800
 banner: "[[best-pizza-sauce-no-cook.jpeg]]"
 diet: []

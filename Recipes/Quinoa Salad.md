@@ -20,8 +20,8 @@ source: https://food-guide.canada.ca/en/recipes/colourful-quinoa-salad/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 08:23:03.000 -0700
-updated: 2024.09.27 08:31:52.049 -0700
+created: 2024.09.27 08:23:03.000-07:00
+updated: 2024.09.27 08:31:52.049-07:00
 banner: "[[quinoa-grill-veggie-salad.jpg]]"
 diet: []
 vegetarian:

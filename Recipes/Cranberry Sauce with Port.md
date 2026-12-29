@@ -21,8 +21,8 @@ source: https://www.kitchensanctuary.com/cranberry-sauce-with-port/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 16:54:17.000 -0700
-updated: 2025.03.29 17:02:16.815 -0700
+created: 2025.03.29 16:54:17.000-07:00
+updated: 2025.03.29 17:02:16.815-07:00
 banner: "[[cranberry-sauce-with-port.webp]]"
 diet: []
 ---

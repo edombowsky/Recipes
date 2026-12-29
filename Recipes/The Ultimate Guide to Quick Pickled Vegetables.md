@@ -13,8 +13,8 @@ total_time: 1 hr 10 mins
 prep_time: 10 mins
 cooking_time:
 source: https://www.liveeatlearn.com/quick-pickled-vegetables/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:37:26.995 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:37:26.995-07:00
 obsidianUIMode: preview
 cssclasses:
   - hide_properties

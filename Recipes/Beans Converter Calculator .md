@@ -17,8 +17,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.13 11:56:34.983 -0700
-updated: 2024.08.13 12:12:17.418 -0700
+created: 2024.08.13 11:56:34.983-07:00
+updated: 2024.08.13 12:12:17.418-07:00
 banner: "[[types-of-beans.webp]]"
 diet: []
 vegetarian:

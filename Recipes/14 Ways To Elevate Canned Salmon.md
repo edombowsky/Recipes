@@ -14,8 +14,8 @@ total_time:
 prep_time:
 cooking_time:
 source: https://www.tastingtable.com/1476734/ways-to-elevate-canned-salmon/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.08.11 14:43:58.310 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.08.11 14:43:58.310-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

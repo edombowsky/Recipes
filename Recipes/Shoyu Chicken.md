@@ -14,7 +14,7 @@ prep_time:
 cooking_time:
 source: https://www.youtube.com/watch?v=J7ip778ulqo
 banner-y: 0.684
-created: 2023.09.27 15:00:00.000 -0700
+created: 2023.09.27 15:00:00.000-07:00
 updated: 2025.01.15 09:48:20.787 -0800
 obsidianUIMode: preview
 class: Recipe

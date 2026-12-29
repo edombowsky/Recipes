@@ -13,7 +13,7 @@ total_time: 20 mins
 prep_time: 15 mins
 cooking_time: 6 mins
 source: https://www.youtube.com/watch?v=4-wAckalSCc
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.02.15 23:15:51.481 -0800
 obsidianUIMode: preview
 cssclasses:

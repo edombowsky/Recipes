@@ -23,8 +23,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.05 12:56:02.000 -0700
-updated: 2025.05.05 16:57:18.154 -0700
+created: 2025.05.05 12:56:02.000-07:00
+updated: 2025.05.05 16:57:18.154-07:00
 banner: "[[flatbread.jpg]]"
 diet: []
 ---

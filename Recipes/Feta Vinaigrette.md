@@ -19,8 +19,8 @@ source: https://www.thekitchn.com/feta-vinaigrette-recipe-23670315
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.10 11:06:34.000 -0700
-updated: 2024.10.10 11:11:35.682 -0700
+created: 2024.10.10 11:06:34.000-07:00
+updated: 2024.10.10 11:11:35.682-07:00
 banner: "[[feta-vinaigrette.jpg]]"
 diet: []
 vegetarian:

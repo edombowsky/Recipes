@@ -14,8 +14,8 @@ total_time: 25 mins
 prep_time: 10 mins
 cooking_time: 15 mins
 source:
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2024.09.07 16:49:17.635 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2024.09.07 16:49:17.635-07:00
 obsidianUIMode: preview
 cssclasses:
   - hide_properties

@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.06.11 22:35:54.608 -0700
-updated: 2025.03.17 15:02:28.228 -0700
+created: 2024.06.11 22:35:54.608-07:00
+updated: 2025.03.17 15:02:28.228-07:00
 banner: "[[homemade-french-onion-chip-dip.jpg]]"
 diet: []
 vegetarian:

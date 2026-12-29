@@ -22,8 +22,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.16 15:41:48.000 -0700
-updated: 2025.10.18 10:37:00.260 -0700
+created: 2025.05.16 15:41:48.000-07:00
+updated: 2025.10.18 10:37:00.260-07:00
 banner: "[[vegetarian-shepherds-pie.jpg]]"
 diet:
   - vegetarian

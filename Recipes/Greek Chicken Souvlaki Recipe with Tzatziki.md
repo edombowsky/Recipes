@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/greek-chicken-souvlaki-recipe-tzatz
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 19:31:48.000 -0700
-updated: 2025.03.09 19:46:37.548 -0700
+created: 2025.03.09 19:31:48.000-07:00
+updated: 2025.03.09 19:46:37.548-07:00
 banner: "[[greek-chicken-souvlaki.jpg]]"
 diet: []
 ---

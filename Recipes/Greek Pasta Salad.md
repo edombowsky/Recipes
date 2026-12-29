@@ -22,8 +22,8 @@ source: https://www.themediterraneandish.com/greek-pasta-salad/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 12:59:29.000 -0700
-updated: 2025.03.09 13:07:33.643 -0700
+created: 2025.03.09 12:59:29.000-07:00
+updated: 2025.03.09 13:07:33.643-07:00
 banner: "[[greek-pasta-salad.jpg]]"
 diet: []
 ---

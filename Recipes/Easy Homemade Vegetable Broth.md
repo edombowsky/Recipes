@@ -13,8 +13,8 @@ total_time: 1 hr 5 mins
 prep_time: 5 mins
 cooking_time: 1 hr
 source: https://www.liveeatlearn.com/how-to-make-vegetable-broth/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:21:12.319 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:21:12.319-07:00
 obsidianUIMode: preview
 cssclasses:
   - hide_properties

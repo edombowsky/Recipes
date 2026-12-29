@@ -24,7 +24,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.07 23:26:17.000 -0800
-updated: 2025.03.17 15:55:58.866 -0700
+updated: 2025.03.17 15:55:58.866-07:00
 banner: "[[spinach-red-lentil-soup-.jpg]]"
 diet: []
 ---

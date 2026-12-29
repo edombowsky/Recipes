@@ -18,8 +18,8 @@ source: https://www.thekitchn.com/tahini-dressing-recipe-23309895
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.10 10:50:58.000 -0700
-updated: 2025.03.17 15:35:14.178 -0700
+created: 2024.10.10 10:50:58.000-07:00
+updated: 2025.03.17 15:35:14.178-07:00
 banner: "[[tahini_dressing.webp]]"
 banner-y: 0.924
 diet: []

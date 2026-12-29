@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.05.30 10:58:37.741 -0700
-updated: 2024.08.28 21:45:47.174 -0700
+created: 2024.05.30 10:58:37.741-07:00
+updated: 2024.08.28 21:45:47.174-07:00
 banner: "[[ny-deli-shrimp-salad.webp]]"
 diet: []
 vegetarian:

@@ -19,8 +19,8 @@ source: https://gimmedelicious.com/quick-10-minute-pickled-jalapenos/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.23 20:37:51.000 -0700
-updated: 2025.03.17 16:00:13.856 -0700
+created: 2024.10.23 20:37:51.000-07:00
+updated: 2025.03.17 16:00:13.856-07:00
 banner: "[[pickled-jalapenos.jpg]]"
 banner-y: 0.444
 diet: []

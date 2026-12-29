@@ -18,8 +18,8 @@ source: https://kristineskitchenblog.com/pork-rub/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 17:05:49.194 -0700
-updated: 2025.03.17 15:32:03.462 -0700
+created: 2024.09.23 17:05:49.194-07:00
+updated: 2025.03.17 15:32:03.462-07:00
 banner: "[[pork-rub.webp]]"
 diet: []
 vegetarian:

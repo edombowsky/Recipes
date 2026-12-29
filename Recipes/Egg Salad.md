@@ -23,7 +23,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2024.12.10 09:45:35.000 -0800
-updated: 2025.07.02 13:42:06.724 -0700
+updated: 2025.07.02 13:42:06.724-07:00
 banner: "[[egg-salad-sandwich.jpg]]"
 diet: []
 ---

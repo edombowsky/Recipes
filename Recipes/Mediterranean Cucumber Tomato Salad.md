@@ -24,7 +24,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.08 23:01:44.000 -0800
-updated: 2025.03.09 13:54:08.731 -0700
+updated: 2025.03.09 13:54:08.731-07:00
 banner: "[[mediterranean-cucumber-tomato-salad.jpg]]"
 diet: []
 ---

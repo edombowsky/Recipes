@@ -21,7 +21,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.01 23:23:28.000 -0800
-updated: 2025.03.17 15:34:54.897 -0700
+updated: 2025.03.17 15:34:54.897-07:00
 banner: "[[stone-house-seasoning.jpg]]"
 diet: []
 ---

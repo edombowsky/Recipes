@@ -13,8 +13,8 @@ total_time: 10 mins
 prep_time:
 cooking_time:
 source: https://www.themediterraneandish.com/tahini-sauce-recipe-how-to-make-tahini/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:36:12.793 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:36:12.793-07:00
 banner-y: 0.638
 obsidianUIMode: preview
 class: Recipe

@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/fruit-leathers/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 21:32:06.000 -0700
-updated: 2024.09.27 21:37:33.273 -0700
+created: 2024.09.27 21:32:06.000-07:00
+updated: 2024.09.27 21:37:33.273-07:00
 banner: "[[fruit-leathers.jpg]]"
 diet: []
 vegetarian:

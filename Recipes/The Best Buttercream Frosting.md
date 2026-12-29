@@ -22,7 +22,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.02.15 19:01:52.000 -0800
-updated: 2025.08.23 10:58:46.059 -0700
+updated: 2025.08.23 10:58:46.059-07:00
 banner: "[[buttercream-frosting.jpg]]"
 diet: []
 ---

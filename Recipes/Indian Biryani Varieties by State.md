@@ -20,8 +20,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.14 14:36:44.861 -0700
-updated: 2024.09.28 18:04:03.999 -0700
+created: 2024.09.14 14:36:44.861-07:00
+updated: 2024.09.28 18:04:03.999-07:00
 banner: "[[vegetable-biryani.jpg]]"
 diet: []
 vegetarian:

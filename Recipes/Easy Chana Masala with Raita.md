@@ -21,8 +21,8 @@ source: https://www.noracooks.com/chana-masala
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.10.12 16:42:15.491 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.10.12 16:42:15.491-07:00
 banner: "[[EasyChanaMasalawithRaita.webp]]"
 diet: []
 ---

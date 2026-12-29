@@ -14,8 +14,8 @@ total_time: 3 hrs
 prep_time: 30 mins
 cooking_time: 2 hrs 40 mins
 source: https://shop.hardybuoys.com/blog/smoked-salmon-cheesecake/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:49:15.750 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:49:15.750-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

@@ -19,8 +19,8 @@ source: https://cookieandkate.com/whole-wheat-gingerbread-pancakes/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.02 18:31:39.000 -0700
-updated: 2025.08.19 14:00:31.288 -0700
+created: 2024.10.02 18:31:39.000-07:00
+updated: 2025.08.19 14:00:31.288-07:00
 banner: "[[whole-wheat-gingerbread-pancakes.webp]]"
 diet: []
 vegetarian:

@@ -23,8 +23,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.06.04 17:05:46.000 -0700
-updated: 2025.06.04 17:09:50.395 -0700
+created: 2025.06.04 17:05:46.000-07:00
+updated: 2025.06.04 17:09:50.395-07:00
 banner: "[[OliveTunaLinguine.jpg]]"
 diet: []
 ---

@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.18 21:36:41.670 -0700
-updated: 2025.03.17 16:03:41.586 -0700
+created: 2024.08.18 21:36:41.670-07:00
+updated: 2025.03.17 16:03:41.586-07:00
 banner: "[[balsamic-glaze-.jpg]]"
 diet: []
 vegetarian:

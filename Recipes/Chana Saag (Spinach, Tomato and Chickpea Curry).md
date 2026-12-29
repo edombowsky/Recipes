@@ -13,8 +13,8 @@ total_time: 50 mins
 prep_time:
 cooking_time: 25 mins
 source: https://www.washingtonpost.com/recipes/chana-saag-spinach-tomato-and-chickpea-curry/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:48:37.941 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:48:37.941-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

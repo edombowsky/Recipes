@@ -19,8 +19,8 @@ source: https://www.simplyrecipes.com/greek-style-lemon-chicken-and-potatoes-rec
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 21:58:58.000 -0700
-updated: 2024.10.26 22:07:03.560 -0700
+created: 2024.10.26 21:58:58.000-07:00
+updated: 2024.10.26 22:07:03.560-07:00
 banner: "[[lemon-chicken-potatoes.webp]]"
 diet: []
 vegetarian:

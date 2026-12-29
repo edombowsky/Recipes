@@ -23,7 +23,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.03.08 22:28:51.000 -0800
-updated: 2025.03.09 13:52:51.766 -0700
+updated: 2025.03.09 13:52:51.766-07:00
 banner: "[[baked-falafel.jpg]]"
 diet: []
 ---

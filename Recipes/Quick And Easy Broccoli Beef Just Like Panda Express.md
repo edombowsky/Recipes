@@ -21,8 +21,8 @@ source: https://sabrinacurrie.com/quick-and-easy-broccoli-beef-just-like-panda-e
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.08.11 17:25:33.627 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.08.11 17:25:33.627-07:00
 banner: "[[Broccoli-Beef-Like-Panda-Express.jpg]]"
 diet: []
 ---

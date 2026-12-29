@@ -19,8 +19,8 @@ source: https://kellyscleankitchen.com/2024/01/07/yellow-curried-rice/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 21:40:06.429 -0700
-updated: 2024.09.22 21:46:48.084 -0700
+created: 2024.09.22 21:40:06.429-07:00
+updated: 2024.09.22 21:46:48.084-07:00
 banner: "[[yellow-curried-rice.webp]]"
 diet: []
 vegetarian:

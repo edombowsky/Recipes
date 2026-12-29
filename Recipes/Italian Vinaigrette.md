@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.05.30 11:12:49.859 -0700
-updated: 2025.03.17 15:04:20.421 -0700
+created: 2024.05.30 11:12:49.859-07:00
+updated: 2025.03.17 15:04:20.421-07:00
 banner: "[[italian-vinaigrette.jpg]]"
 diet: []
 vegetarian:

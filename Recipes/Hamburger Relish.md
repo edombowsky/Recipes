@@ -19,8 +19,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.04 10:10:01.320 -0700
-updated: 2025.03.17 15:52:03.713 -0700
+created: 2024.08.04 10:10:01.320-07:00
+updated: 2025.03.17 15:52:03.713-07:00
 banner: "[[hamburger-relish.jpg]]"
 banner-y: 0.541
 diet: []

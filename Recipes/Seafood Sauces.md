@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.04 13:44:25.556 -0700
-updated: 2024.08.04 14:08:17.199 -0700
+created: 2024.08.04 13:44:25.556-07:00
+updated: 2024.08.04 14:08:17.199-07:00
 banner: "[[seafood-dipping-sauces.webp]]"
 diet: []
 vegetarian:

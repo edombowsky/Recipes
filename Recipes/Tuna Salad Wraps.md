@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/lunch-box-tuna-salad-wrap/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.27 08:15:51.000 -0700
-updated: 2024.09.27 08:21:36.671 -0700
+created: 2024.09.27 08:15:51.000-07:00
+updated: 2024.09.27 08:21:36.671-07:00
 banner: "[[tuna-salad-wraps.jpg]]"
 diet: []
 vegetarian:

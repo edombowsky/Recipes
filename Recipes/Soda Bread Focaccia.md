@@ -14,7 +14,7 @@ total_time: 30 mins
 prep_time: 15 mins
 cooking_time: 15 mins
 source: https://www.washingtonpost.com/recipes/soda-bread-focaccia/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.02.15 23:18:58.300 -0800
 obsidianUIMode: preview
 cssclasses:

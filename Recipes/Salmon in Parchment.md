@@ -20,8 +20,8 @@ source: https://kellyscleankitchen.com/2023/09/28/salmon-in-parchment/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 17:29:59.407 -0700
-updated: 2024.09.22 17:36:19.874 -0700
+created: 2024.09.22 17:29:59.407-07:00
+updated: 2024.09.22 17:36:19.874-07:00
 banner: "[[salmon-in-parchment.webp]]"
 diet: []
 vegetarian:

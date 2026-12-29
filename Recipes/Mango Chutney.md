@@ -14,8 +14,8 @@ total_time: 55 mins
 prep_time: 5 mins
 cooking_time: 40-50 mins
 source: https://www.eitanbernath.com/2020/05/22/mango-chutney/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.29 14:24:58.397 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.29 14:24:58.397-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

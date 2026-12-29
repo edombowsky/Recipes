@@ -21,8 +21,8 @@ source: https://www.themediterraneandish.com/chicken-paella/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.10 08:15:57.000 -0700
-updated: 2025.03.10 08:25:24.511 -0700
+created: 2025.03.10 08:15:57.000-07:00
+updated: 2025.03.10 08:25:24.511-07:00
 banner: "[[chicken-paella.jpg]]"
 diet: []
 ---

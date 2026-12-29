@@ -21,7 +21,7 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
 created: 2025.01.31 15:09:52.000 -0800
-updated: 2025.03.17 15:12:15.379 -0700
+updated: 2025.03.17 15:12:15.379-07:00
 banner: "[[KFC-Style-Gravy.jpg]]"
 diet: []
 ---

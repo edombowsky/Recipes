@@ -21,8 +21,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.09 06:58:11.000 -0700
-updated: 2025.05.16 16:41:30.553 -0700
+created: 2025.05.09 06:58:11.000-07:00
+updated: 2025.05.16 16:41:30.553-07:00
 banner: "[[homemade-pizza-dough.jpg]]"
 diet: []
 ---

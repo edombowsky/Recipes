@@ -20,8 +20,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.06.27 12:52:52.606 -0700
-updated: 2025.03.17 15:14:10.984 -0700
+created: 2024.06.27 12:52:52.606-07:00
+updated: 2025.03.17 15:14:10.984-07:00
 banner: "[[tartar-sauce.jpg]]"
 diet: []
 vegetarian:

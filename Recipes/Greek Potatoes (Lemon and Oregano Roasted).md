@@ -21,8 +21,8 @@ source: https://www.sipandfeast.com/greek-potatoes/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.18 20:31:47.000 -0700
-updated: 2025.03.18 20:38:29.560 -0700
+created: 2025.03.18 20:31:47.000-07:00
+updated: 2025.03.18 20:38:29.560-07:00
 banner: "[[greek-potatoes.jpg]]"
 diet: []
 ---

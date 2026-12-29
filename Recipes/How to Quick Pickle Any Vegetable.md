@@ -14,8 +14,8 @@ total_time: 2 hrs 20 mins
 prep_time: 20 mins
 cooking_time: 2 hrs
 source: https://cleangreensimple.com/recipe/how-to-quick-pickle-any-vegetable/
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:59:42.080 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:59:42.080-07:00
 obsidianUIMode: preview
 cssclasses:
   - hide_properties

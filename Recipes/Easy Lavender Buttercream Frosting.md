@@ -21,8 +21,8 @@ source: https://sabrinacurrie.com/easy-lavender-buttercream-frosting-icing/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.08.11 17:06:03.056 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.08.11 17:06:03.056-07:00
 banner: "[[Lavender-Frosting-Buttercream.jpg]]"
 banner_x: 50
 banner_y: 34

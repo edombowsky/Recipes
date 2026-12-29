@@ -21,8 +21,8 @@ source: https://tasteasianfood.com/soto-ayam-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.21 19:58:08.846 -0700
-updated: 2024.09.22 07:13:48.697 -0700
+created: 2024.09.21 19:58:08.846-07:00
+updated: 2024.09.22 07:13:48.697-07:00
 banner: "[[soto-ayam.webp]]"
 diet: []
 vegetarian:

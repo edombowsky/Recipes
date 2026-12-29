@@ -19,8 +19,8 @@ source: https://www.facebook.com/photo.php?fbid=122224495970032223&set=a.1221219
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.26 21:37:00.000 -0700
-updated: 2024.10.26 21:43:20.183 -0700
+created: 2024.10.26 21:37:00.000-07:00
+updated: 2024.10.26 21:43:20.183-07:00
 banner: "[[roasted-brussel-sprouts.jpg]]"
 diet: []
 vegetarian:

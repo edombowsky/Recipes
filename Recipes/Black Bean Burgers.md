@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.06.08 14:58:44.198 -0700
-updated: 2024.06.08 15:07:44.094 -0700
+created: 2024.06.08 14:58:44.198-07:00
+updated: 2024.06.08 15:07:44.094-07:00
 banner: "[[Coit-Black-Bean-Burger.jpg]]"
 diet: []
 vegetarian:

@@ -22,8 +22,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.16 15:19:25.000 -0700
-updated: 2025.05.16 15:35:08.420 -0700
+created: 2025.05.16 15:19:25.000-07:00
+updated: 2025.05.16 15:35:08.420-07:00
 banner: "[[yeast-dinner-rolls.jpg]]"
 diet: []
 ---

@@ -20,8 +20,8 @@ source: https://www.delish.com/cooking/recipe-ideas/a26258692/irish-stew-recipe/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.14 16:45:56.930 -0700
-updated: 2025.03.17 08:54:07.952 -0700
+created: 2024.09.14 16:45:56.930-07:00
+updated: 2025.03.17 08:54:07.952-07:00
 banner: "[[irish-beef-stew.avif]]"
 diet: []
 vegetarian:

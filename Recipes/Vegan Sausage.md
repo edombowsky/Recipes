@@ -15,7 +15,7 @@ total_time: 55 mins
 prep_time: 15 mins
 cooking_time: 35 mins
 source: https://www.liveeatlearn.com/plant-based-sausage/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2024.11.03 17:36:01.854 -0800
 obsidianUIMode: preview
 cssclasses:

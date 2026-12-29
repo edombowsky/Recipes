@@ -22,8 +22,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.06.23 17:17:47.000 -0700
-updated: 2025.06.23 17:49:54.126 -0700
+created: 2025.06.23 17:17:47.000-07:00
+updated: 2025.06.23 17:49:54.126-07:00
 banner: "[[allotment-cottage-pie.webp]]"
 diet:
   - vegetarian

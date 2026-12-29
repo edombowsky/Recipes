@@ -20,8 +20,8 @@ source: https://www.jennycancook.com/recipes/cabbage-rolls/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.23 23:17:22.000 -0700
-updated: 2024.10.23 23:26:24.753 -0700
+created: 2024.10.23 23:17:22.000-07:00
+updated: 2024.10.23 23:26:24.753-07:00
 banner: "[[Cabbage_Rolls.jpg]]"
 diet: []
 vegetarian:

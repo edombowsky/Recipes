@@ -21,8 +21,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.08.22 11:22:31.065 -0700
-updated: 2025.03.17 15:05:55.971 -0700
+created: 2024.08.22 11:22:31.065-07:00
+updated: 2025.03.17 15:05:55.971-07:00
 banner: "[[vegan-parmesan-cheese.jpg]]"
 diet:
   - vegan

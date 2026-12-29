@@ -19,8 +19,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.08 21:49:03.000 -0700
-updated: 2025.05.08 23:19:35.099 -0700
+created: 2025.05.08 21:49:03.000-07:00
+updated: 2025.05.08 23:19:35.099-07:00
 banner: "[[baking-soda-baking-powder.webp]]"
 diet: []
 ---

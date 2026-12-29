@@ -23,8 +23,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.06.13 22:02:37.000 -0700
-updated: 2025.06.13 22:08:18.405 -0700
+created: 2025.06.13 22:02:37.000-07:00
+updated: 2025.06.13 22:08:18.405-07:00
 banner: "[[garlic-butter-pasta.jpg]]"
 diet: []
 ---

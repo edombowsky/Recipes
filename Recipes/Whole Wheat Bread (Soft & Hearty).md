@@ -21,8 +21,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.09 09:01:53.000 -0700
-updated: 2025.05.09 09:24:00.003 -0700
+created: 2025.05.09 09:01:53.000-07:00
+updated: 2025.05.09 09:24:00.003-07:00
 banner: "[[whole-wheat-soft-and-hearty-bread.jpg]]"
 diet: []
 ---

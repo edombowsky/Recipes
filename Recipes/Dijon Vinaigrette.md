@@ -20,8 +20,8 @@ source: https://www.themediterraneandish.com/dijon-vinaigrette/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.10 10:50:22.000 -0700
-updated: 2025.03.17 15:46:19.533 -0700
+created: 2025.03.10 10:50:22.000-07:00
+updated: 2025.03.17 15:46:19.533-07:00
 banner: "[[dijon-vinagrette.jpg]]"
 diet: []
 ---

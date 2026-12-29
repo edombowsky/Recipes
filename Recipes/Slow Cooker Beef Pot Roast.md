@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.11 13:31:34.956 -0700
-updated: 2024.07.11 14:09:25.109 -0700
+created: 2024.07.11 13:31:34.956-07:00
+updated: 2024.07.11 14:09:25.109-07:00
 banner: "[[Slow-Cooker-Beef-Pot-Roast.png]]"
 diet: []
 vegetarian:

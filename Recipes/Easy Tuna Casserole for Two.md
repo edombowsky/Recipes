@@ -16,7 +16,7 @@ prep_time: 15 mins
 cooking_time: 30 mins
 source: https://www.seasonsandsuppers.ca/easy-tuna-noodle-casserole/
 created: 2023-09-19T21:58
-updated: 2024.06.02 15:13:09.656 -0700
+updated: 2024.06.02 15:13:09.656-07:00
 obsidianUIMode: preview
 cssclasses:
   - obsidian-banner

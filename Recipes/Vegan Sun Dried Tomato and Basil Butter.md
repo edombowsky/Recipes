@@ -21,7 +21,7 @@ source: https://kellyscleankitchen.com/2020/04/08/vegan-sun-dried-tomato-and-bas
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.23 07:17:44.461 -0700
+created: 2024.09.23 07:17:44.461-07:00
 updated: 2024.11.03 17:38:10.214 -0800
 banner: "[[vegan-herb-butter.webp]]"
 diet:

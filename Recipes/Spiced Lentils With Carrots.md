@@ -20,7 +20,7 @@ source: https://www.budgetbytes.com/spiced-lentils-with-carrots/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.08.30 21:00:53.771 -0700
+created: 2024.08.30 21:00:53.771-07:00
 updated: 2025.01.11 17:59:19.385 -0800
 banner: "[[Spiced-Lentils-With-Carrots.jpg]]"
 diet: []

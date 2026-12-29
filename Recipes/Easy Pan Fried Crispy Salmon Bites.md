@@ -22,8 +22,8 @@ source: https://sabrinacurrie.com/easy-pan-fried-crispy-salmon-bites-just-15-min
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.07.04 22:27:32.000 -0700
-updated: 2025.08.11 17:03:31.275 -0700
+created: 2025.07.04 22:27:32.000-07:00
+updated: 2025.08.11 17:03:31.275-07:00
 banner: "[[Crispy-Salmon-Bites.jpg]]"
 diet: []
 ---

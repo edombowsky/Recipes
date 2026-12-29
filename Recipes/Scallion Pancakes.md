@@ -19,8 +19,8 @@ source: https://kellyscleankitchen.com/2024/02/19/scallion-pancakes/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 18:37:07.494 -0700
-updated: 2024.09.22 18:41:38.197 -0700
+created: 2024.09.22 18:37:07.494-07:00
+updated: 2024.09.22 18:41:38.197-07:00
 banner: "[[scallion-pancake.webp]]"
 diet: []
 vegetarian:

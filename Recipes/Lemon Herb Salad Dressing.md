@@ -12,8 +12,8 @@ total_time: 5 mins
 prep_time:
 cooking_time:
 source: https://www.heartfoundation.org.au/Recipes/Lemon-herb-salad-dressing
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:25:44.728 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:25:44.728-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

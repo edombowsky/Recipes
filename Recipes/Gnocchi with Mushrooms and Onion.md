@@ -24,8 +24,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.05.07 22:46:33.000 -0700
-updated: 2025.05.16 16:43:20.543 -0700
+created: 2025.05.07 22:46:33.000-07:00
+updated: 2025.05.16 16:43:20.543-07:00
 banner: "[[gnocchi-with-mushrooms-and-onion.jpg]]"
 diet:
   - vegetarian

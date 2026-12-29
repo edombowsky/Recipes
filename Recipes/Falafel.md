@@ -13,7 +13,7 @@ total_time: 1 hr 40 mins
 prep_time: 15 mins
 cooking_time: 25 mins
 source: https://www.loveandlemons.com/falafel/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2025.03.08 22:33:30.928 -0800
 obsidianUIMode: preview
 class: Recipe

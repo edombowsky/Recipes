@@ -18,8 +18,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-updated: 2024.05.24 11:45:52.491 -0700
-created: 2023.09.19 21:58:44.000 -0700
+updated: 2024.05.24 11:45:52.491-07:00
+created: 2023.09.19 21:58:44.000-07:00
 meal_type:
   - Lunch
   - Dinner

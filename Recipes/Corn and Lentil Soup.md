@@ -19,8 +19,8 @@ source: https://food-guide.canada.ca/en/recipes/corn-lentil-soup/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.26 18:01:28.256 -0700
-updated: 2024.09.26 18:06:43.649 -0700
+created: 2024.09.26 18:01:28.256-07:00
+updated: 2024.09.26 18:06:43.649-07:00
 banner: "[[Corn-and-Lentil-Soup.jpg]]"
 diet: []
 vegetarian:

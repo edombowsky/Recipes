@@ -22,8 +22,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.06.02 10:40:15.049 -0700
-updated: 2024.06.08 12:31:53.579 -0700
+created: 2024.06.02 10:40:15.049-07:00
+updated: 2024.06.08 12:31:53.579-07:00
 banner: "[[Delicious-Veggie-Burger.png]]"
 diet: []
 vegetarian:

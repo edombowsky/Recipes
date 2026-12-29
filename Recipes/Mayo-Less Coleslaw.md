@@ -19,8 +19,8 @@ source: https://kellyscleankitchen.com/2024/06/02/mayo-less-coleslaw/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 18:23:12.866 -0700
-updated: 2024.09.22 18:27:18.109 -0700
+created: 2024.09.22 18:23:12.866-07:00
+updated: 2024.09.22 18:27:18.109-07:00
 banner: "[[Mayo-Less-Coleslaw.webp]]"
 diet: []
 vegetarian:

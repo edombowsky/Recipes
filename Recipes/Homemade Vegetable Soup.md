@@ -23,8 +23,8 @@ source: https://www.themediterraneandish.com/mediterranean-homemade-vegetable-so
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.09 09:24:15.000 -0700
-updated: 2025.03.17 15:57:53.979 -0700
+created: 2025.03.09 09:24:15.000-07:00
+updated: 2025.03.17 15:57:53.979-07:00
 banner: "[[vegetable-soup.jpg]]"
 diet: []
 ---

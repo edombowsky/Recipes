@@ -17,8 +17,8 @@ source: https://www.facebook.com/groups/1152654175311834/permalink/1663065820937
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.10.21 21:44:20.000 -0700
-updated: 2024.10.21 21:54:59.108 -0700
+created: 2024.10.21 21:44:20.000-07:00
+updated: 2024.10.21 21:54:59.108-07:00
 banner: "[[Seasoning-Banner.png]]"
 diet: []
 vegetarian:

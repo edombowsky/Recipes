@@ -14,7 +14,7 @@ total_time: 1 hr 30 mins
 prep_time: 45 mins
 cooking_time: 45 mins
 source: https://www.eitanbernath.com/2023/11/20/better-than-stove-top-stuffing/
-created: 2023.09.19 21:00:00.000 -0700
+created: 2023.09.19 21:00:00.000-07:00
 updated: 2024.12.22 11:42:04.225 -0800
 obsidianUIMode: preview
 cssclasses:

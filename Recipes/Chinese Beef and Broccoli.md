@@ -22,8 +22,8 @@ source:
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.04.24 20:16:56.000 -0700
-updated: 2025.04.24 20:24:45.294 -0700
+created: 2025.04.24 20:16:56.000-07:00
+updated: 2025.04.24 20:24:45.294-07:00
 banner: "[[beef-and-broccoli.jpg]]"
 diet: []
 ---

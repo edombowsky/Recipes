@@ -12,8 +12,8 @@ total_time: 5 mins
 prep_time:
 cooking_time:
 source: https://calgaryherald.com/life/food/recipes/atco-blue-flame-kitchen-homemade-holiday-gift-ideas
-created: 2023.09.19 21:00:00.000 -0700
-updated: 2025.03.17 15:02:08.923 -0700
+created: 2023.09.19 21:00:00.000-07:00
+updated: 2025.03.17 15:02:08.923-07:00
 obsidianUIMode: preview
 class: Recipe
 cssclasses:

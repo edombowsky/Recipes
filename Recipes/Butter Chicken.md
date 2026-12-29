@@ -21,8 +21,8 @@ source: https://www.kitchensanctuary.com/butter-chicken/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2025.03.29 15:40:31.000 -0700
-updated: 2025.03.29 15:54:54.302 -0700
+created: 2025.03.29 15:40:31.000-07:00
+updated: 2025.03.29 15:54:54.302-07:00
 banner: "[[butter-chicken.webp]]"
 diet: []
 ---

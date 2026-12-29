@@ -18,8 +18,8 @@ source: https://kellyscleankitchen.com/2023/06/08/homemade-ricotta-cheese/
 obsidianUIMode: preview
 cssclasses:
   - hide_properties
-created: 2024.09.22 21:47:50.063 -0700
-updated: 2025.03.17 15:13:26.680 -0700
+created: 2024.09.22 21:47:50.063-07:00
+updated: 2025.03.17 15:13:26.680-07:00
 banner: "[[homemade-ricotta-cheese.webp]]"
 diet: []
 vegetarian:

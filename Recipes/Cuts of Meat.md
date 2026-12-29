@@ -17,8 +17,8 @@ obsidianUIMode: preview
 cssclasses:
   - hide_properties
   - obsidian-banner
-created: 2024.07.01 23:10:44.903 -0700
-updated: 2025.04.14 15:31:10.981 -0700
+created: 2024.07.01 23:10:44.903-07:00
+updated: 2025.04.14 15:31:10.981-07:00
 banner: "[[meat-wallpaper.jpg]]"
 diet: []
 vegetarian:
