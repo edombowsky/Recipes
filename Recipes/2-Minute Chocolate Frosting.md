@@ -25,6 +25,11 @@ updated: 2025.02.27 21:35:11.679 -0800
 banner: "[[2-Minute_Chocolate_Frosting.jpg]]"
 diet: []
 vegetarian:
+calories:
+protein:
+fat:
+carbs:
+allergens:
 ---
 
 ## Ingredients

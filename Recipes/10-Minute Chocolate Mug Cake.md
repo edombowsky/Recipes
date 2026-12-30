@@ -17,8 +17,6 @@ source: https://www.allrecipes.com/recipe/241040/10-minute-chocolate-mug-cake/
 created: 2023-09-19 21:00:00.000-07:00
 updated: 2026-11-06 12:22:30.284-07:00
 obsidianUIMode: preview
-cssclasses:
-  - obsidian-banner
 meal_type:
   - Dessert
 banner: "[[10-minute-chocolate-mug-cake.webp]]"
@@ -40,6 +38,11 @@ cook_hIstory:
   - id: my52xra2-v8tt
     date: 2026-12-25
     note: Nice taste but took much longer than stated to cook.
+calories: 836
+protein: 13
+fat: 48
+carbs: 95
+allergens:
 ---
 
 ## Ingredients

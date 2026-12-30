@@ -26,6 +26,11 @@ created: 2025.02.15 14:48:15.000 -0800
 updated: 2025.02.15 14:57:07.831 -0800
 banner: "[[15-minute-lemon-butter-shrimp.jpg]]"
 diet: []
+calories:
+protein:
+fat:
+carbs:
+allergens:
 ---
 Garlic Shrimp in Lemon Butter Sauce – in less than 15 minutes! These little guys are cooked with a light lemon butter sauce that’s just enough to drizzle on steamed veggies or serve the shrimp on crusty bread! So easy and so delicious!
 

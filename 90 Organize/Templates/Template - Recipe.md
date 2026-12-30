@@ -22,6 +22,11 @@ cssclasses:
 created: 2025.07.04 22:27:32.000-07:00
 updated: 2025.07.11 17:50:56.798-07:00
 banner:
+calories:
+protein:
+fat:
+carbs:
+allergens:
 ---
 
 ## Ingredients

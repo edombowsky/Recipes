@@ -30,6 +30,11 @@ cook_hIstory:
 last_made: 2025-10-05
 cooked_count: 1
 diet: []
+calories: 65
+protein: 1.4
+fat: 3.5
+carbs: 8
+allergens:
 ---
 
 ## Ingredients

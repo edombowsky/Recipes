@@ -30,15 +30,27 @@
             }
           },
           {
+            "id": "d899a859bb9121d2",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-recipe-view",
+              "state": {
+                "file": "Recipes/Vegan Tomato Flatbread.md"
+              },
+              "icon": "lucide-file",
+              "title": "Vegan Tomato Flatbread"
+            }
+          },
+          {
             "id": "342f2c5143782d7f",
             "type": "leaf",
             "state": {
               "type": "recipe-box-recipe-view",
               "state": {
-                "file": "Recipes/Turkey Gravy.md"
+                "file": "Recipes/10-Minute Chocolate Mug Cake.md"
               },
               "icon": "lucide-file",
-              "title": "Turkey Gravy"
+              "title": "10-Minute Chocolate Mug Cake"
             }
           }
         ],
@@ -103,11 +115,12 @@
             "state": {
               "type": "notebook-navigator",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "notebook-navigator"
+              "icon": "notebook-navigator",
+              "title": "Notebook Navigator"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -127,7 +140,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Recipes/Turkey Gravy.md"
+                "file": "Recipes/Vegan Tomato Flatbread.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -172,8 +185,7 @@
               "title": "Source Control"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -207,18 +219,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "342f2c5143782d7f",
+  "active": "d899a859bb9121d2",
   "lastOpenFiles": [
-    "Recipes/test.md",
-    "90 Organize/Templates/Template - Recipe.md",
-    "Recipes/Turkey Gravy.md",
     "Recipes/10-Minute Chocolate Mug Cake.md",
+    "Recipes/Vegan Tomato Flatbread.md",
+    "zAttachments/Unconfirmed 230824.crdownload",
+    "zAttachments/Vegan Tomato Flatbread-6.jpg",
+    "zAttachments/Vegan Tomato Flatbread-5.jpg",
+    "zAttachments/Vegan Tomato Flatbread-4.jpg",
+    "zAttachments/Vegan Tomato Flatbread-3.jpg",
+    "zAttachments/Vegan Tomato Flatbread-2.jpg",
+    "zAttachments/Vegan Tomato Flatbread-1.jpg",
+    "zAttachments/Vegan Tomato Flatbread.jpg",
+    "Recipes/Banana Muffins.md",
+    "Recipes/Baking Powder Biscuits.md",
+    "Recipes/2-Minute Chocolate Frosting.md",
+    "Recipes/15-Minute Garlic Shrimp in Lemon Butter Sauce.md",
+    "Recipes/Easy Green Bean Salad.md",
+    "Recipes/No Bake Peanut Butter Oat Bars.md",
+    "zAttachments/Easy Green Bean Salad Nutrition.webp",
+    "zAttachments/No Bake Peanut Butter Oat Bars.webp",
+    "zAttachments/No Bake Peanut Butter Oat Bars.md",
+    "Recipes/Chocolate Sauce.md",
+    "Recipes/Homemade KFC Gravy.md",
+    "90 Organize/Templates/Template - Recipe.md",
+    "90 Organize/Classes/Recipe.md",
+    "No Bake Peanut Butter Oat Bars Nutrition.webp",
+    "Recipes/Turkey Gravy.md",
+    "Recipes/test.md",
     "Untitled.md",
     "Recipes/Raspberry Ricotta Cake.md",
-    "zAttachments/classic-roast-turkey-with-gravy.webp",
-    "zAttachments/classic-roast-turkey-with gravy.webp",
-    "zAttachments/raspberry-ricotta-cake.jpg",
-    "Recipes/Chocolate Sauce.md",
     "Recipes/How to Roast Every Vegetable (At Least the Ones You'd Want to Roast).md",
     "Recipes/Sun-Dried Tomato Hummus.md",
     "Recipes/Jasmine Rice.md",
@@ -227,33 +257,14 @@
     "Recipes/Allotment Cottage Pie.md",
     "Recipes/Flour Tortillas.md",
     "Recipes/Potato Puree.md",
-    "Recipes/Roasted Frozen Corn.md",
-    "Recipes/Homemade Pizza Sauce.md",
-    "Recipes/Perfect Baked Potato.md",
-    "Recipes/Best Tomato Tart with Puff Pastry.md",
-    "Recipes/Homemade Chip Shop Curry Sauce.md",
-    "Recipes/Vegetarian Butternut Squash and Black Bean Enchiladas.md",
-    "Recipes/Toasted Orzo Pasta Recipe with Parmesan and Sun-dried Tomatoes.md",
-    "Recipes/Ultimate Cheesy Pizzette.md",
-    "Recipes/5-Minute Caprese Salad Bites.md",
-    "90 Organize/Classes/Recipe.md",
-    "90 Organize/Lookups/Lookup - Diet Types.md",
     "90 Organize/Classes/fileclass.log",
-    "zAttachments/ricotta-scrambed-eggs.avif",
     "zAttachments/Unconfirmed 134797.crdownload",
-    "zAttachments/Shakshuka-feta.avif",
     "zAttachments/Unconfirmed 884454.crdownload",
-    "zAttachments/Black-Bean-Burgers.jpg",
     "zAttachments/Unconfirmed 520517.crdownload",
-    "zAttachments/Homemade-chip-shop-curry-sauce.webp",
     "zAttachments/Unconfirmed 58342.crdownload",
-    "zAttachments/Homemade Chip Shop Curry Sauce Nutrition.webp",
-    "zAttachments/fasolakia-serving.avif",
     "zAttachments/Unconfirmed 129353.crdownload",
-    "zAttachments/chip-shop-curry-sauce.webp",
     "zAttachments/Unconfirmed 740556.crdownload",
     "90 Organize/Bases/Recipe Index.base",
-    "90 Organize/Templates",
-    "90 Organize/Lookups"
+    "90 Organize/Templates"
   ]
 }

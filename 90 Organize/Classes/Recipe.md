@@ -62,6 +62,34 @@ fields:
       sourceType: ValuesListNotePath
       valuesListNotePath: 90 Organize/Lookups/Lookup - Diet Types.md
     path: ""
+  - name: calories
+    id: uwI5pI
+    type: Number
+    options:
+      min: 0
+    path: ""
+  - name: protein
+    id: WrHds5
+    type: Number
+    options:
+      min: 0
+    path: ""
+  - name: fat
+    id: 8x1z9K
+    type: Number
+    options: {}
+    path: ""
+  - name: carbs
+    id: gIRWXW
+    type: Number
+    options:
+      min: 0
+    path: ""
+  - name: allergens
+    id: BFqhx0
+    type: Input
+    options: {}
+    path: ""
 icon: fork-knife-crossed
 extends:
 baseFile:

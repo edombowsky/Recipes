@@ -28,6 +28,11 @@ created: 2025.04.27 18:39:15.000-07:00
 updated: 2025.04.27 19:02:28.735-07:00
 banner: "[[banana-muffins.jpg]]"
 diet: []
+calories: 206
+protein: 4
+fat: 8.2
+carbs: 25.1
+allergens:
 ---
 Very moist. Great for the Lunch Box!
 

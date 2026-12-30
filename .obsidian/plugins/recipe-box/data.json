@@ -150,8 +150,8 @@
   "importerTemplatePath": "",
   "importerDefaultFolder": "Recipes",
   "downloadImagesOnImport": true,
-  "imageStorageLocation": "recipe-folder",
-  "customImageStorageFolder": "",
+  "imageStorageLocation": "custom",
+  "customImageStorageFolder": "zAttachments",
   "headerBadges": [
     {
       "type": "badge",
@@ -237,7 +237,7 @@
     "minRating": 0,
     "neverCooked": false,
     "excludeAllergens": false,
-    "search": "gravy",
+    "search": "",
     "fieldFilters": []
   },
   "galleryRememberFilters": false,
