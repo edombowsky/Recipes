@@ -30,6 +30,30 @@
             }
           },
           {
+            "id": "17508ef5b8412ea2",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-gallery-view",
+              "state": {
+                "galleryState": {
+                  "sortField": "title",
+                  "sortDirection": "asc",
+                  "folder": null,
+                  "favoriteOnly": false,
+                  "tag": null,
+                  "minRating": 0,
+                  "neverCooked": false,
+                  "excludeAllergens": false,
+                  "search": "",
+                  "fieldFilters": []
+                },
+                "filterPanelOpen": false
+              },
+              "icon": "layout-grid",
+              "title": "Recipe gallery"
+            }
+          },
+          {
             "id": "d899a859bb9121d2",
             "type": "leaf",
             "state": {
@@ -39,18 +63,6 @@
               },
               "icon": "lucide-file",
               "title": "Vegan Tomato Flatbread"
-            }
-          },
-          {
-            "id": "342f2c5143782d7f",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/10-Minute Chocolate Mug Cake.md"
-              },
-              "icon": "lucide-file",
-              "title": "10-Minute Chocolate Mug Cake"
             }
           }
         ],
@@ -139,9 +151,7 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {
-                "file": "Recipes/Vegan Tomato Flatbread.md"
-              },
+              "state": {},
               "icon": "lucide-info",
               "title": "File properties"
             }
@@ -219,10 +229,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d899a859bb9121d2",
+  "active": "17508ef5b8412ea2",
   "lastOpenFiles": [
-    "Recipes/10-Minute Chocolate Mug Cake.md",
     "Recipes/Vegan Tomato Flatbread.md",
+    "Recipes/10-Minute Chocolate Mug Cake.md",
     "zAttachments/Unconfirmed 230824.crdownload",
     "zAttachments/Vegan Tomato Flatbread-6.jpg",
     "zAttachments/Vegan Tomato Flatbread-5.jpg",
