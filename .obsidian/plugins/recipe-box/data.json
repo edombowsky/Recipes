@@ -48,7 +48,7 @@
   "nutritionSource": "per-serving",
   "crossOffWhileCooking": true,
   "cleanNoteBody": true,
-  "useFirstBodyImageWhenFrontmatterEmpty": true,
+  "useFirstBodyImageWhenFrontmatterEmpty": false,
   "defaultRecipeImage": "https://cdn.arcanerecipes.com/default-recipe.png",
   "desktopRecipeLayout": "two-column",
   "desktopTwoColumnSplitRatio": 0.5,
@@ -149,7 +149,7 @@
   "mealTypeFieldName": "meal",
   "importerTemplatePath": "",
   "importerDefaultFolder": "Recipes",
-  "downloadImagesOnImport": true,
+  "downloadImagesOnImport": false,
   "imageStorageLocation": "custom",
   "customImageStorageFolder": "zAttachments",
   "headerBadges": [
@@ -237,7 +237,7 @@
     "minRating": 0,
     "neverCooked": false,
     "excludeAllergens": false,
-    "search": "",
+    "search": "no bake ",
     "fieldFilters": []
   },
   "galleryRememberFilters": false,

@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0b4aab8edfae192c",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-recipe-view",
-              "state": {
-                "file": "Recipes/Chocolate Sauce.md"
-              },
-              "icon": "lucide-file",
-              "title": "Chocolate Sauce"
-            }
-          },
-          {
             "id": "3f0b2200faf96501",
             "type": "leaf",
             "state": {
@@ -30,39 +18,27 @@
             }
           },
           {
-            "id": "17508ef5b8412ea2",
-            "type": "leaf",
-            "state": {
-              "type": "recipe-box-gallery-view",
-              "state": {
-                "galleryState": {
-                  "sortField": "title",
-                  "sortDirection": "asc",
-                  "folder": null,
-                  "favoriteOnly": false,
-                  "tag": null,
-                  "minRating": 0,
-                  "neverCooked": false,
-                  "excludeAllergens": false,
-                  "search": "",
-                  "fieldFilters": []
-                },
-                "filterPanelOpen": false
-              },
-              "icon": "layout-grid",
-              "title": "Recipe gallery"
-            }
-          },
-          {
-            "id": "d899a859bb9121d2",
+            "id": "b4898f7ba1cf86c7",
             "type": "leaf",
             "state": {
               "type": "recipe-box-recipe-view",
               "state": {
-                "file": "Recipes/Vegan Tomato Flatbread.md"
+                "file": "Recipes/Scrambled Ricotta Eggs.md"
               },
               "icon": "lucide-file",
-              "title": "Vegan Tomato Flatbread"
+              "title": "Scrambled Ricotta Eggs"
+            }
+          },
+          {
+            "id": "4842a0ad46cdb31c",
+            "type": "leaf",
+            "state": {
+              "type": "recipe-box-recipe-view",
+              "state": {
+                "file": "Recipes/No Bake Peanut Butter Oat Bars.md"
+              },
+              "icon": "lucide-file",
+              "title": "No Bake Peanut Butter Oat Bars"
             }
           }
         ],
@@ -151,7 +127,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "Recipes/No Bake Peanut Butter Oat Bars.md"
+              },
               "icon": "lucide-info",
               "title": "File properties"
             }
@@ -195,7 +173,8 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -229,10 +208,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "17508ef5b8412ea2",
+  "active": "71d312ff613054e5",
   "lastOpenFiles": [
-    "Recipes/Vegan Tomato Flatbread.md",
+    "Recipes/Scrambled Ricotta Eggs.md",
+    "zAttachments/No Bake Peanut Butter Oat Bars Nutrition.webp",
+    "zAttachments/ricotta-eggs.avif",
+    "zAttachments/Unconfirmed 988989.crdownload",
+    "Recipes/Vegan Savory Baklava.md",
+    "Recipes/French Onion Pasta.md",
+    "Recipes/Hungarian Bean Soup.md",
+    "zAttachments/french-onion-pasta.webp",
+    "zAttachments/Unconfirmed 318326.crdownload",
     "Recipes/10-Minute Chocolate Mug Cake.md",
+    "zAttachments/vegan-savory-baklava.webp",
+    "zAttachments/Unconfirmed 737153.crdownload",
+    "Recipes/Vegan Tomato Flatbread.md",
     "zAttachments/Unconfirmed 230824.crdownload",
     "zAttachments/Vegan Tomato Flatbread-6.jpg",
     "zAttachments/Vegan Tomato Flatbread-5.jpg",
@@ -240,21 +230,17 @@
     "zAttachments/Vegan Tomato Flatbread-3.jpg",
     "zAttachments/Vegan Tomato Flatbread-2.jpg",
     "zAttachments/Vegan Tomato Flatbread-1.jpg",
-    "zAttachments/Vegan Tomato Flatbread.jpg",
     "Recipes/Banana Muffins.md",
     "Recipes/Baking Powder Biscuits.md",
     "Recipes/2-Minute Chocolate Frosting.md",
     "Recipes/15-Minute Garlic Shrimp in Lemon Butter Sauce.md",
     "Recipes/Easy Green Bean Salad.md",
     "Recipes/No Bake Peanut Butter Oat Bars.md",
-    "zAttachments/Easy Green Bean Salad Nutrition.webp",
-    "zAttachments/No Bake Peanut Butter Oat Bars.webp",
     "zAttachments/No Bake Peanut Butter Oat Bars.md",
     "Recipes/Chocolate Sauce.md",
     "Recipes/Homemade KFC Gravy.md",
     "90 Organize/Templates/Template - Recipe.md",
     "90 Organize/Classes/Recipe.md",
-    "No Bake Peanut Butter Oat Bars Nutrition.webp",
     "Recipes/Turkey Gravy.md",
     "Recipes/test.md",
     "Untitled.md",
@@ -263,18 +249,11 @@
     "Recipes/Sun-Dried Tomato Hummus.md",
     "Recipes/Jasmine Rice.md",
     "Recipes/Gnocchi with Mushrooms and Onion.md",
-    "Recipes/Golden Brown Honey Garlic Butter Roasted Carrots.md",
-    "Recipes/Allotment Cottage Pie.md",
-    "Recipes/Flour Tortillas.md",
-    "Recipes/Potato Puree.md",
     "90 Organize/Classes/fileclass.log",
     "zAttachments/Unconfirmed 134797.crdownload",
     "zAttachments/Unconfirmed 884454.crdownload",
     "zAttachments/Unconfirmed 520517.crdownload",
     "zAttachments/Unconfirmed 58342.crdownload",
-    "zAttachments/Unconfirmed 129353.crdownload",
-    "zAttachments/Unconfirmed 740556.crdownload",
-    "90 Organize/Bases/Recipe Index.base",
-    "90 Organize/Templates"
+    "zAttachments/Unconfirmed 129353.crdownload"
   ]
 }
